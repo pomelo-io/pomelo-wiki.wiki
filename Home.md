@@ -5,40 +5,6 @@ This wiki will be revised and updated as needed. The updated rules or content wi
 
 Are you looking for a quick reference for the Pomelo rules? Skip to [The rules, in short](https://docs.google.com/document/d/1sXQQ65ts01xAftoFGEztHGCVIOpRgeWJCc6c7n1P8jk/edit#heading=h.z5hl91rd45rf). Please ensure you also refer to the [Pomelo Terms and Conditions](https://pomelo.io/terms) before participating.
 
-* [Overview](https://docs.google.com/document/d/1sXQQ65ts01xAftoFGEztHGCVIOpRgeWJCc6c7n1P8jk/edit#heading=h.fe5s777r7bob)
-   * [Pomelo mission](https://docs.google.com/document/d/1sXQQ65ts01xAftoFGEztHGCVIOpRgeWJCc6c7n1P8jk/edit#heading=h.6pptgx121o7w)
-   * [What is Pomelo?](https://docs.google.com/document/d/1sXQQ65ts01xAftoFGEztHGCVIOpRgeWJCc6c7n1P8jk/edit#heading=h.v7xvq0vl9vy)
-   * [What is quadratic funding?](https://docs.google.com/document/d/1sXQQ65ts01xAftoFGEztHGCVIOpRgeWJCc6c7n1P8jk/edit#heading=h.vac1oal1qkl3)
-      * [Why quadratic funding through Pomelo matters](https://docs.google.com/document/d/1sXQQ65ts01xAftoFGEztHGCVIOpRgeWJCc6c7n1P8jk/edit#heading=h.g89vc5xaxr9r)
-      * [Protecting Pomelo integrity](https://docs.google.com/document/d/1sXQQ65ts01xAftoFGEztHGCVIOpRgeWJCc6c7n1P8jk/edit#heading=h.e2xs3cn8u81x)
-   * [What is a public good?](https://docs.google.com/document/d/1sXQQ65ts01xAftoFGEztHGCVIOpRgeWJCc6c7n1P8jk/edit#heading=h.28zxlumwp3yi)
-   * [What is a matching round?](https://docs.google.com/document/d/1sXQQ65ts01xAftoFGEztHGCVIOpRgeWJCc6c7n1P8jk/edit#heading=h.a1w5nxp8ru7c)
-      * [The round lifecycle](https://docs.google.com/document/d/1sXQQ65ts01xAftoFGEztHGCVIOpRgeWJCc6c7n1P8jk/edit#heading=h.hp85ckcpxqp9)
-      * [Season breakdown](https://docs.google.com/document/d/1sXQQ65ts01xAftoFGEztHGCVIOpRgeWJCc6c7n1P8jk/edit#heading=h.m11e4peeaxrb)
-   * [Pomelo NFT sales](https://docs.google.com/document/d/1sXQQ65ts01xAftoFGEztHGCVIOpRgeWJCc6c7n1P8jk/edit#heading=h.1b8hrcpwxx95)
-   * [How is the matching pool distributed?](https://docs.google.com/document/d/1sXQQ65ts01xAftoFGEztHGCVIOpRgeWJCc6c7n1P8jk/edit#heading=h.q9mpn9s1bfoe)
-      * [Who provides the matching pool funds?](https://docs.google.com/document/d/1sXQQ65ts01xAftoFGEztHGCVIOpRgeWJCc6c7n1P8jk/edit#heading=h.aoogpxa70lfh)
-      * [Additional opportunities for funding](https://docs.google.com/document/d/1sXQQ65ts01xAftoFGEztHGCVIOpRgeWJCc6c7n1P8jk/edit#heading=h.5b7fdg7nzinh)
-* [Season Summaries](https://docs.google.com/document/d/1sXQQ65ts01xAftoFGEztHGCVIOpRgeWJCc6c7n1P8jk/edit#heading=h.prwrm0fh71u5)
-   * [Season 1](https://docs.google.com/document/d/1sXQQ65ts01xAftoFGEztHGCVIOpRgeWJCc6c7n1P8jk/edit#heading=h.b92dtfni9jbx)
-   * [Season 2](https://docs.google.com/document/d/1sXQQ65ts01xAftoFGEztHGCVIOpRgeWJCc6c7n1P8jk/edit#heading=h.8lh06ctdg9mh)
-   * [Season 3](https://docs.google.com/document/d/1sXQQ65ts01xAftoFGEztHGCVIOpRgeWJCc6c7n1P8jk/edit#heading=h.svm02omy41ft)
-* [Operations](https://docs.google.com/document/d/1sXQQ65ts01xAftoFGEztHGCVIOpRgeWJCc6c7n1P8jk/edit#heading=h.69eculhfarou)
-   * [About Pomelo governance](https://docs.google.com/document/d/1sXQQ65ts01xAftoFGEztHGCVIOpRgeWJCc6c7n1P8jk/edit#heading=h.tvvajmm4178a)
-   * [Pomelo team operations](https://docs.google.com/document/d/1sXQQ65ts01xAftoFGEztHGCVIOpRgeWJCc6c7n1P8jk/edit#heading=h.ivw6j5n98wf0)
-      * [Grant verification process](https://docs.google.com/document/d/1sXQQ65ts01xAftoFGEztHGCVIOpRgeWJCc6c7n1P8jk/edit#heading=h.d7jf8pjs7nyp)
-      * [Grant review process](https://docs.google.com/document/d/1sXQQ65ts01xAftoFGEztHGCVIOpRgeWJCc6c7n1P8jk/edit#heading=h.j4t7s7eychee)
-         * [What is considered a malicious action?](https://docs.google.com/document/d/1sXQQ65ts01xAftoFGEztHGCVIOpRgeWJCc6c7n1P8jk/edit#heading=h.i8odu08eq51z)
-* [Rules, Sanctions, and Appeals](https://docs.google.com/document/d/1sXQQ65ts01xAftoFGEztHGCVIOpRgeWJCc6c7n1P8jk/edit#heading=h.oiejfd1hohll)
-   * [Participation rules](https://docs.google.com/document/d/1sXQQ65ts01xAftoFGEztHGCVIOpRgeWJCc6c7n1P8jk/edit#heading=h.h4ets7sfr79f)
-      * [Grant owners](https://docs.google.com/document/d/1sXQQ65ts01xAftoFGEztHGCVIOpRgeWJCc6c7n1P8jk/edit#heading=h.r7zprowrh3nm)
-      * [Grant donors](https://docs.google.com/document/d/1sXQQ65ts01xAftoFGEztHGCVIOpRgeWJCc6c7n1P8jk/edit#heading=h.x61bpqocv3zk)
-         * [The rules, in short](https://docs.google.com/document/d/1sXQQ65ts01xAftoFGEztHGCVIOpRgeWJCc6c7n1P8jk/edit#heading=h.z5hl91rd45rf)
-   * [Appeals](https://docs.google.com/document/d/1sXQQ65ts01xAftoFGEztHGCVIOpRgeWJCc6c7n1P8jk/edit#heading=h.xaic2a3n3ab5)
-* [How to Create a Successful Pomelo Grant](https://docs.google.com/document/d/1sXQQ65ts01xAftoFGEztHGCVIOpRgeWJCc6c7n1P8jk/edit#heading=h.9g9594c3s8iz)
-* [Frequently Asked Questions](https://docs.google.com/document/d/1sXQQ65ts01xAftoFGEztHGCVIOpRgeWJCc6c7n1P8jk/edit#heading=h.iltj462vbvqx)
-* [Pomelo Glossary](https://docs.google.com/document/d/1sXQQ65ts01xAftoFGEztHGCVIOpRgeWJCc6c7n1P8jk/edit#heading=h.ffem3j3nrat9)
-
 Overview
 ========
 
