@@ -1,6 +1,3 @@
-Pomelo Wiki
-===========
-
 This wiki will be revised and updated as needed. The updated rules or content will take effect at the start of the next Pomelo season.
 
 Are you looking for a quick reference for the Pomelo rules? Skip to [The rules, in short](https://github.com/pomelo-io/pomelo-wiki/wiki#the-rules-in-short). Please ensure you also refer to the [Pomelo Terms and Conditions](https://pomelo.io/terms) before participating.
