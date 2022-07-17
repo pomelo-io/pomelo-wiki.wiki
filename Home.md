@@ -3,7 +3,7 @@ Pomelo Wiki
 
 This wiki will be revised and updated as needed. The updated rules or content will take effect at the start of the next Pomelo season.
 
-Are you looking for a quick reference for the Pomelo rules? Skip to [The rules, in short](https://docs.google.com/document/d/1sXQQ65ts01xAftoFGEztHGCVIOpRgeWJCc6c7n1P8jk/edit#heading=h.z5hl91rd45rf). Please ensure you also refer to the [Pomelo Terms and Conditions](https://pomelo.io/terms) before participating.
+Are you looking for a quick reference for the Pomelo rules? Skip to [The rules, in short](https://github.com/pomelo-io/pomelo-wiki/wiki#the-rules-in-short). Please ensure you also refer to the [Pomelo Terms and Conditions](https://pomelo.io/terms) before participating.
 
 Overview
 ========
@@ -50,9 +50,9 @@ One way we can counter Sybil attacks is through donor adoption of the trust bonu
 We view grant round integrity as a public good in itself, so sharing what we've witnessed is an important priority for us. We release an analysis report following each round to share what rule violations we've identified and the action we've taken as a result.
 
 For more details on how we protect Pomelo integrity, please see: 
--   [Grant verification process](https://docs.google.com/document/d/1sXQQ65ts01xAftoFGEztHGCVIOpRgeWJCc6c7n1P8jk/edit#heading=h.d7jf8pjs7nyp)
--   [Grant review process](https://docs.google.com/document/d/1sXQQ65ts01xAftoFGEztHGCVIOpRgeWJCc6c7n1P8jk/edit#heading=h.j4t7s7eychee)
--   [Rules, Sanctions, and Appeals](https://docs.google.com/document/d/1sXQQ65ts01xAftoFGEztHGCVIOpRgeWJCc6c7n1P8jk/edit#heading=h.oiejfd1hohll)
+-   [Grant verification process](#grant-verification-process)
+-   [Grant review process](#grant-review-process)
+-   [Rules, Sanctions, and Appeals](#rules-sanctions-and-appeals)
 
 What is a public good?
 ----------------------
@@ -399,7 +399,7 @@ Additional options:
 
 ### Follow the rules
 
--   Please be sure to follow[the rules](https://github.com/pomelo-io/pomelo-wiki/wiki/_new#the-rules-in-short). 
+-   Please be sure to follow[the rules](#the-rules-in-short). 
 -   Rule violations can lead to a reduction or nullification of your matching bonus or even disqualification.
 -   If you see a grant not following the rules, flag it using the Report button on its grant page.
 
@@ -425,7 +425,7 @@ Frequently Asked Questions
 
 ### Where can I see my grant contribution history?
 
--   Go to your[  ](http://pomelo.io/profile/)Pomelo profile and look under the [Contributions tab](https://pomelo.io/profile?tab=contributions).
+-   Go to your [Pomelo profile](http://pomelo.io/profile/) and look under the [Contributions tab](https://pomelo.io/profile?tab=contributions).
 
 ### Where can I increase my trust bonus?
 
