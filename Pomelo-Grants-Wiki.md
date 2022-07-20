@@ -378,7 +378,7 @@ How to Create a Successful Pomelo Grant
       5.  Click the ADD DOCUMENT button.
       6.  Enter Title and Short description.
       7.  Copy and paste your Pomelo grant description in the editing window.
-      8.  Enter and select languages (English, Chinese, Korean).
+      8.  Enter and select languages (English, Chinese [Simplified], Korean).
       9.  Click SUBMIT.
       10. You will receive an email reporting that your document was created successfully. Click the link to view. 
       11. See the translations by clicking the Languages drop-down menu at the top right.
@@ -434,7 +434,7 @@ Frequently Asked Questions
 
 ### When pasting content in the grant description field, I get an error that I have reached the character limit, but it's because of an image I copied in (not too much text).
 
--   Sometimes when images are copied into the grant description field, they count as a lot of characters and cause this error. You can work around it by hosting your images on a website, like [imgur.com](https://imgur.com/). You upload your image, get the URL, and paste the URL into the Pomelo field where indicated.
+-   Sometimes when images are copied into the grant description field, they count as a lot of characters and cause this error. You can work around it by uploading your image using Pomelo's newly added image uploader. 
 
 ### How do I customize my Pomelo profile picture and border with NFTs?
 
