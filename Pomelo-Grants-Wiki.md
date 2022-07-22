@@ -1,6 +1,6 @@
 This wiki will be revised and updated as needed. The updated rules or content will take effect at the start of the next Pomelo season.
 
-Are you looking for a quick reference for the Pomelo rules? Skip to [The rules, in short](https://github.com/pomelo-io/pomelo-wiki/wiki#the-rules-in-short). Please ensure you also refer to the [Pomelo Terms and Conditions](https://pomelo.io/terms) before participating.
+Are you looking for a quick reference for the Pomelo rules? Skip to [The rules, in short](https://github.com/pomelo-io/pomelo-wiki/wiki/Pomelo-Grants-Wiki#the-rules-in-short). Please ensure you also refer to the [Pomelo Terms and Conditions](https://pomelo.io/terms) before participating.
 
 Overview
 ========
@@ -146,6 +146,20 @@ All NFT sales are donated to that season's matching pool. Participants are able 
 
 - **In Season 3**, NFT collectors are blending 4 Carbon NFTs and 1 Grant Collectible to create a Rocket Potion, which generates Rocket NFTs. Boost your Rocket Potion with a Diamond Pomelo and you've got more power--and more rockets! The rocket launch will bring you to strange new worlds as you blend Pomelo Moons. Some lucky people will reach an Ultra Rare Moon. And finally, collectors have the chance to blend a Pomelo Astronaut Token!
    - Read more: [Your Guide to the Pomelo Season 3 NFT Adventure](https://medium.com/@PomeloGrants/your-guide-to-the-pomelo-season-3-nft-adventure-de780edfa380#2d91)
+
+NFTs for top donors and most successful grant owners
+----------------------------------------------------
+
+Top donors and most successful grant owners receive achievement badges in the form of non-transferable NFTs. The achievement badges earn free Pomelo NFTs and bonuses in future seasons!
+
+Top donors contribute the most EOS to grants in a season, and most successful owners achieve the highest amount from the matching pool.
+
+Who gets the rewards?
+
+-   Exceptional Donor badge awarded to top 25 donors
+-   Honorable Donor badge awarded to top 26--100 donors
+-   Exceptional Creator badge awarded to top 10 grant creators, based on matching amounts raised
+-   Honorable Creator badge awarded to top 11--50 grant creators, based on matching amounts raised
 
 How is the matching pool distributed?
 -------------------------------------
