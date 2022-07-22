@@ -42,7 +42,7 @@ QF is potent as it amplifies the contributions of small donors considerably. Sti
 
 Each round, our team identifies and categorizes attacks aimed at gaming the system, so that moving forward, our community has a defence against them. That way, we can scale up the positive impact of QF.
 
-One way we can counter Sybil attacks is through donor adoption of the trust bonus (Pomelo's identity verification tool). The trust bonus increases the impact of donor contributions while helping defend Pomelo against Sybil attacks. It involves validating a passport (without sharing your personal information) and linking multiple social media accounts.
+One way we can counter Sybil attacks is through donor adoption of the trust bonus (Pomelo's identity verification tool). The trust bonus increases the impact of donor contributions while helping defend Pomelo against Sybil attacks. There are multiple ways to increase your trust bonus: you can validate your passport (without sharing your personal information) and/or link several social media accounts.
 
 We view grant round integrity as a public good in itself, so sharing what we've witnessed is an important priority for us. We release an analysis report following each round to share what rule violations we've identified and the action we've taken as a result.
 
@@ -154,7 +154,7 @@ Top donors and most successful grant owners receive achievement badges in the fo
 
 Top donors contribute the most EOS to grants in a season, and most successful owners achieve the highest amount from the matching pool.
 
-Who gets the rewards?
+Achievement badges:
 
 -   Exceptional Donor badge awarded to top 25 donors
 -   Honorable Donor badge awarded to top 26--100 donors
@@ -229,8 +229,8 @@ Season 3
 
 Matching partners include:
 -   The EOS Network Foundation: $350,000
--   .gems NFT sales: $10,000 EOS
--   Previous season's contribution fees: 6,738.0186 EOS
+-   .gems NFT sales: $10,000 EOS ($9,670)
+-   Previous season's contribution fees: 6,738 EOS ($6,516)
 
 Read more about Season 3
 -   [Let the Pomelo Season 3 Festivities Begin](https://medium.com/@PomeloGrants/let-the-pomelo-season-3-festivities-begin-69f18d6a0d34)
@@ -410,7 +410,7 @@ Additional options:
 
 ### Follow the rules
 
--   Please be sure to follow[the rules](#the-rules-in-short). 
+-   Please be sure to follow [the rules](#the-rules-in-short). 
 -   Rule violations can lead to a reduction or nullification of your matching bonus or even disqualification.
 -   If you see a grant not following the rules, flag it using the Report button on its grant page.
 
@@ -441,6 +441,10 @@ Frequently Asked Questions
 ### Where can I increase my trust bonus?
 
 -   You can increase your trust bonus in your Pomelo profile on the [Trust Bonus tab](https://pomelo.io/profile?tab=trust).
+
+### I'm trying to use Port to scan my passport with my smartphone NFC chip, but it's not working. What can I try?
+
+-   You can try holding the top of your phone towards the centre of the front cover or holding the phone right up against the inside of the open back cover. If you continue to have difficulty, contact the Port team on their [Telegram channel](https://t.me/zeropass) for help.
 
 ### I accidentally created more than one Pomelo account. How do I deactivate an account?
 
