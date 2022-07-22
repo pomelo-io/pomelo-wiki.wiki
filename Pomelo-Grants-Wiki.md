@@ -66,28 +66,27 @@ A valid public good:
 -   Creates positive externalities: it benefits a public beyond an immediate set of users.
 
 Examples of public goods listed on Pomelo:
-- Third item
-    - Indented item
--   Infrastructure
-   -   Developing and maintaining hardware and software components that benefit the EOS ecosystem
--   Developer tooling
-   -   Programs and toolkits that enable developers to more easily build on EOS
--   Arts & media
-   -   News, magazines, film, music, visual art, etc. on EOS
--   Community
-   -   Raising awareness of EOS and promoting our community
--   Education
-   -   Providing educational resources for EOS and Web3 
--   Security
-   -   Monitoring and auditing of systems and smart contracts
--   Ecosystem growth
-   -   Providing support services for the EOS network
--   DeFi
-   -   Decentralized finance tools for trading and investment
--   Governance
-   -   Managing decentralized autonomous organizations (DAOs) and smart organizations 
--   Privacy
-   -   Protecting data on EOS
+
+- Infrastructure
+    - Developing and maintaining hardware and software components that benefit the EOS ecosystem
+- Developer tooling
+    - Programs and toolkits that enable developers to more easily build on EOS
+- Arts & media
+    - News, magazines, film, music, visual art, etc. on EOS
+- Community
+    - Raising awareness of EOS and promoting our community
+- Education
+    - Providing educational resources for EOS and Web3
+- Security
+    - Monitoring and auditing of systems and smart contracts
+- Ecosystem growth
+    - Providing support services for the EOS network
+- DeFi
+    - Decentralized finance tools for trading and investment
+- Governance
+    - Managing decentralized autonomous organizations (DAOs) and smart organizations 
+- Privacy
+    - Protecting data on EOS
 
 What is a matching round?
 -------------------------
