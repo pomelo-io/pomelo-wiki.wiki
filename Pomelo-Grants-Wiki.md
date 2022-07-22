@@ -66,6 +66,8 @@ A valid public good:
 -   Creates positive externalities: it benefits a public beyond an immediate set of users.
 
 Examples of public goods listed on Pomelo:
+- Third item
+    - Indented item
 -   Infrastructure
    -   Developing and maintaining hardware and software components that benefit the EOS ecosystem
 -   Developer tooling
