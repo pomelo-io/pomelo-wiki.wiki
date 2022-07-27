@@ -1,20 +1,19 @@
 本维基介绍将根据需要进行修改和更新。更新后的规则或内容将在下个Pomelo赛季开始生效。
 
-Are you looking for a quick reference for the Pomelo rules? Skip to [The rules, in short](https://github.com/pomelo-io/pomelo-wiki/wiki/Pomelo-Grants-Wiki#the-rules-in-short). Please ensure you also refer to the [Pomelo Terms and Conditions](https://pomelo.io/terms) before participating.
-你是否在寻找Pomelo规则的快速参考？点击[这里](https://github.com/pomelo-io/pomelo-wiki/wiki/Pomelo-Grants-Wiki#the-rules-in-short)查看。请确保在参与前，您已参考[Pomelo条款和条件文档](https://pomelo.io/terms)。
+你是否在寻找Pomelo规则的快速参考？点击[这里](https://github.com/pomelo-io/pomelo-wiki/wiki/Pomelo-Grants-Wiki#the-rules-in-short)查看。请确保在参与前，您已参考[Pomelo条款和条件](https://pomelo.io/terms)文档。
 
-Overview
+概述
 ========
 
-Pomelo mission
+Pomelo的使命
 --------------
 
-Our mission is to empower anyone to fund and build the open web. We do that by giving creators and builders the opportunity to fund their projects through four seasons of Pomelo per year. The quadratic funding mechanism allows the community to have full involvement in determining the allocation of funds.
+我们的使命是让任何人都能资助和建设开放的网络。通过每年四个赛季的Pomelo，让创作者和建设者有机会资助他们的项目。二次资助机制允许社区充分参与决定资金的分配。
 
-What is Pomelo?
+什么是Pomelo？
 ---------------
 
-Pomelo is an open-source crowdfunding platform that enables anyone to contribute directly to projects seeking funding. Projects that provide a public good for the EOS community will have contributions matched from a pool of funds. 
+Pomelo是一个开源的众筹平台，任何人都可以直接向寻求资金的项目捐款。为EOS社区提供公共利益的项目将从资金池中获得相应的捐款。 
 
 We use quadratic funding to allocate more matching funds to the projects that receive more contributions from more unique donors. 
 
