@@ -15,26 +15,26 @@ Pomelo的使命
 
 Pomelo是一个开源的众筹平台，任何人都可以直接向寻求资金的项目捐款。为EOS社区提供公共利益的项目将从资金池中获得相应的捐款。 
 
-We use quadratic funding to allocate more matching funds to the projects that receive more contributions from more unique donors. 
+我们使用二次资助机制将更多的匹配资金分配给那些从更多的仅捐助一个项目的捐助者获得更多捐款的项目。 
 
-Pomelo aims to help developers, businesses, and individuals build a reputation in the ecosystem, season after season. Grant owners are encouraged to promote their grants and build their communities, using the opportunity to get noticed by larger funding bodies. 
+Pomelo旨在帮助开发者、企业和个人在生态系统中逐赛季建立声誉。我们鼓励项目所有者推广他们的项目并建立社区，利用这个机会从更大的资助机构得到关注。 
 
-What is quadratic funding?
+什么是二次资助机制？
 --------------------------
 
-Pomelo has two components, a crowdfunding round and a large matching pool of funds. During the crowdfund, grant owners seek donations from the community, and the community supports the projects they care about. The matching pool is distributed to grants using quadratic funding.
+Pomelo有两个组成部分，众筹和大型匹配资金池。在众筹期间，项目所有者从社区寻求捐助，社区支持他们所关心的项目。匹配池的资金采用二次融资的方式分配给项目。
 
-[Quadratic funding](https://wtfisqf.com/?grant=&grant=&grant=&grant=&match=1000) (QF) is the optimal way of funding public goods in a democratic society. Inspired by Gitcoin, Pomelo employs QF as a funding mechanism for digital public goods.
+[二次资助机制](https://wtfisqf.com/?grant=&grant=&grant=&grant=&match=1000) (QF)是民主社会中资助公共产品的最佳方式。受Gitcoin的启发，Pomelo采用了QF作为数字公共产品的资助机制。
 
-The QF mechanism means that the number of contributions and the total amount contributed to the project influence the total amount allocated from the matching pool. The greater the number of community members that support a project, the more funds the project will receive from the matching pool. Even lower value contributions can result in a high matched amount.
+QF机制意味着捐款的数量和对项目的捐款总额将影响到从匹配池中分配的总金额。支持一个项目的社区成员数量越多，项目从匹配池中获得的资金越多。即使是价值较低的捐助也能带来高额的匹配金。
 
-### Why quadratic funding through Pomelo matters
+### 为什么通过Pomelo提供的二次资助很重要？
 
-Pomelo allows the community to determine which grants receive the most funds. When community members donate funds to a grant, they signal their support for it, becoming a vote for its importance. Their participation determines how much of the matching pool a grant receives, and because of the QF mechanism, their vote has a quadratic impact.
+Pomelo允许社区决定哪些项目获得最多资金。当社区成员为项目捐款时，意味着他们支持该项目，即对其重要性的投票。他们的参与决定了一个项目能够获得多少匹配资金，而且由于QF机制的存在，他们的投票具有二次方的影响。
 
-Pomelo supports open source web development, but beyond that, we view Pomelo as a vital experiment in QF. Testing is important because we believe QF is a potential future approach to allocate public resources.
+Pomelo支持开源网页开发，但除此之外，我们认为Pomelo是QF的一个重要实验。这场实验很重要，因为我们相信QF是未来分配公共资源的一个潜在方法。
 
-Each round offers more opportunity for our community to learn and test the system together, while the stakes get increasingly higher as the rounds become more successful. We believe it's crucial to pause and reflect on all aspects of the round---the accomplishments and the challenges---as part of our quarterly grant round cadence. In doing so, we learn how to improve the integrity of the system and the transparency of the process.
+每一轮都为我们的社区提供了更多的机会来学习和测试这个系统，而随着这一轮的成功，风险也越来越大。我们相信，暂停并反思该轮的所有方面，包括成就和挑战，是我们每季度融资周期的一部分，这也是至关重要的。在这样做的过程中，学习如何提高系统的完整性和流程的透明度。
 
 ### Protecting Pomelo integrity 
 
