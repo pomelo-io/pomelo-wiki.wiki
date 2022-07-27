@@ -135,12 +135,12 @@ QF有效之处在于大大放大了小捐助者的捐助。尽管如此，它仍
 Pomelo NFT促销
 ----------------
 
-Join the NFT festivities! Leading up to each season, the .gems team releases a collectible NFT series to engage the community and promote Pomelo. 
+加入NFT的庆祝活动! 在每个赛季之前，.gems团队都会发布一个可收藏的NFT系列，以吸引社区并推广Pomelo。 
 
-All NFT sales are donated to that season's matching pool. Participants are able to join an NFT adventure and support public goods on Pomelo at the same time.
+所有NFT的销售额都捐给了该季的匹配池。参与者能够参加NFT的探险活动，同时支持Pomelo的公共物品。
 
-- **In Season 1**, NFT collectors blended 4 ingredients (seeds, soil, water, and sun) to grow a Pomelo Tree NFT, which then grew Juicy Pomelo NFTs. Once collectors claimed 4 Juicy Pomelos, they were able to blend them with a Pomelo Tree and create a Golden Pomelo!
-   - Read more: [EOS Hot Sauce #115](https://eosnation.io/eos-hot-sauce-115/) > Pomelo NFT Series: Sold Out!
+- **在第一季中**, NFT收集者混合了4种成分（种子、土壤、水和阳光）来种植柚子树NFT，然后生长出多汁柚子NFT。一旦收集者申领了4个多汁柚子，就能将它们与柚子树混合，创造出一个金柚子!
+   - 阅读更多相关信息: [EOS辣讲第115期](https://eosnation.io/eos-hot-sauce-115/) > Pomelo NFT Series: Sold Out!
 
 - **In Season 2**, NFT collectors blended 4 Kimberlites and 1 Grant Collectible to create the mysterious Diamond Potion. Each potion created 7 Diamond Fragments, which could be blended with a Golden Pomelo (from Season 1) to create a Golden Diamond Potion and more Diamond Fragments! The final NFT of the series was a stunning Diamond Pomelo, forged by combining 5 Diamond Fragments and 1 Diamond Potion.
    - Read more: [Pomelo Season 2 NFT Series](https://eosnation.io/pomelo-season2-nfts/)
