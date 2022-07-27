@@ -56,37 +56,37 @@ QF有效之处在于大大放大了小捐助者的捐助。尽管如此，它仍
 
 若要被批准成为Pomelo项目并有资格获得捐赠和匹配捐款，必须是公共产品。[点击](https://medium.com/@PomeloGrants/whats-a-public-good-acefa59fa2c6)阅读关于公共产品的所有信息。
 
-There are two main requirements:
-1.  Non-rivalrous means there is always enough of the good to go around, and it doesn't run out as more people use it. In other words, you don't have to compete with others for a public good.
-2.  Non-excludable means the good and its benefits are available to all, and people cannot prevent others from using it.
+有两个主要要求:
+1.  非竞争性意味着总是有足够的物品可以使用，而且不会因为更多的人使用它而耗尽。换句话说，你不需要为公共物品与他人竞争。
+2.  非排他性是指该物品及其利益向所有人提供，人们不能阻止他人使用该物品。
 
-A valid public good:
--   Is values-based: it supports values your community cares about.
--   Has longevity: it's achievable and maintainable.
--   Creates positive externalities: it benefits a public beyond an immediate set of users.
+一个有效的公共产品:
+-   是基于价值的：它支持你的社区所关心的价值。
+-   具有持久性：它是可实现的和可维持的。
+-   创造积极的外部因素：它使直接用户以外的公众受益。
 
-Examples of public goods listed on Pomelo:
+在Pomelo上列出的公共物品的例子:
 
-- Infrastructure
-    - Developing and maintaining hardware and software components that benefit the EOS ecosystem
-- Developer tooling
-    - Programs and toolkits that enable developers to more easily build on EOS
-- Arts & media
-    - News, magazines, film, music, visual art, etc. on EOS
-- Community
-    - Raising awareness of EOS and promoting our community
-- Education
-    - Providing educational resources for EOS and Web3
-- Security
-    - Monitoring and auditing of systems and smart contracts
-- Ecosystem growth
-    - Providing support services for the EOS network
+- 基础设施
+    - 开发和维护有利于EOS生态系统的硬件和软件组成
+- 开发者工具
+    - 使开发者能够更容易地在EOS上构建的程序和工具箱
+- 艺术&媒体
+    - EOS上的新闻、杂志、电影、音乐、视觉艺术等
+- 社区
+    - 提高对EOS的认识，促进我们的社区发展
+- 教育
+    - 为EOS和Web3提供教育资源
+- 安全
+    - 对系统和智能合约进行监测和审计
+-  生态系统增长
+    - 为EOS网络提供支持服务
 - DeFi
-    - Decentralized finance tools for trading and investment
-- Governance
-    - Managing decentralized autonomous organizations (DAOs) and smart organizations 
-- Privacy
-    - Protecting data on EOS
+    - 用于交易和投资的去中心化金融工具
+- 治理
+    - 管理去中心化的自治组织（DAO）和智能组织
+- 隐私
+    - 保护EOS上的数据
 
 What is a matching round?
 -------------------------
