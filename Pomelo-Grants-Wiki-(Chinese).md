@@ -36,20 +36,20 @@ Pomelo支持开源网页开发，但除此之外，我们认为Pomelo是QF的一
 
 每一轮都为我们的社区提供了更多的机会来学习和测试这个系统，而随着这一轮的成功，风险也越来越大。我们相信，暂停并反思该轮的所有方面，包括成就和挑战，是我们每季度融资周期的一部分，这也是至关重要的。在这样做的过程中，学习如何提高系统的完整性和流程的透明度。
 
-### Protecting Pomelo integrity 
+### 保护Pomelo的完整性
 
-QF is potent as it amplifies the contributions of small donors considerably. Still, it comes with the challenge of preventing people from unfairly influencing the system through Sybil and collusion attacks. This is why identity verification for grant owners and grant donors is vital. 
+QF有效之处在于大大放大了小捐助者的捐助。尽管如此，它仍然面临着防止人们通过Sybil和合谋攻击不公平地影响系统的挑战。这就是对资助者和资助者的身份验证的重要性所在。 
 
-Each round, our team identifies and categorizes attacks aimed at gaming the system, so that moving forward, our community has a defence against them. That way, we can scale up the positive impact of QF.
+每一轮，我们的团队都会识别和分类旨在博弈系统的攻击，以便向前推进。我们的社区有一个防御措施来对付它们。这样，我们就可以扩大QF的积极影响。
 
-One way we can counter Sybil attacks is through donor adoption of the trust bonus (Pomelo's identity verification tool). The trust bonus increases the impact of donor contributions while helping defend Pomelo against Sybil attacks. There are multiple ways to increase your trust bonus: you can validate your passport (without sharing your personal information) and/or link several social media accounts.
+我们对抗Sybil攻击的方法之一是对捐赠者采用信任信誉度（Pomelo的身份验证工具）。信誉度增加了捐赠者捐款的影响力，同时帮助Pomelo抵御Sybil攻击。有多种方法来增加你的信誉度：验证你的护照（不分享你的个人信息）或链接几个社交媒体账户。
 
-We view grant round integrity as a public good in itself, so sharing what we've witnessed is an important priority for us. We release an analysis report following each round to share what rule violations we've identified and the action we've taken as a result.
+我们认为项目的完整性本身就是一种公共产品，因此分享我们所看到的情况是一个重要优先事项。我们在每轮资助之后都会发布一份分析报告，分享我们发现的违反规则的行为以及我们因此而采取的行动。
 
-For more details on how we protect Pomelo integrity, please see: 
--   [Grant verification process](#grant-verification-process)
--   [Grant review process](#grant-review-process)
--   [Rules, Sanctions, and Appeals](#rules-sanctions-and-appeals)
+关于我们如何保护Pomelo完整性的更多细节，请参见如下链接：
+-   [项目验证过程](#grant-verification-process)
+-   [项目审核过程](#grant-review-process)
+-   [规则、仲裁和上诉](#rules-sanctions-and-appeals)
 
 What is a public good?
 ----------------------
