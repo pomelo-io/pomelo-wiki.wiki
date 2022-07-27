@@ -88,51 +88,51 @@ QF有效之处在于大大放大了小捐助者的捐助。尽管如此，它仍
 - 隐私
     - 保护EOS上的数据
 
-What is a matching round?
+什么是匹配轮次？
 -------------------------
 
-A round is a phase that enables individual community contributors to vote for their favourite projects by donating and pushing them ahead in the funding round.
+匹配轮次是一个阶段，使社区的个人贡献者能够通过捐款为他们最喜欢的项目投票，并在一轮融资中把它们推到前面。
 
 <img width="1283" alt="Screen Shot 2022-07-17 at 11 03 07 AM" src="https://user-images.githubusercontent.com/37008057/179404370-ca5ca5a3-3235-4926-84e3-ea9e70bd904d.png">
 
-[Round architecture displays](https://www.figma.com/embed?embed_host=notion&url=https%3A%2F%2Fwww.figma.com%2Ffile%2FLCfWtnez0uLsyc3PiJ4wbB%2F%3Fnode-id%3D2%253A290)
+[匹配轮结构展示](https://www.figma.com/embed?embed_host=notion&url=https%3A%2F%2Fwww.figma.com%2Ffile%2FLCfWtnez0uLsyc3PiJ4wbB%2F%3Fnode-id%3D2%253A290)
 
-### The round lifecycle
+### 轮的生命周期
 
--   Four rounds per year
--   Each round lasts about 3 weeks
+-   每年有四轮
+-   每轮持续三周
 
-### Season breakdown
+### 赛季划分
 
-There are 13 weeks per season:
--   5 weeks of preparation before the round begins (announce matching pool amount, official dates, NFT sales) 
+每一季有13周:
+-   本轮开始前5周为准备工作（宣布匹配池金额、正式日期、NFT销售）
 
 ![1*VOaWFYb6vJi_DCrYX0wYEQ](https://user-images.githubusercontent.com/37008057/179404548-b9ae0c18-4bae-4528-876c-e7482118a12c.png)
 
--   3 weeks of applications
--   3 weeks of donations (donations open after 1 week of applications)
--   3 weeks of post-round analysis, appeals, matching pool distribution, retrospective activity 
+-   为期3周的申请
+-   为期3周的捐赠（申请1周后开放捐赠）
+-   为期3周的赛后分析、上诉、匹配池分配、活动回顾
 
-Season stages:
+赛季阶段：
 
-1.  Announce season starting date and matching pool (funding prize)
-2.  Pomelo NFT festivities
-3.  Begin accepting grant applications
-4.  Verify grant applications
-5.  Approve or deny grant applications
-6.  Activate grants
-7.  Open round
-8.  Community starts contributing to grants
-9.  Apply QF formula
-10. Participants can report grants for violation of Pomelo's rules
-11. Pomelo team reviews grants
-12. Close round
-13. Analyze results
-14. Release analysis report and matching pool distribution 
-15. Review appeals
-16. Pay out funds
+1.  宣布赛季开始日期和匹配池（资助金额）
+2.  Pomelo NFT庆典活动
+3.  开始接受项目申请
+4.  验证项目申请
+5.  同意或拒绝项目申请
+6.  激活项目
+7.  开放轮次
+8.  社区开始为项目捐款
+9.  应用QF公式
+10. 参与者可以举报违反Pomelo规则的项目
+11. Pomelo团队审查项目
+12. 结束轮次
+13. 分析结果
+14. 发布分析报告和匹配池分布情况
+15. 审查上诉
+16. 发放资金
 
-Pomelo NFT sales
+Pomelo NFT促销
 ----------------
 
 Join the NFT festivities! Leading up to each season, the .gems team releases a collectible NFT series to engage the community and promote Pomelo. 
