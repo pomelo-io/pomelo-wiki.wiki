@@ -51,10 +51,10 @@ QF有效之处在于大大放大了小捐助者的捐助。尽管如此，它仍
 -   [项目审核过程](#grant-review-process)
 -   [规则、仲裁和上诉](#rules-sanctions-and-appeals)
 
-What is a public good?
+什么是公共产品？
 ----------------------
 
-To be approved as a Pomelo grant and be eligible to receive donor and matching contributions, a project must be a public good. Read all about public goods in [What's a public good?](https://medium.com/@PomeloGrants/whats-a-public-good-acefa59fa2c6)
+若要被批准成为Pomelo项目并有资格获得捐赠和匹配捐款，必须是公共产品。[点击](https://medium.com/@PomeloGrants/whats-a-public-good-acefa59fa2c6)阅读关于公共产品的所有信息。
 
 There are two main requirements:
 1.  Non-rivalrous means there is always enough of the good to go around, and it doesn't run out as more people use it. In other words, you don't have to compete with others for a public good.
