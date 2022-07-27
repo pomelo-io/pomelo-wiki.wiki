@@ -140,46 +140,46 @@ Pomelo NFT促销
 所有NFT的销售额都捐给了该季的匹配池。参与者能够参加NFT的探险活动，同时支持Pomelo的公共物品。
 
 - **在第一季中**, NFT收集者混合了4种成分（种子、土壤、水和阳光）来种植柚子树NFT，然后生长出多汁柚子NFT。一旦收集者申领了4个多汁柚子，就能将它们与柚子树混合，创造出一个金柚子!
-   - 阅读更多相关信息: [EOS辣讲第115期](https://eosnation.io/eos-hot-sauce-115/) > Pomelo NFT Series: Sold Out!
+   - 阅读更多相关信息: [EOS辣讲第115期](https://eosnation.io/eos-hot-sauce-115/) > Pomelo NFT系列: 售磬!
 
-- **In Season 2**, NFT collectors blended 4 Kimberlites and 1 Grant Collectible to create the mysterious Diamond Potion. Each potion created 7 Diamond Fragments, which could be blended with a Golden Pomelo (from Season 1) to create a Golden Diamond Potion and more Diamond Fragments! The final NFT of the series was a stunning Diamond Pomelo, forged by combining 5 Diamond Fragments and 1 Diamond Potion.
-   - Read more: [Pomelo Season 2 NFT Series](https://eosnation.io/pomelo-season2-nfts/)
+- **在第二季中**, NFT收藏者混合了4个Kimberlite和1个项目收藏品，创造了神秘的钻石药水。每种药水创造了7个钻石碎片，可以与金柚子（来自第一季）混合，创造一个金钻药水和更多的钻石碎片！该系列的最后一个NFT是一个惊人的钻石柚子，由5个钻石碎片和1个钻石药水混合而成。
+   - 阅读更多相关信息: [Pomelo第二季NFT系列](https://eosnation.io/pomelo-season2-nfts/)
 
-- **In Season 3**, NFT collectors are blending 4 Carbon NFTs and 1 Grant Collectible to create a Rocket Potion, which generates Rocket NFTs. Boost your Rocket Potion with a Diamond Pomelo and you've got more power--and more rockets! The rocket launch will bring you to strange new worlds as you blend Pomelo Moons. Some lucky people will reach an Ultra Rare Moon. And finally, collectors have the chance to blend a Pomelo Astronaut Token!
-   - Read more: [Your Guide to the Pomelo Season 3 NFT Adventure](https://medium.com/@PomeloGrants/your-guide-to-the-pomelo-season-3-nft-adventure-de780edfa380#2d91)
+- **在第三季中**, NFT收集者混合4个碳能量NFT和1个项目收集品来创造一个火箭药水，它可以产生火箭NFT。用钻石柚子提升火箭药水，你就有了更多的动力和更多的火箭! 当你混合Pomelo月亮时，火箭发射将把你带到陌生的新世界。幸运的人将获得一个超稀有的月亮。最后，收藏家们有机会混合出一个Pomelo宇航员代币!
+   - 阅读更多相关信息: [Pomelo第三季NFT探险指南](https://medium.com/@PomeloGrants/your-guide-to-the-pomelo-season-3-nft-adventure-de780edfa380#2d91)
 
-NFTs for top donors and most successful grant owners
+为顶级捐赠者和最成功的项目所有者准备的NFT
 ----------------------------------------------------
 
-Top donors and most successful grant owners receive achievement badges in the form of non-transferable NFTs. The achievement badges earn free Pomelo NFTs and bonuses in future seasons!
+顶级赠者和最成功的项目所有者会获得不可转让的NFT形式的成就徽章。成就徽章可以在未来的赛季中获得免费的Pomelo NFT和奖金!
 
-Top donors contribute the most EOS to grants in a season, and most successful owners achieve the highest amount from the matching pool.
+顶级捐赠者在一个赛季中为项目贡献了最多的EOS，最成功的项目所有者从匹配池中获得了最高金额的资助。
 
-Achievement badges:
+成就徽章：
 
--   Exceptional Donor badge awarded to top 25 donors
--   Honorable Donor badge awarded to top 26--100 donors
--   Exceptional Creator badge awarded to top 10 grant creators, based on matching amounts raised
--   Honorable Creator badge awarded to top 11--50 grant creators, based on matching amounts raised
+-   向前25名捐赠者颁发特殊捐赠者徽章
+-   授予前26--100名捐赠者的荣誉捐赠者徽章
+-   根据筹集到的匹配金，向前10名赠项目所有者颁发特殊创造者的徽章
+-   根据筹集到的匹配金，向前11--50名项目所有者颁发荣誉创建者徽章
 
-How is the matching pool distributed?
+匹配池是如何分配的？
 -------------------------------------
 
-Matching pool distribution is determined by quadratic voting results from all community contributors.
+匹配池的分配是由所有社区贡献者的二次方投票结果决定的。
 
-After a round ends, the Pomelo team thoroughly audits the results and disqualifies any deceptive grants or contributions before calculating the final matching pool allocation. Qualified grant owners need to complete Know Your Client (KYC) identity screening to receive their matching allocation.
+在一个轮次结束后，Pomelo团队会彻底审核结果，并在计算最终的匹配资金分配前，取消任何欺骗性的项目和捐助的资格。合格的项目所有者需要完成 "了解你的客户"（KYC）的身份筛选以获得匹配金分配。
 
-### Who provides the matching pool funds?
+### 谁提供的匹配资金？
 
-Partners may vary from season to season but may include:
--   EOS Network Foundation (ENF)
--   The .gems team's Pomelo season NFT sales
--   Previous season's contribution fees
+不同赛季的合作伙伴都是不一样的，可能包括：
+-   EOS网络基金会(ENF)
+-   .gems团队的Pomelo NFT销售额
+-   上个赛季的会费
 
-### Additional opportunities for funding
+### 额外的筹资机会
 
-By participating in Pomelo, grant owners and team members are able to strengthen their reputations and show what they can build, season after season. This can lead to even more funding opportunities, like the grants that received direct contributions from the ENF in Season 2.
--   Season 2: $125,000 direct grant contributions from the ENF
+通过参与一季又一季Pomelo，项目所有者和团队成员能够加强他们的声誉，并展示他们能够建立的东西。这可以带来更多的资助机会，就像第二季中获得ENF直接捐助的项目。
+-   第二季：ENF的直接项目捐助125,000美元
 
 Season Summaries
 ================
