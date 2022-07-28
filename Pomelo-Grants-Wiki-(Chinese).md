@@ -278,69 +278,69 @@ Pomelo团队参与了项目审批过程，以防止假冒和欺诈性项目在Po
 
 #### 什么是恶意行为?
 
-Offers of payment or other benefits in exchange for contributions (quid pro quo)
+提供金钱或其他利益以交换捐助投票(利益交换条件)
 
-A quid pro quo deal is when a grant owner offers payment or other benefits to grant donors in exchange for their contributions to a specific project. Avoid any form of quid pro quo, even reciprocating contributions on grants or offering NFTs.
+利益交换条件是指项目所有者向捐助者提供报酬或其他利益，以换取他们对某一特定项目的捐助。请避免任何形式的利益交换，即使是提供NFT回报。
 
-Duplicate identities and impersonation
+伪造身份
 
-We check for evidence of the above with:
--   Fraud deterrent mechanisms
--   References
--   Web presence audit
-   -   Social media
-   -   Inspect GitHub
+我们会透过下列方法查核身份信息:
+-   欺诈威慑机制
+-   参考
+-   网络存在审计
+   -   社交媒体
+   -   GitHub
 
-Sybil attack
+女巫攻击
 
-We define a [Sybil attack](https://en.wikipedia.org/wiki/Sybil_attack) as:
+我们定义 [女巫攻击](https://en.wikipedia.org/wiki/Sybil_attack) 为:
 
-"... a type of attack on a computer network service in which an attacker subverts the service's reputation system by creating a large number of pseudonymous identities and uses them to gain a disproportionately large influence."
+"... 一种针对计算机网络服务的攻击，攻击者通过创建大量匿名身份来颠覆信誉系统，并利用这些身份来获得不等比例的巨大影响。"
 
-We monitor:
--   Auth0 anti-bot account creation
--   On-chain token transfer analysis
--   Common user behavioural patterns
--   Isolated donation clustering
--   Circulation donation pattern
--   On-chain EOS account linking
+我们会监控:
+-   Auth0反机器人帐户创建
+-   链上代币交易分析
+-   常见用户行为模式
+-   独立的捐助者集群
+-   循环捐助模式
+-   链上EOS账户链接
 
-Collusion
+勾结共谋
 
-We define collusion according to [A Flexible Design for Funding Public Goods](https://arxiv.org/pdf/1809.06421.pdf) (Buterin, Hitzig, and Weyl):
+我们定义共谋根据 [资助公共产品的灵活设计](https://arxiv.org/pdf/1809.06421.pdf) (Buterin, Hitzig, 和 Weyl):
 
-"Collusion takes place when multiple agents act in their mutual interest to the detriment of other participants." 
+"当多个代理人为了他们的共同利益而损害其他参与者的利益时，共谋就发生了。" 
 
-Rules, Sanctions, and Appeals
+规则、制裁和上诉
 =============================
 
-The rules are set by the Pomelo team and established norms of the community.
+规则是由Pomelo团队制定的，是社区的既定规范。
 
-Participation rules 
+参与方式
 --------------------
 
-### Grant owners
+### 项目所有者
 
--   Any user (signed in to Pomelo) can create a new grant.
--   The Pomelo team reviews each grant and approves or denies its participation in the matching round.
+-   任何用户(已登录到Pomelo)都可以创建新的项目。
+-   Pomelo团队审查每一个项目，并批准或拒绝其参加配对轮。
 
-Pre-round, a grant may be denied because:
--   The grant does not comply with the eligibility criteria (e.g., not a public good).
--   There is a new situation that the current criteria does not address.
+项目可能会被拒绝，原因如下:
+-   项目不符合项目准则(例如，非公共产品)。
+-   有一个新的情况发生，目前的标准没有解决措施。
 
-During the round, if a grant or its contributions violate Pomelo's rules, the grant may:
--   Have its matching allocation reduced or nullified
--   Be disqualified
+在这一轮中，如果某项目或捐助违反了Pomelo的规则，该项目可能:
+-   减少或取消匹配资金
+-   取消参与资格
 
-### Grant donors
+### 项目捐助者
 
--   Users are not reviewed upon activation on the platform. They are only reviewed when we or other users flag them for presenting as fraudulent or a Sybil attack.
--   Users in violation of the rules or values of the ecosystem may have their contribution's effect on match allocations diminished or turned off. They may also be blocked from accessing the platform.
--   Currently, there is no public oversight page for user sanctions due to personally identifiable information (PII) and potential vulnerabilities.
+-   用户在平台上激活后不会被审查。只有当我们或其他用户标记某用户为欺诈或女巫攻击时，才会被审查。
+-   违反规则或生态系统价值的用户，其在赛季中的贡献可能会减少或取消。也可能被阻止访问平台。
+-   目前，由于个人身份信息(PII)和潜在漏洞，没有针对用户制裁的公共监督页面。
 
-## The rules, in short
+## 简而言之，谨记
 
-The following rules apply to all Pomelo participants (grant owners and grant donors). For full agreement terms, please refer to [Pomelo Terms and Conditions](https://pomelo.io/terms).
+以下规则适用于所有Pomelo参与者(项目所有者和项目捐助者)。有关完整协议条款，请参阅 [Pomelo条款和约束](https://pomelo.io/terms).
 
 > 1.  **Do not offer payment or other benefits in exchange for contributions** through public or private channels (e.g., do not offer to reciprocate contributions on fellow grant owners' projects). 
 > 2.  **Do not create a new identity  or fake accounts** to contribute to grants.
