@@ -237,46 +237,46 @@ EOS社区热情响应支持Pomelo的第一季活动。我们一共为公共产�
 -   [Pomelo第三季活动开始](https://medium.com/@PomeloGrants/let-the-pomelo-season-3-festivities-begin-69f18d6a0d34)
 -   [Pomelo第三季NFT冒险指南](https://medium.com/@PomeloGrants/your-guide-to-the-pomelo-season-3-nft-adventure-de780edfa380)
 
-Operations
+运营
 ==========
 
-About Pomelo governance
+关于Pomelo治理
 -----------------------
 
-- The Pomelo team's mission is to provide a way to fund digital public goods and serve the Web3 community, whether by stopping Sybil attacks, improving grants discoverability, or defining the kinds of public goods that can be funded. We are the stewards of Pomelo city.
-- The Pomelo team helps build appropriate governance processes and manages modifications, community feedback integration, and other needs as they arise to improve fraud and collusion prevention.
-- Pomelo uses quadratic funding to determine matching pool allocation to individual grants. Approval of the payout is facilitated by the Pomelo team through a governance proposal. After the proposal is accepted by the matching partners, grant owners claim their matching funds from our claim smart contract. 
-- We're building on the success of Gitcoin. Our rules and this wiki come from what we've learned observing its success. We will adjust the rules over time as we gather our own data.
-- We're working towards decentralizing Pomelo's grant administration to give the greater EOS community the opportunity to participate more in Pomelo governance.
+- Pomelo团队的任务是提供一种方式来资助数字公共产品和服务Web3社区，阻止女巫攻击，提高项目可发现性，定义可以资助的公共产品类型。我们是Pomelo城的管理员。
+- Pomelo团队帮助构建适当的治理流程，管理并集成社区反馈和其他需求，以预防欺诈和共谋。
+- Pomelo使用二次融资机制来确定匹配池分配到单个项目。资金的分发批准是由Pomelo团队通过治理提案进行的。在匹配伙伴接受并同意后，项目所有者从我们的智能合约中申领各自的匹配资金。
+- 我们以Gitcoin的成功为基础。我们的规则和wiki介绍来自于实践和观察。随着时间的推移，规则也会随新的发现而做出变化。
+- 我们正在努力去中心化Pomelo的项目管理，让更多的EOS社区有机会参与Pomelo治理。
 
-Pomelo team operations
+Pomelo团队运营
 ----------------------
 
-Any user that is signed in can create a new grant. This grant is then visible to the community but can't participate in the matching round until it's approved by the Pomelo team.
+任何已登录的用户都可以创建项目。项目创建后就对社区可见，但在得到Pomelo团队的批准之前不能参与匹配轮。
 
-### Grant verification process
+### 项目验证过程
 
-The Pomelo team is part of the grant approval process to prevent impersonation and fraudulent grants from going live on the Pomelo platform.
+Pomelo团队参与了项目审批过程，以防止假冒和欺诈性项目在Pomelo平台上出现。
 
-[Grant application verification process](https://www.figma.com/embed?embed_host=notion&url=https%3A%2F%2Fwww.figma.com%2Ffile%2FLCfWtnez0uLsyc3PiJ4wbB%2FWiki%3Fnode-id%3D2%253A109)
+[项目申请验证过程](https://www.figma.com/embed?embed_host=notion&url=https%3A%2F%2Fwww.figma.com%2Ffile%2FLCfWtnez0uLsyc3PiJ4wbB%2FWiki%3Fnode-id%3D2%253A109)
 
-During our verification of grants, we look for the following:
-1.  A grant follows the rules.
-2.  A grant meets the criteria for a public good.
+在我们审核项目的过程中，会对标以下因素:
+1.  遵循规则。
+2.  符合公共产品标准。
 
-We also prevent racist, sexist, or pornographic content from being posted on the platform.
+我们还防止种族主义、性别歧视或色情内容在平台上发布。
 
-New grants are put into an approval queue. The Pomelo team assigns a status (action required, approved, etc.) based on the current policy. Some of these decisions fall into a grey area, and a new precedent must be set.
+新的项目被放入审批队列中。Pomelo团队根据当前的政策分配给项目一个状态(需要修改，已批准，等等)。可能还有一些决定处于灰色地带，必须开创新的先例。
 
-For each new precedent, we'll define parameters and present the updated policy for ratification prior to the next round.
+对于每一个新的先例，我们将定义参数并在下一轮之前提供更新的策略以供批准。
 
-### Grant review process
+### 项目审查过程
 
-The grant review process is designed to prevent fraud grants. We review all grants to ensure they are eligible to receive matching funds.
+项目审查过程旨在防止欺诈行为。我们会审核所有项目，以确保它们符合资格领取匹配资金。
 
-[Grant application reviewing process](https://www.figma.com/embed?embed_host=notion&url=https%3A%2F%2Fwww.figma.com%2Ffile%2FLCfWtnez0uLsyc3PiJ4wbB%2F%3Fnode-id%3D2%253A110)
+[项目审查过程](https://www.figma.com/embed?embed_host=notion&url=https%3A%2F%2Fwww.figma.com%2Ffile%2FLCfWtnez0uLsyc3PiJ4wbB%2F%3Fnode-id%3D2%253A110)
 
-#### What is considered a malicious action?
+#### 什么是恶意行为?
 
 Offers of payment or other benefits in exchange for contributions (quid pro quo)
 
