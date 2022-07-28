@@ -342,85 +342,85 @@ Pomelo团队参与了项目审批过程，以防止假冒和欺诈性项目在Po
 
 以下规则适用于所有Pomelo参与者(项目所有者和项目捐助者)。有关完整协议条款，请参阅 [Pomelo条款和约束](https://pomelo.io/terms).
 
-> 1.  **Do not offer payment or other benefits in exchange for contributions** through public or private channels (e.g., do not offer to reciprocate contributions on fellow grant owners' projects). 
-> 2.  **Do not create a new identity  or fake accounts** to contribute to grants.
-> 3.  **Do not covertly coordinate with others** to unfairly manipulate the system.
-> 4.  **Do not falsify a contribution** through any type of hacking.
-> 5.  **Do not use grants to advertise something you are selling** like a token sale or NFT drop.
-> 6.  **Do not post any hateful content** that is racist, sexist, or otherwise offensive.
-> 7.  **Do not deceive participants** with malicious content that could cause harm or unintended consequences.
+> 1.  **不能提供资金或其他利益以换取捐助** ，比如通过公共或私人渠道(例如，不要对其他项目捐助者提供回报)。
+> 2.  **不能创建新身份或假账号** 以试图给项目捐助。
+> 3.  **不能暗中配合他人**不公正地操纵系统。
+> 4.  **不能伪造捐助** 通过任何形式的黑客攻击。
+> 5.  **不能使用项目来宣传正在销售的东西**，比如代币销售或NFT投放。
+> 6.  **不能发布任何仇恨内容**，比如带有种族歧视、性别歧视或其他冒犯性的内容。
+> 7.  **不能欺骗参与者** ，比如可能造成伤害或意外后果的恶意内容。
 
-Appeals
+上诉
 -------
 
-If you would like to appeal a decision, send a description of the action taken and any evidence you have to support your appeal to support@pomelo.io. 
+如果想上诉，请将所采取行动的描述和任何支持上诉内容的证据发送到support@pomelo.io。
 
-The Pomelo team manually reviews each appeal.
+Pomelo团队会手工审查每一个申诉。
 
-How to Create a Successful Pomelo Grant
+如何创建一个成功的Pomelo项目
 =======================================
 
-### Include clear project information
--   Use your project header to grab people's attention. 
--   Be creative, show your project's personality, and make it stand out. 
--   Describe your story clearly and explain your goals. 
+### 包括清晰的项目信息
+-   使用项目标题来吸引大家的注意力。
+-   要有创意，展示项目的个性，让其脱颖而出。
+-   清晰地描述项目故事，解释项目目标。
 
-### Explain the project's value proposition
--   Be clear about the benefits of your project. 
--   Don't just show the cool tech behind it, tell your potential users how it will benefit them and what your project means for them.
+### 解释项目的价值主张
+-   明确项目的好处。
+-   不要只是展示背后的炫酷技术，还要告诉潜在用户如何可以受益，项目对他们意味着什么。
 
-### Showcase yourself, the team, and your achievements
--   Build your reputation. Proof of your work goes a long way to convince the community that your project is here to stay.
--   Share your GitHub repo, user study, wireframes, etc. to show what you've built and achieved so far.
+### 展示你自己、你的团队和你的成就
+-   建立团队声誉。证明你的工作能够让社区相信项目会一直存在下去。
+-   分享你的GitHub链接，用户研究，线框图，等等，展示已经建立和取得了什么。
 
-### Request the help you need
--   Use the description area to your advantage. Let the community know how they can help your project by mentioning if you're looking for mentoring, team members, or additional resources.
+### 发出你的请求
+-   利用描述区域发挥项目优势。可以提及您是否正在寻找指导、团队成员或额外资源，让社区知道他们可以如何帮助您的项目。
 
-### Be clear on milestones
--   Describe how the funds from the community will help your project reach greater heights. What are the new features you plan to build or the parts that you want to maintain? 
--   Put clear milestones in the grant description to help the community get to know you and your project better.
--   Pomelo happens every quarter. Hit your milestones each time and provide updates to build trust with donors and communicate that your project is worthy to fund again next time. 
+### 明确里程碑
+-   描述来自社区的资金将如何帮助你的项目达到更高的高度。您计划构建哪些新功能或希望维护哪些部件?
+-   在项目描述中列出明确的里程碑，以帮助社区更好地了解你和你的计划。
+-   Pomelo每季度都有。每次完成一个里程碑，都要提供项目更新，以建立与捐助者的信任，并与他们沟通，你的项目值得下次再次资助。
 
-### Translate to other languages
+### 翻译成其他语言
 
--   Reach more community members and increase the potential for more donations by translating your grant information to other languages (English, Chinese, and Korean). 
--   Community members that provide translation services:
-   -   TranslateMe has generously provided translation services for Pomelo grant owners. The free tier allows for 100,000 characters.
-      1.  Go to [translateme.market](https://translateme.market/).
-      2.  If you are a new user, sign up (Role: Customer). Your account will need to be confirmed before you can log in. 
-      3.  Sign up for the free trial. You do not need to enter payment information.
-      4.  Click Home.
-      5.  Click the ADD DOCUMENT button.
-      6.  Enter Title and Short description.
-      7.  Copy and paste your Pomelo grant description in the editing window.
-      8.  Enter and select languages (English, Chinese [Simplified], Korean).
-      9.  Click SUBMIT.
-      10. You will receive an email reporting that your document was created successfully. Click the link to view. 
-      11. See the translations by clicking the Languages drop-down menu at the top right.
-      12. Copy and paste the translations into Pomelo fields.
--   [EOS Bees on Discord](https://discord.gg/dKbHaMrn): DM Jesse#9179 on Discord for translation services.
+-   通过将您的项目信息翻译成其他语言(英语、汉语和韩语)，接触更多的社区成员，增加获得更多捐助的潜力。
+-   提供翻译服务的社区成员:
+   -   TranslateMe 可以为Pomelo项目所有者提供翻译服务。免费服务允许10万个字符。
+      1.  浏览 [translateme.market](https://translateme.market/).
+      2.  如果您是新用户，请注册 (Role: Customer). 您的帐户需要确认后才能登录。 
+      3.  注册免费试用。您不需要输入支付信息。
+      4.  点击 Home.
+      5.  点击 ADD DOCUMENT 按钮.
+      6.  输入标题和简短描述。
+      7.  在编辑窗口中复制并粘贴Pomelo项目描述。
+      8.  输入并选择语言(英文、中文[简体]、韩语)。
+      9.  点击 SUBMIT.
+      10. 您将收到一封电子邮件，提醒您报告文档已成功创建。单击链接查看。
+      11. 点击右上角的语言下拉菜单查看翻译。
+      12. 复制并粘贴翻译到Pomelo字段。
+-   [EOS Bees on Discord](https://discord.gg/dKbHaMrn): 在Discord上联系 Jesse#9179 寻求翻译服务。
 
-Additional options:
--   Google Translate
--   Do you have a translation service? Let us know at support@pomelo.io.
+其他选项:
+-   谷歌翻译
+-   你们有翻译服务吗?请在support@pomelo.io上告诉我们。
 
-### Share your grant to your community
+### 分享项目给社区
 
--   Now that your grant page is ready with a swanky header, clear descriptions, and up-to-date info, it's time to share with your community! 
--   Choose a compelling image and promote your grant through platforms such as Twitter, Reddit, Discord, or Telegram. You can also pin a GitHub issue at the top of your GitHub and mention it in the README or wiki docs---the more eyeballs you get on your grant page, the more potential funding you're going to get.
+-   现在您的项目已经准备好了，有了新颖的标题、清晰的描述和最新的信息，是时候与社区分享了!
+-   选择一个引人注目的形象，并通过平台，如Twitter, Reddit, Discord，或Telegram来推广您的项目。可以把GitHub问题放在GitHub的顶部，并在README或wiki文档中提及 —— 项目页面上获得的关注越多，将获得的潜在资金就越多。
 
-### Follow the rules
+### 遵守规则
 
--   Please be sure to follow [the rules](#the-rules-in-short). 
--   Rule violations can lead to a reduction or nullification of your matching bonus or even disqualification.
--   If you see a grant not following the rules, flag it using the Report button on its grant page.
+-   请一定要遵守 [规则](#the-rules-in-short). 
+-   违反规则可能导致你的匹配资金减少或作废，甚至取消资格。
+-   如果您发现一个项目不遵守规则，可以使用其项目页面上的Report按钮标记举报它。
 
-### Get to know your grant supporters
+### 了解项目支持者
 
--   Talk to your contributors through the Pomelo social media channels. Discover who your biggest supporters are to benefit from feedback, collaboration opportunities, and more.
--   Thank your fans and followers for supporting your grant (throughout the round lifecycle). Build relationships and communicate consistently to help build trust.
+-   通过Pomelo社交媒体渠道与支持者交谈。发现谁是项目的最大支持者，从而从反馈、合作机会等中受益。
+-   感谢您的粉丝和支持者支持您的项目(整个赛季生命周期)。建立关系和持续的沟通来帮助建立信任。
 
-Frequently Asked Questions
+常见问答
 ==========================
 
 ### Are Pomelo grants only available in EOS, or is there a way to create multi-currency grants?
