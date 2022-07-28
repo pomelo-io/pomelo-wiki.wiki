@@ -54,18 +54,18 @@ QF有效之处在于大大放大了小额捐助者的影响。尽管如此，其
 什么是公共产品？
 ----------------------
 
-若要被批准成为Pomelo项目并有资格获得捐赠和匹配捐款，必须是公共产品。[点击](https://medium.com/@PomeloGrants/whats-a-public-good-acefa59fa2c6)阅读关于公共产品的所有信息。
+若要被批准成为Pomelo项目并有资格获得捐助和匹配资金，必须得是公共产品。[点击](https://medium.com/@PomeloGrants/whats-a-public-good-acefa59fa2c6)阅读关于公共产品的所有信息。
 
 有两个主要要求:
-1.  非竞争性意味着总是有足够的物品可以使用，而且不会因为更多的人使用它而耗尽。换句话说，你不需要为公共物品与他人竞争。
-2.  非排他性是指该物品及其利益向所有人提供，人们不能阻止他人使用该物品。
+1.  非竞争性意味着总是有足够的资源可以使用，而且不会因为更多的人使用该产品而耗尽。换句话说，大家不需要为公共产品与他人竞争。
+2.  非排他性是指该产品及其利益面向所有人提供，人们不能阻止他人使用该产品。
 
 一个有效的公共产品:
--   是基于价值的：它支持你的社区所关心的价值。
--   具有持久性：它是可实现的和可维持的。
--   创造积极的外部因素：它使直接用户以外的公众受益。
+-   是基于价值的：支持社区所关心的价值。
+-   具有持久性：可实现的和可维持的。
+-   可以创造积极的外部因素：使直接用户以外的公众可以受益。
 
-在Pomelo上列出的公共物品的例子:
+在Pomelo上列出的公共产品的例子:
 
 - 基础设施
     - 开发和维护有利于EOS生态系统的硬件和软件组成
@@ -91,27 +91,27 @@ QF有效之处在于大大放大了小额捐助者的影响。尽管如此，其
 什么是匹配轮次？
 -------------------------
 
-匹配轮次是一个阶段，使社区的个人贡献者能够通过捐款为他们最喜欢的项目投票，并在一轮融资中把它们推到前面。
+匹配轮次是一个阶段，使社区的个人贡献者能够通过捐助行为，来为他们最喜欢的项目投票，并在匹配资金时发挥作用。
 
 <img width="1283" alt="Screen Shot 2022-07-17 at 11 03 07 AM" src="https://user-images.githubusercontent.com/37008057/179404370-ca5ca5a3-3235-4926-84e3-ea9e70bd904d.png">
 
 [匹配轮结构展示](https://www.figma.com/embed?embed_host=notion&url=https%3A%2F%2Fwww.figma.com%2Ffile%2FLCfWtnez0uLsyc3PiJ4wbB%2F%3Fnode-id%3D2%253A290)
 
-### 轮的生命周期
+### 生命周期
 
--   每年有四轮
--   每轮持续三周
+-   每年有四次赛季
+-   每赛季持续三周
 
 ### 赛季划分
 
 每一季有13周:
--   本轮开始前5周为准备工作（宣布匹配池金额、正式日期、NFT销售）
+-   每轮开始前5周为准备工作（宣布匹配池金额、正式日期、NFT销售）
 
 ![1*VOaWFYb6vJi_DCrYX0wYEQ](https://user-images.githubusercontent.com/37008057/179404548-b9ae0c18-4bae-4528-876c-e7482118a12c.png)
 
--   为期3周的申请
--   为期3周的捐赠（申请1周后开放捐赠）
--   为期3周的赛后分析、上诉、匹配池分配、活动回顾
+-   项目申请为期3周
+-   项目捐助为期3周（申请开始1周后开放捐助）
+-   赛后分析、上诉、匹配池分配、活动回顾为期3周
 
 赛季阶段：
 
@@ -122,7 +122,7 @@ QF有效之处在于大大放大了小额捐助者的影响。尽管如此，其
 5.  同意或拒绝项目申请
 6.  激活项目
 7.  开放轮次
-8.  社区开始为项目捐款
+8.  社区开始为项目捐助
 9.  应用QF公式
 10. 参与者可以举报违反Pomelo规则的项目
 11. Pomelo团队审查项目
@@ -132,110 +132,110 @@ QF有效之处在于大大放大了小额捐助者的影响。尽管如此，其
 15. 审查上诉
 16. 发放资金
 
-Pomelo NFT促销
+Pomelo NFT销售
 ----------------
 
 加入NFT的庆祝活动! 在每个赛季之前，.gems团队都会发布一个可收藏的NFT系列，以吸引社区并推广Pomelo。 
 
-所有NFT的销售额都捐给了该季的匹配池。参与者能够参加NFT的探险活动，同时支持Pomelo的公共物品。
+所有NFT的一级销售额都将捐给该季的匹配池。参与者能够参加NFT的探险活动，同时支持Pomelo的公共产品。
 
-- **在第一季中**, NFT收集者混合了4种成分（种子、土壤、水和阳光）来种植柚子树NFT，然后生长出多汁柚子NFT。一旦收集者申领了4个多汁柚子，就能将它们与柚子树混合，创造出一个金柚子!
+- **在第一季中**, NFT收集者混合了4种材料（种子、土壤、水和阳光）来种植柚子树NFT，然后生长出多汁柚子NFT（Juicy Pomelo）。一旦收集者申领了4个多汁柚子，就能将它们与柚子树混合，创造出一个金柚子!
    - 阅读更多相关信息: [EOS辣讲第115期](https://eosnation.io/eos-hot-sauce-115/) > Pomelo NFT系列: 售磬!
 
-- **在第二季中**, NFT收藏者混合了4个Kimberlite和1个项目收藏品，创造了神秘的钻石药水。每种药水创造了7个钻石碎片，可以与金柚子（来自第一季）混合，创造一个金钻药水和更多的钻石碎片！该系列的最后一个NFT是一个惊人的钻石柚子，由5个钻石碎片和1个钻石药水混合而成。
+- **在第二季中**, NFT收藏者混合了4个Kimberlite和1个项目收藏卡，创造了神秘的钻石药水。每种药水创造了7个钻石碎片，可以与金柚子（来自第一季）混合，创造一个金钻药水和更多的钻石碎片！该系列的最后一个NFT是惊艳的钻石柚子，由5个钻石碎片和1个钻石药水混合而成。
    - 阅读更多相关信息: [Pomelo第二季NFT系列](https://eosnation.io/pomelo-season2-nfts/)
 
-- **在第三季中**, NFT收集者混合4个碳能量NFT和1个项目收集品来创造一个火箭药水，它可以产生火箭NFT。用钻石柚子提升火箭药水，你就有了更多的动力和更多的火箭! 当你混合Pomelo月亮时，火箭发射将把你带到陌生的新世界。幸运的人将获得一个超稀有的月亮。最后，收藏家们有机会混合出一个Pomelo宇航员代币!
+- **在第三季中**, NFT收集者混合4个碳能量NFT和1个项目收集卡来创造一个火箭药水，它可以产生火箭NFT。用钻石柚子提升火箭药水，你就有了更多的动力和更多的火箭! 当你混合Pomelo月亮时，火箭发射将把你带到陌生的新世界。幸运的人将获得一个超稀有的月亮。最后，收藏家们有机会混合出一个Pomelo宇航员代币!
    - 阅读更多相关信息: [Pomelo第三季NFT探险指南](https://medium.com/@PomeloGrants/your-guide-to-the-pomelo-season-3-nft-adventure-de780edfa380#2d91)
 
-为顶级捐赠者和最成功的项目所有者准备的NFT
+为顶级捐助者和最成功的项目所有者准备的NFT
 ----------------------------------------------------
 
-顶级赠者和最成功的项目所有者会获得不可转让的NFT形式的成就徽章。成就徽章可以在未来的赛季中获得免费的Pomelo NFT和奖金!
+顶级捐助者和最成功的项目所有者会获得不可转让的NFT形式的成就徽章。成就徽章可以在未来的赛季中获得免费的Pomelo NFT和奖金!
 
-顶级捐赠者在一个赛季中为项目贡献了最多的EOS，最成功的项目所有者从匹配池中获得了最高金额的资助。
+顶级捐助者是在赛季中为项目贡献EOS数量排名靠前的人，最成功的项目所有者是在赛季中从匹配池中获得金额排名靠前的人。
 
 成就徽章：
 
--   向前25名捐赠者颁发特殊捐赠者徽章
--   授予前26--100名捐赠者的荣誉捐赠者徽章
--   根据筹集到的匹配金，向前10名赠项目所有者颁发特殊创造者的徽章
--   根据筹集到的匹配金，向前11--50名项目所有者颁发荣誉创建者徽章
+-   向前25名捐助者颁发杰出捐助徽章
+-   向前26--100名捐助者颁发荣誉捐助徽章
+-   根据筹集到的匹配金，向前10名项目所有者颁发杰出创建徽章
+-   根据筹集到的匹配金，向前11--50名项目所有者颁发荣誉创建徽章
 
 匹配池是如何分配的？
 -------------------------------------
 
 匹配池的分配是由所有社区贡献者的二次方投票结果决定的。
 
-在一个轮次结束后，Pomelo团队会彻底审核结果，并在计算最终的匹配资金分配前，取消任何欺骗性的项目和捐助的资格。合格的项目所有者需要完成 "了解你的客户"（KYC）的身份筛选以获得匹配金分配。
+在一个轮次结束后，Pomelo团队会彻底审核结果，并在最终的匹配资金分配前，取消任何欺骗性的项目和捐助的资格。合格的项目所有者需要完成KYC的身份验证以申领匹配资金。
 
 ### 谁提供的匹配资金？
 
 不同赛季的合作伙伴都是不一样的，可能包括：
 -   EOS网络基金会(ENF)
 -   .gems团队的Pomelo NFT销售额
--   上个赛季的会费
+-   上个赛季费用
 
 ### 额外的筹资机会
 
-通过参与一季又一季Pomelo，项目所有者和团队成员能够加强他们的声誉，并展示他们能够建立的东西。这可以带来更多的资助机会，就像第二季中获得ENF直接捐助的项目。
--   第二季：ENF的直接项目捐助125,000美元
+通过参与一季又一季的Pomelo，项目所有者和团队成员能够加强他们的声誉，并展示他们建设的产品。这可以带来更多的资助机会，就像第二季中获得ENF直接捐助的项目。
+-   第二季：ENF的直接项目捐助为125,000美元
 
-Season Summaries
+赛季总结
 ================
 
-Season 1
+第一季
 --------
 
-The EOS community responded enthusiastically to support the first season of Pomelo grants. Together, we raised a total of $635,869 for public goods.  
+EOS社区热情响应支持Pomelo的第一季活动。我们一共为公共产品筹集了635,869美元。
 
-Matching partners included:
--   The EOS Network Foundation: $500,000
--   .gems NFT sales: 1,000 EOS
+匹配池合作伙伴包括:
+-   EOS网络基金会:50万美元
+-   .gems NFT销售额:1,000 EOS
 
-Key stats
--   Total # of approved grants: 75
--   5,796 donations from 1,022 donors
--   Total dollars raised: $132,989 (30,759 EOS)
--   Total dollars matched: $502,867 (175,398 EOS)
+关键统计数据
+-   总 # 批准项目: 75
+-   来自1,022名捐助者的5,796笔捐助
+-   总筹集金额: $132,989 (30,759 EOS)
+-   总匹配额: $502,867 (175,398 EOS)
 
-Read more about Season 1
--   [Pomelo Season 1 Matching Pool Distribution Analysis](https://medium.com/@PomeloGrants/pomelo-season-1-matching-pool-distribution-analysis-7189145e4338)
+阅读更多关于第一季的内容
+-   [Pomelo第一季匹配池分布分析](https://medium.com/@PomeloGrants/pomelo-season-1-matching-pool-distribution-analysis-7189145e4338)
 
-Season 2
+第二季
 --------
 
-We learned from community feedback and made changes during Season 1 and Season 2 to better support grant owners and improve the donor experience. Season 2 saw increased participation with more grant owners and donors and a larger matching pool, raising a total of $1,061,724 to support public goods on EOS.  
+我们从社区反馈中吸取经验，并在第二季中做出了改变，以更好地支持项目所有者并改善捐助体验。第二季的参与度大幅增加，有更多的项目所有者和捐助者，以及更大的匹配池，共筹集了1,061,724美元，用于支持EOS上的公共产品。
 
-Matching partners included:
--   The EOS Network Foundation: $888,888.88
--   .gems NFT sales: 5,000 EOS
--   Previous season's contribution fees: 3,182 EOS
+匹配池合作伙伴包括:
+-   EOS网络基金会: $888,888.88
+-   .gems NFT销售额: 5,000 EOS
+-   上赛季费用: 3,182 EOS
 
-Key stats
--   Total # of approved grants: 140
--   7,326 donations from 1,790 donors
--   Total dollars raised: $148,836 (58,522 EOS)
--   Total dollars matched: $912,884 (704,257 EOS)
--   Total direct contributions from EOS Network Foundation: $125,000 (97,885 EOS)
+关键统计数据
+-   总 # 批准项目: 140
+-   来自1,790名捐助者的7,326笔捐助
+-   总筹集金额: $148,836 (58,522 EOS)
+-   总匹配额: $912,884 (704,257 EOS)
+-   总ENF直接捐助额: $125,000 (97,885 EOS)
 
-Read more about Season 2
--   [Pomelo Season 2 begins March 22 with $888,888 matching pool](https://medium.com/@PomeloGrants/pomelo-season-2-begins-march-22-with-888-888-matching-pool-b3880be9cc93)
--   [Pomelo Season 2 Analysis: Matching Pool Distribution](https://medium.com/@PomeloGrants/pomelo-season-2-analysis-matching-pool-distribution-98af766162f2)
--   [Claim Your Pomelo Matching Funds Now](https://medium.com/@PomeloGrants/claim-your-pomelo-matching-funds-now-6df06c0ca71a)
--   [Pomelo Season 2 in the Rear View](https://medium.com/@PomeloGrants/pomelo-season-2-in-the-rear-view-1ab933f32e78) (Team Retrospective)
+阅读更多关于第二季的内容
+-   [Pomelo第二季将于3月22日开始，匹配池总额为888,888美元](https://medium.com/@PomeloGrants/pomelo-season-2-begins-march-22-with-888-888-matching-pool-b3880be9cc93)
+-   [Pomelo第二季分析：匹配池分布](https://medium.com/@PomeloGrants/pomelo-season-2-analysis-matching-pool-distribution-98af766162f2)
+-   [申领Pomelo匹配资金](https://medium.com/@PomeloGrants/claim-your-pomelo-matching-funds-now-6df06c0ca71a)
+-   [Pomelo第二季后视镜](https://medium.com/@PomeloGrants/pomelo-season-2-in-the-rear-view-1ab933f32e78) (Team Retrospective)
 
-Season 3
+第三季
 --------
 
-Matching partners include:
--   The EOS Network Foundation: $350,000
--   .gems NFT sales: $10,000 EOS ($9,670)
--   Previous season's contribution fees: 6,738 EOS ($6,516)
+匹配池合作伙伴包括:
+-   EOS网络基金会: $350,000
+-   .gems NFT销售额: $10,000 EOS ($9,670)
+-   上赛季费用: 6,738 EOS ($6,516)
 
-Read more about Season 3
--   [Let the Pomelo Season 3 Festivities Begin](https://medium.com/@PomeloGrants/let-the-pomelo-season-3-festivities-begin-69f18d6a0d34)
--   [Your Guide to the Pomelo Season 3 NFT Adventure](https://medium.com/@PomeloGrants/your-guide-to-the-pomelo-season-3-nft-adventure-de780edfa380)
+阅读更多关于第三季的内容
+-   [Pomelo第三季活动开始](https://medium.com/@PomeloGrants/let-the-pomelo-season-3-festivities-begin-69f18d6a0d34)
+-   [Pomelo第三季NFT冒险指南](https://medium.com/@PomeloGrants/your-guide-to-the-pomelo-season-3-nft-adventure-de780edfa380)
 
 Operations
 ==========
