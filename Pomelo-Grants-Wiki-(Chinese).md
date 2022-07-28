@@ -423,58 +423,58 @@ Pomelo团队会手工审查每一个申诉。
 常见问答
 ==========================
 
-### Are Pomelo grants only available in EOS, or is there a way to create multi-currency grants?
+### Pomelo项目只能基于EOS，还是有办法创建基于其他区块链的项目?
 
--   We are planning to add other currencies for future seasons of Pomelo.
+-   我们计划在未来的Pomelo赛季添加其他货币。
 
-### Are Pomelo grants free?
+### Pomelo是免费的吗?
 
--   Yes, Pomelo grants are free, although we do deduct a 10% fee from each grant contribution as a Sybil defence mechanism. The collected fees are added to the next season's matching pool.
+-   是的，Pomelo是免费的。尽管为了防止女巫攻击，我们会从每个项目的捐助资金中扣除10%的费用。但这部分费用仍将被添加到下一个赛季的匹配池。
 
-### Is there a limit to the amount of matching funds a single grant can receive?
+### 每个项目可获得的匹配资金是否有上限?
 
--   Yes, a single grant cannot receive more than 10% of the matching pool. However, your donations still matter as the estimated amount will change as donations continue throughout the round.
+-   是的，单个项目不能获得超过匹配资金池10%的资金。然而，您的捐助仍然很重要，因为估计匹配金额将随着捐助在整个赛季中持续变化。
 
-### Where can I see my grant contribution history?
+### 我在哪里可以看到项目捐助历史?
 
--   Go to your [Pomelo profile](http://pomelo.io/profile/) and look under the [Contributions tab](https://pomelo.io/profile?tab=contributions).
+-   浏览 [Pomelo个人页面](http://pomelo.io/profile/) 并查看 [Contributions tab](https://pomelo.io/profile?tab=contributions).
 
-### Where can I increase my trust bonus?
+### 我可以在哪里增加信誉度?
 
--   You can increase your trust bonus in your Pomelo profile on the [Trust Bonus tab](https://pomelo.io/profile?tab=trust).
+-   你可以在Pomelo个人页面中增加信誉度，查看 [信誉度选项](https://pomelo.io/profile?tab=trust).
 
-### I'm trying to use Port to scan my passport with my smartphone NFC chip, but it's not working. What can I try?
+### 我试图用我的手机NFC芯片在Port扫描护照，但它不能工作。我要怎么办?
 
--   You can try holding the top of your phone towards the centre of the front cover or holding the phone right up against the inside of the open back cover. If you continue to have difficulty, contact the Port team on their [Telegram channel](https://t.me/zeropass) for help.
+-   你可以试着把手机的顶部放在护照前封面的中间，或者把手机放在打开的后封面内侧。如果您继续遇到困难，请通过他们的 [Telegram频道](https://t.me/zeropass)寻求帮助。
 
-### I accidentally created more than one Pomelo account. How do I deactivate an account?
+### 我不小心创建了多个Pomelo账号。如何停用帐户?
 
--   If you need to deactivate a Pomelo account, please email us at support@pomelo.io.
+-   如果您需要停用Pomelo帐户，请发送电子邮件至support@pomelo.io。
 
-### When pasting content in the grant description field, I get an error that I have reached the character limit, but it's because of an image I copied in (not too much text).
+### 当在项目描述字段中粘贴内容时，我得到了一个错误提示（已达到字符限制），但我只是复制了一个图像而已(不是文本)。
 
--   Sometimes when images are copied into the grant description field, they count as a lot of characters and cause this error. You can work around it by uploading your image using Pomelo's newly added image uploader. 
+-   有时，当直接将图像复制到项目描述字段时，会被算作很多字符，从而导致此错误。可以通过使用Pomelo新添加的图片上传器来上传图片。
 
-### How do I customize my Pomelo profile picture and border with NFTs?
+### 如何用NFTs个性化定义我的Pomelo头像和边框?
 
-1.  Go to the [Pomelo NFT Harvest](https://harvest.pomelo.io/) page.
-2.  Below the Asset ID fields, there is a My Assets button. Click it to look in your AtomicHub inventory.
-3.  In AtomicHub, click the NFT you want to display as your avatar (or border) and copy the 13 digit ID number.
-4.  Go back to the NFT Harvest page and paste the number in the Avatar Asset ID field (or Border Asset ID field). The # character is not required.
-5.  Click Set Avatar (or Set Border).
+1.  进入 [Pomelo NFT Harvest](https://harvest.pomelo.io/) 页面。
+2.  在 Asset ID 字段下面，有一个My Assets按钮。单击查看AtomicHub库存。
+3.  在AtomicHub中，单击您想要显示为头像(或边框)的NFT，并复制13位ID号。
+4.  回到NFT Harvest页面，将数字粘贴到Avatar Asset ID字段(或Border Asset ID字段)中。# 字符不是必需的。
+5.  点击设置虚拟头像 (或设置边框).
 
-### Do I have to complete KYC (or Know Your Client) screening as a grant owner?
+### 作为项目所有人，必须完成KYC验证吗?
 
--   Yes. You'll need to complete KYC before you claim your matching funds.
+-   是的。您需要在申领匹配资金之前完成KYC。
 
-### I have a question that's not listed here. Where do I ask it?
+### 我有一个没有被问过的问题。我该在哪里提问?
 
 -   support@pomelo.io
 
-Pomelo Glossary
+Pomelo 术语表
 ===============
 
-Terms are defined based on how they relate to Pomelo.
+术语的定义是基于它们与Pomelo的关系。
 
 ### A--D
 
