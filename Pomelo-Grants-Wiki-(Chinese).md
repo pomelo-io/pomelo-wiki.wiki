@@ -478,66 +478,66 @@ Pomelo 术语表
 
 ### A--D
 
-**Bounty** in Pomelo  is a way for grant owners to post a piece of work they need completed for their project, fund it, and find the skills in the community to complete it. (coming soon)
+**Bounty 奖励金** 在Pomelo中，奖励金是一种项目所有者张贴出来的工作任务，寻求资助并在社区中找到完成该任务的方式。(很快跟大家见面)
 
-**Collections** are portfolios of good quality Pomelo projects put together by an expert curator for people who may not have the time or the technical knowledge to evaluate the projects themselves. (coming soon)
+**Collections 收藏品** 是由专业人员为那些可能没有时间或技术知识来评估项目本身的人整理的高质量Pomelo项目组合。(很快跟大家见面)
 
-**Collusion** is a covert agreement between individuals to work together to unfairly influence the system for their own advantage. Collusion is not allowed on Pomelo.
+**Collusion 勾结共谋** 是一种个人之间的秘密协议，为了各自的利益，共谋勾结来不公平地影响系统。Pomelo不允许勾结共谋的行为。
 
-**Crowdfunding** is a way to raise funds to complete projects by enabling project owners to collect small, individual contributions from a large number of donors through an online platform like Pomelo.
+**Crowdfunding 众筹融资** 是一种通过像Pomelo这样的在线平台，让项目所有者从大量捐助者那里收集小额个人捐助，从而筹集资金完成项目的方式。
 
-**dApps** (or decentralized applications) are applications that have their data open on a blockchain instead of relying on a single computer or owner.
+**dApps** (或去中心化应用程序)是将其数据在区块链上打开的应用程序，而不是依赖于单个计算机或所有者。
 
-**DeFi** (or Decentralized Finance) is a financial system that uses cryptocurrency and blockchain technology to manage financial transactions, removing the control banks and institutions have on financial services.
+**DeFi** (或去中心化金融)是一种使用加密货币和区块链技术来管理金融交易的金融系统，消除了银行和机构对金融服务的控制。
 
 ### E--H
 
-**ENF** (or EOS Network Foundation) is a not-for-profit organization that supports the EOS network to encourage its growth and development. The ENF contributed the largest share of Pomelo's matching pool for Season 1 and 2.
+**ENF** (或EOS网络基金会)是一个非营利性组织，支持EOS网络，以鼓励EOS网络增长和发展。ENF在Pomelo第一和第二季的匹配池中贡献了最大的份额。
 
-**EOS** is a blockchain built on EOSIO technology, where anyone can develop, host, and run decentralized business applications. Some of the advantages of EOS include free to low-cost smart contract transactions and higher performance.
+**EOS** 是一个构建在EOSIO技术上的区块链，任何人都可以开发、托管和运行去中心化的业务应用程序。EOS的一些优势包括免费到低成本的智能合约交易和更高的性能。
 
-**EOS community** is a global group of blockchain enthusiasts who hold EOS tokens and develop, invest, and support EOS projects.
+**EOS社区** 是一个全球区块链爱好者集体，他们持有EOS代币，共同开发、投资和支持EOS项目。
 
-**EOS ecosystem** is the community of stakeholders and applications that support the EOS platform.
+**EOS生态系统** 是支持EOS平台的利益相关者和应用程序社区。
 
-**EOS token** is the cryptocurrency used for payment on the EOS network.
+**EOS代币** 是EOS网络上用于支付的加密货币。
 
-**EOSIO** is open source software that is used to create blockchains like EOS.
+**EOSIO** 是一款开源软件，用于创建像EOS这样的区块链。
 
-**A grant** is your proposed project for a Pomelo round. It describes the public good that you will achieve with your contributions and share of the matching pool.
+**grant 项目** 是提议的Pomelo项目，描述如何通过捐助和匹配池资金来实现公共利益。
 
-**Grant donor** is an EOS community member who contributes EOS to projects during the Pomelo round.
+**项目捐助者** 是EOS社区成员，在Pomelo期间为项目贡献EOS。
 
-**Grant owner** is an EOS community member who enters a project they want to fund through Pomelo. After the round closes, they are responsible for completing the project using contributions from the community and matching pool.
+**项目所有者** 是EOS社区成员，他们想通过Pomelo来资助自己的项目。在轮次结束后，他们负责使用筹集的资金完成项目。
 
 ### I--L
 
-**KYC** (or Know Your Client) is a screening that verifies the identity of grant owners before they are eligible to claim their matching funds.
+**KYC** (或“了解你的客户”)是一项验证，用以核实项目所有者的身份，然后才有资格申领匹配资金。
 
 ### M--P
 
-**Matching pool** (aka prize pool) is money provided by matching partners that is distributed to Pomelo grants based on the number of community contributions and the quadratic formula.
+**匹配资金池** (又名奖金池)是合作伙伴提供的资金，根据社区捐助数量和二次融资分配给Pomelo项目。
 
-**Matching partner** is a company, group, or individual that provides prize funds to support public good projects.
+**匹配池合作伙伴** 提供资金以支持公共产品建设的公司、团体或个人。
 
-**NFTs** (or non-fungible tokens) are unique assets that can have different values depending on their attributes, like their mint number. Some NFTs represent a unique item and provide proof of ownership. Pomelo NFTs are a promotional series of digital collectibles.
+**NFTs** (或不可替代的代币)是唯一的资产，可以根据其属性具有不同的价值，如铸币号。一些NFT代表一个独特的项目，并提供所有权证明。Pomelo NFT是一个推广系列的数字收藏品。
 
-**Open source web development** is where the source code is made available for use or modification by other developers or users.
+**开源web开发** 是源代码可供其他开发人员或用户使用或修改的地方。
 
-**Peer-to-peer network** (or P2P) is where computers are peers, sharing files directly between them, rather than the computer being a client and having a central server.
+**Peer-to-peer 网络** (或P2P)是指计算机是对等的，直接在它们之间共享文件，而不是计算机中有一个是客户端，有一个是中央服务器。
 
-**Public good** is a commodity or service that is provided freely to all members of society. A public good must be non-excludable and non-rivalrous, which means one person cannot exclude others from using the good, and when one person uses the good, it doesn't prevent others from using it.
+**公共产品** 是免费提供给社会所有成员的产品或服务。公共产品必须是非排他性和非竞争性的，这意味着一个人不能排斥其他人使用该产品，当一个人使用该产品时，也不会阻止其他人使用。
 
 ### Q--T
 
-**Quadratic funding** is a crowdfunding campaign where you match contributions from individuals with a pool raised from bigger donors. The greater the number of individuals that support your project, the more funds your project will receive from the matching pool.
+**二次融资** 是一种众筹活动，将个人捐助与集体捐助者筹集的资金相匹配。支持您的项目的人数越多，您的项目从匹配池中获得的资金就越多。
 
-**Quid pro quo** is when a person offers payment or other benefits in exchange for contributions to a grant. This type of exchange is not allowed on Pomelo.
+**利益交换条件** 是指支付资金或其他利益以换取对项目的捐助。这种类型的交换是不允许发生在Pomelo的。
 
-**Sybil attack** is where an attacker creates multiple fake identities or fake accounts to make contributions to grants and makes it seem as if the contributions are coming from unique users. Sybil attacks are not allowed on Pomelo.
+**女巫攻击** 是指攻击者创建多个假身份或假账户来为项目做出捐助，并使其看起来像是来自独立用户的贡献。Pomelo是不允许女巫攻击的。
 
-**Trust bonus** is a way that grant donors can increase the impact of their contributions while helping defend Pomelo against Sybil attacks. It involves validating a passport (without sharing your identity) and/or linking multiple social media accounts. The more you verify, the more your trust bonus is boosted.
+**信誉度** 是一种项目捐助者可以增加他们捐助影响力的方式，同时可以帮助保护Pomelo免受女巫攻击。包括验证护照(不共享你的身份)和/或链接多个社交媒体账户。核实得越多，信誉度就越高。
 
 ### U--Z
 
-**Web3** refers to the next phase of the internet that is decentralized and based on blockchain technology. Applications and services built on Web3 will be owned by users who will earn tokens by helping to develop and maintain them.
+**Web3** 指基于区块链技术，互联网的下一阶段是去中心化的。基于Web3构建的应用程序和服务将由用户拥有，将通过帮助开发和维护来赚取代币。
