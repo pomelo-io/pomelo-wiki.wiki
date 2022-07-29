@@ -1,6 +1,6 @@
 본 위키은 수요에 따라 수정될 수 있습니다. 업데이트 된 규정 및 내용은 다음 Pomelo 시즌의 시작과 동시에 효과가 발생합니다.
 
-Pomelo 규정을 빠르게 확인하고 싶은가요? 아래 링크로[규정, 요약](https://github.com/pomelo-io/pomelo-wiki/wiki/Pomelo-Grants-Wiki#the-rules-in-short). 참가하기 전에 아래 거래약관 [Pomelo Terms and Conditions](https://pomelo.io/terms) 을 반드시 확인하세요.
+Pomelo 규정을 빠르게 확인하고 싶은가요? 아래 링크로 들어가세요 [규정,요약](https://github.com/pomelo-io/pomelo-wiki/wiki/Pomelo-Grants-Wiki#the-rules-in-short). 참가하기 전에 아래 거래약관 [Pomelo 거래약관](https://pomelo.io/terms) 을 반드시 확인하세요.
 
 개요
 ========
@@ -8,18 +8,18 @@ Pomelo 규정을 빠르게 확인하고 싶은가요? 아래 링크로[규정, �
 Pomelo 미션
 --------------
 
-Our mission is to empower anyone to fund and build the open web. We do that by giving creators and builders the opportunity to fund their projects through four seasons of Pomelo per year. The quadratic funding mechanism allows the community to have full involvement in determining the allocation of funds.
+저희의 미션은 오픈웹을 지원 및 건설하는 매 한 사람에게 힘을 더하는 것입니다. 이 미션을 위하여, 저희는 일년에 네 시즌의 Pomelo를 통하여 크리에이터와 건설자들에게 그들의 프로젝트를 위해 자금을 모집할 기회를 드립니다. 쿼드라틱 펀딩 메커니즘은 커뮤니티가 패칭 펀드 분배에 전적으로 참여가능하도록 합니다.
 
 Pomelo란 무엇인가?
 ---------------
 
-Pomelo is an open-source crowdfunding platform that enables anyone to contribute directly to projects seeking funding. Projects that provide a public good for the EOS community will have contributions matched from a pool of funds. 
+Pomelo는 오픈소스 크라우드펀딩 플랫폼으로서 누구나 펀딩이 필요한 프로젝트에 직접 기부가 가능합니다. EOS 커뮤니티에 공공재를 제공하는 프로젝트는 매칭풀로 부터 기부를 매칭받게 됩니다. 
 
-We use quadratic funding to allocate more matching funds to the projects that receive more contributions from more unique donors. 
+쿼드라틱펀딩을 통하여 더 많은 기부자 개체로부터 기부를 받은 프로젝트가 더 많은 매칭펀드를 분배받게 됩니다. 
 
-Pomelo aims to help developers, businesses, and individuals build a reputation in the ecosystem, season after season. Grant owners are encouraged to promote their grants and build their communities, using the opportunity to get noticed by larger funding bodies. 
+Pomelo의 목표는 개발자, 비즈니스 및 개인을 도와서 여러 시즌을 거쳐 생태계에 좋은 평판을 쌓도록 돕는 것입니다.
 
-What is quadratic funding?
+쿼드라틱펀딩 이란?
 --------------------------
 
 Pomelo has two components, a crowdfunding round and a large matching pool of funds. During the crowdfund, grant owners seek donations from the community, and the community supports the projects they care about. The matching pool is distributed to grants using quadratic funding.
