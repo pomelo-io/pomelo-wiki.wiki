@@ -251,52 +251,52 @@ Pomelo 거버넌스
 Pomelo 팀 운영 
 ----------------------
 
-Any user that is signed in can create a new grant. This grant is then visible to the community but can't participate in the matching round until it's approved by the Pomelo team.
+모든 가입을 진행한 사용자는 새로운 그란트 프로젝트를 생성할 수 있습니다. 생성된 그란트는 커뮤니티에게 보여지며 Pomelo 팀의 승인을 받은 다음 매칭 라운드에 참여할 수 이씁니다.
 
-### Grant verification process
+### 그란트 인증 과정
 
-The Pomelo team is part of the grant approval process to prevent impersonation and fraudulent grants from going live on the Pomelo platform.
+흉내와 사기로 된 그란트가 Pomelo 플랫폼에 나타나는 것을 방지하기 위하여 Pomelo 팀이 그란트 승인 과정에 참여하고 있습니다.
 
-[Grant application verification process](https://www.figma.com/embed?embed_host=notion&url=https%3A%2F%2Fwww.figma.com%2Ffile%2FLCfWtnez0uLsyc3PiJ4wbB%2FWiki%3Fnode-id%3D2%253A109)
+[그란트 신청 인증 과정](https://www.figma.com/embed?embed_host=notion&url=https%3A%2F%2Fwww.figma.com%2Ffile%2FLCfWtnez0uLsyc3PiJ4wbB%2FWiki%3Fnode-id%3D2%253A109)
 
-During our verification of grants, we look for the following:
-1.  A grant follows the rules.
-2.  A grant meets the criteria for a public good.
+그란트 인증 과정에서, 저희는 아래 몇가지를 확인하게 됩니다:
+1.  규정에 부합 되는지 확인합니다.
+2.  그란트가 공공재에 부합 되는지 확인합니다.
 
-We also prevent racist, sexist, or pornographic content from being posted on the platform.
+저희는 또한 인종차별, 성별차별 및 포르노와 관련된 내용이 플랫폼에 발표되는 것을 방지합니다.
 
-New grants are put into an approval queue. The Pomelo team assigns a status (action required, approved, etc.) based on the current policy. Some of these decisions fall into a grey area, and a new precedent must be set.
+새로운 그란트는 승인될 때 까지 대기해야 합니다. Pomelo 팀은 현 정책에 의하여 부합되는 상태를  ( 액션 필요함, 통과됨, 등등) 정해 줍니다. 일부 결정은 중간지대에 속하게 되며, 새로운 선례를 만들어야만 합니다.
 
-For each new precedent, we'll define parameters and present the updated policy for ratification prior to the next round.
+새로운 선례를 위하여, 저희는 기준을 확정하고 비준을 위하여 업데이트된 정책을 다음 라운드 전에 제출합니다.
 
-### Grant review process
+### 그란트 검토 과정
 
-The grant review process is designed to prevent fraud grants. We review all grants to ensure they are eligible to receive matching funds.
+그란트 검토 과정은 거짓 그란트를 방지하도록 되있습니다. 저희는 모든 그란트에 대해 검토를 진행하며 그들이 매칭펀드를 받을 수 있는지 확인합니다.
 
-[Grant application reviewing process](https://www.figma.com/embed?embed_host=notion&url=https%3A%2F%2Fwww.figma.com%2Ffile%2FLCfWtnez0uLsyc3PiJ4wbB%2F%3Fnode-id%3D2%253A110)
+[그란트 신청 심사 과정](https://www.figma.com/embed?embed_host=notion&url=https%3A%2F%2Fwww.figma.com%2Ffile%2FLCfWtnez0uLsyc3PiJ4wbB%2F%3Fnode-id%3D2%253A110)
 
-#### What is considered a malicious action?
+#### 악의적인 행위에 해당되는 것은?
 
-Offers of payment or other benefits in exchange for contributions (quid pro quo)
+기부에 대한 보상으로 금전 또는 기타 이익을 제공하는 것 (보상 거래)
 
-A quid pro quo deal is when a grant owner offers payment or other benefits to grant donors in exchange for their contributions to a specific project. Avoid any form of quid pro quo, even reciprocating contributions on grants or offering NFTs.
+보상거래란 그란트 오너가 특정된 프로젝트에 대한 기부에 대한 보상으로 기부자에게 금전 또는 기타 이익을 제공하는 것입니다. 그 어떤 형식의 보상 거래든 모두 피면해야 하며, 프로젝트에 대한 기부 또는 NFT 제공을 통한 보상행위도 포함됩니다.
 
-Duplicate identities and impersonation
+신분을 복제하거나 흉내냄
 
-We check for evidence of the above with:
--   Fraud deterrent mechanisms
--   References
--   Web presence audit
-   -   Social media
-   -   Inspect GitHub
+이에 대한 증거로 저희는 아래 내용을 확인합니다:
+-   사기 제지 메커니즘
+-   증빙서류
+-   웹 신원 검증
+   -   소셜미디어
+   -   GitHub 검증
 
-Sybil attack
+시빌 공격
 
-We define a [Sybil attack](https://en.wikipedia.org/wiki/Sybil_attack) as:
+저희가  [시빌 공격](https://en.wikipedia.org/wiki/Sybil_attack) 에 대한 정의는 아래와 같습니다:
 
-"... a type of attack on a computer network service in which an attacker subverts the service's reputation system by creating a large number of pseudonymous identities and uses them to gain a disproportionately large influence."
+"... 컴퓨터 네트워크 서비스에 대한 일종의 공격이며, 공격자가 대량의 익명의 신분을 생성함으로써 불공평하게 큰 영향력을 작용하여 서비스의 평판을 흔드는 것입니다.  "
 
-We monitor:
+저희는 아래 내용을 감시합니다:
 -   Auth0 anti-bot account creation
 -   On-chain token transfer analysis
 -   Common user behavioural patterns
@@ -304,13 +304,13 @@ We monitor:
 -   Circulation donation pattern
 -   On-chain EOS account linking
 
-Collusion
+결탁
 
 We define collusion according to [A Flexible Design for Funding Public Goods](https://arxiv.org/pdf/1809.06421.pdf) (Buterin, Hitzig, and Weyl):
 
 "Collusion takes place when multiple agents act in their mutual interest to the detriment of other participants." 
 
-Rules, Sanctions, and Appeals
+규정, 제재 및 항소
 =============================
 
 The rules are set by the Pomelo team and established norms of the community.
