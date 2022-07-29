@@ -151,18 +151,18 @@ NFT 축제에 참가하세요! 매 시즌의 시작에 앞서, .gems 팀이 NFT 
 상위 기부자와 가장 성공적인 그란트 오너를 위한 NFTs  
 ----------------------------------------------------
 
-상위 기부자 및 가장 성공적인 그란트 오너는 전송불가한 형식의 NFT로 된 성과뱃지를 받게 됩니다. 성과뱃지를 통하여 앞으로의 시즌에서 무료 Pomelo NFT 와 보너스를 얻을 수 있습니다!
+상위 기부자 및 가장 성공적인 그란트 오너는 전송불가한 형식의 NFT로 된 성과 뱃지를 받게 됩니다. 성과 뱃지를 통하여 앞으로의 시즌에서 무료 Pomelo NFT 와 보너스를 얻을 수 있습니다!
 
-Top donors contribute the most EOS to grants in a season, and most successful owners achieve the highest amount from the matching pool.
+탑 기부자는 한 시즌에서 가장 많은 EOS를 프로젝트에 기부한 사람들이며, 가장 성공적인 오너는 가장 높은 매칭풀 분배를 획득한 사람들입니다.
 
-Achievement badges:
+성과 뱃지:
 
--   Exceptional Donor badge awarded to top 25 donors
--   Honorable Donor badge awarded to top 26--100 donors
--   Exceptional Creator badge awarded to top 10 grant creators, based on matching amounts raised
--   Honorable Creator badge awarded to top 11--50 grant creators, based on matching amounts raised
+-   우수 기부자 뱃지를 상위 25 기부자에게 장려
+-   영예 기부자 뱃지를 상위 26–100 기부자에게 장려
+-   우수 크리에이터 뱃지를 상위 10 프로젝트 크리에이터에게 장려하며 모집한 매칭풀 금액을 기준으로 함
+-  영예 크리에이터 뱃지를 상위 11–50 프로젝트 크리에이터에게 장려하며 모집한 매칭풀 금액을 기준으로 함
 
-How is the matching pool distributed?
+매칭풀은 어떤 방식으로 분배되는가? 
 -------------------------------------
 
 Matching pool distribution is determined by quadratic voting results from all community contributors.
