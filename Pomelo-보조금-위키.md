@@ -54,20 +54,20 @@ QF가 가진 힘은 바로 작은 기부를 상당한 정도 확대하기 때문
 공공재란 무엇인가?
 ----------------------
 
-To be approved as a Pomelo grant and be eligible to receive donor and matching contributions, a project must be a public good. Read all about public goods in [What's a public good?](https://medium.com/@PomeloGrants/whats-a-public-good-acefa59fa2c6)
+Pomelo 그란트에 통과되고 기부와 매칭자금을 받을수 있으려면 참가 프로젝트는 반드시 공공재 여야 합니다. 공공재에 관해서 알아보세요 [공공재란 무엇인가?](https://medium.com/@PomeloGrants/whats-a-public-good-acefa59fa2c6)
 
-There are two main requirements:
-1.  Non-rivalrous means there is always enough of the good to go around, and it doesn't run out as more people use it. In other words, you don't have to compete with others for a public good.
-2.  Non-excludable means the good and its benefits are available to all, and people cannot prevent others from using it.
+공공재에 부합되는 가장 중요한 두가지 조건:
+1.  비경쟁성이 뜻하는 것은 항상 충족한 상품이 있으므로 더 많은 사람이 사용해도 부족하지 않다는 것입니다. 다시말해, 공공재를 두고 다른 사람과 경쟁할 필요가 없다는 것입니다. 
+2.  비배타성이 뜻하는 것은 상품 및 상품의 이익이 모두에게 제공되며, 다른 사람의 사용을 막을 수 없음을 말합니다. 
 
-A valid public good:
--   Is values-based: it supports values your community cares about.
--   Has longevity: it's achievable and maintainable.
--   Creates positive externalities: it benefits a public beyond an immediate set of users.
+유효한 공공재:
+-   가치에 기반됨: 커뮤니티가 중요히 여기는 가치를 지지한다.
+-   지속성이 있음: 도달할 수 있으며 또한 유지될 수 있다.
+-   긍정적인 외부효과 창조: 직접적인 사용자뿐만 아닌 대중에게 이익을 제공한다.
 
-Examples of public goods listed on Pomelo:
+Pomelo위의 공공재 예시:
 
-- Infrastructure
+- 기초시설
     - Developing and maintaining hardware and software components that benefit the EOS ecosystem
 - Developer tooling
     - Programs and toolkits that enable developers to more easily build on EOS
