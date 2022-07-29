@@ -68,90 +68,90 @@ Pomelo 그란트에 통과되고 기부와 매칭자금을 받을수 있으려�
 Pomelo위의 공공재 예시:
 
 - 기초시설
-    - Developing and maintaining hardware and software components that benefit the EOS ecosystem
-- Developer tooling
-    - Programs and toolkits that enable developers to more easily build on EOS
-- Arts & media
-    - News, magazines, film, music, visual art, etc. on EOS
-- Community
-    - Raising awareness of EOS and promoting our community
-- Education
-    - Providing educational resources for EOS and Web3
-- Security
-    - Monitoring and auditing of systems and smart contracts
-- Ecosystem growth
-    - Providing support services for the EOS network
+    - EOS 생태에 이로운 하드웨어 및 소프트웨어 부품 개발 및 유지
+- 개발툴
+    - 개발자가 EOS 위에서 더 편리하게 개발하도록 하는 프로그램 및 툴키트
+- 아트 & 미디어
+    - EOS에 위치한 뉴스, 매거진, 영화, 음악, 비주얼 아트 등등
+- 커뮤니티
+    - EOS에 대한 인식을 높이고 커뮤니티 홍보
+- 교육
+    - EOS 및 Web3 을 위한 교육 자원 제공
+- 보안
+    - 시스템 및 스마트계약에 대한 모티터링 및 감사
+- 생태계 성장
+    - EOS 네트워크를 지지하는 서비스 제공
 - DeFi
-    - Decentralized finance tools for trading and investment
-- Governance
-    - Managing decentralized autonomous organizations (DAOs) and smart organizations 
-- Privacy
-    - Protecting data on EOS
+    - 트레이딩 및 투자를 위한 탈중앙 재정 툴
+- 거버넌스
+    - 탈중앙화 및 자율적 조직 (DAOs) 와 스마트 조직에 대한 경영
+- 개인정보
+    - EOS위의 정보 보호
 
-What is a matching round?
+매칭라운드란?
 -------------------------
 
-A round is a phase that enables individual community contributors to vote for their favourite projects by donating and pushing them ahead in the funding round.
+한 개 라운드란 커뮤니티이 개인 기부자가 자신이 좋아하는 프로젝트에 기부하고 펀딩라운드에서 앞자리로 떠밀어줌으로써 프로젝트에 투표하는 단계를 말합니다.
 
 <img width="1283" alt="Screen Shot 2022-07-17 at 11 03 07 AM" src="https://user-images.githubusercontent.com/37008057/179404370-ca5ca5a3-3235-4926-84e3-ea9e70bd904d.png">
 
-[Round architecture displays](https://www.figma.com/embed?embed_host=notion&url=https%3A%2F%2Fwww.figma.com%2Ffile%2FLCfWtnez0uLsyc3PiJ4wbB%2F%3Fnode-id%3D2%253A290)
+[라운드 구조 전시](https://www.figma.com/embed?embed_host=notion&url=https%3A%2F%2Fwww.figma.com%2Ffile%2FLCfWtnez0uLsyc3PiJ4wbB%2F%3Fnode-id%3D2%253A290)
 
-### The round lifecycle
+### 라운드 주기
 
--   Four rounds per year
--   Each round lasts about 3 weeks
+-   일년에 네 라운드
+-   매 라운드가 3 주 정도 진행됨
 
-### Season breakdown
+### 시즌 절차
 
-There are 13 weeks per season:
--   5 weeks of preparation before the round begins (announce matching pool amount, official dates, NFT sales) 
+매 시즌마다 13 주의 시간이 주어집니다:
+-   라운드 시작전,5 주의 준비 (매칭풀 금액 발표, 공식 일정, NFT 판매) 
 
 ![1*VOaWFYb6vJi_DCrYX0wYEQ](https://user-images.githubusercontent.com/37008057/179404548-b9ae0c18-4bae-4528-876c-e7482118a12c.png)
 
--   3 weeks of applications
--   3 weeks of donations (donations open after 1 week of applications)
--   3 weeks of post-round analysis, appeals, matching pool distribution, retrospective activity 
+-   3 주의 신청기간
+-   3 주의 기부기간 (신청이 시작된지 1 주 뒤에 기부가 시작됩니다)
+-   3 주의 라운드 분석, 항소, 매칭풀 분배, 회고
 
-Season stages:
+시즌 단계:
 
-1.  Announce season starting date and matching pool (funding prize)
-2.  Pomelo NFT festivities
-3.  Begin accepting grant applications
-4.  Verify grant applications
-5.  Approve or deny grant applications
-6.  Activate grants
-7.  Open round
-8.  Community starts contributing to grants
-9.  Apply QF formula
-10. Participants can report grants for violation of Pomelo's rules
-11. Pomelo team reviews grants
-12. Close round
-13. Analyze results
-14. Release analysis report and matching pool distribution 
-15. Review appeals
-16. Pay out funds
+1.  시즌 시작 날짜 및 매칭풀 발표 (펀딩 보상)
+2.  Pomelo NFT 축제
+3.  프로젝트 신청 접수
+4.  프로젝트 신청 검증
+5.  프로젝트 신청 통과 또는 거절
+6.  그란트 활성화
+7.  라운드 오픈
+8.  커뮤니티의 프로젝트 기부가 시작
+9.  QF 공식 적용
+10. Pomelo규정을 위반한 프로젝트에 대하여 참가자들은 신고 가능
+11. Pomelo 팀이 프로젝트 리뷰
+12. 라운드 마감
+13. 결과 분석
+14. 분석보고 및 매칭풀 분배 발표 
+15. 항소 검토
+16. 펀딩 지불
 
-Pomelo NFT sales
+Pomelo NFT 판매
 ----------------
 
-Join the NFT festivities! Leading up to each season, the .gems team releases a collectible NFT series to engage the community and promote Pomelo. 
+NFT 축제에 참가하세요! 매 시즌의 시작에 앞서, .gems 팀이 NFT 수집품 시리즈를 출시하여 커뮤니티가 참여하도록 하며 Pomelo를 위해 홍보를 진행합니다. 
 
-All NFT sales are donated to that season's matching pool. Participants are able to join an NFT adventure and support public goods on Pomelo at the same time.
+모든 NFT 판매는 해당 시즌의 매칭풀에 기부됩니다. 참가자들은 NFT 어드벤처에 참여함으로써 Pomelo 의 공공재를 지지하게 됩니다.
 
-- **In Season 1**, NFT collectors blended 4 ingredients (seeds, soil, water, and sun) to grow a Pomelo Tree NFT, which then grew Juicy Pomelo NFTs. Once collectors claimed 4 Juicy Pomelos, they were able to blend them with a Pomelo Tree and create a Golden Pomelo!
-   - Read more: [EOS Hot Sauce #115](https://eosnation.io/eos-hot-sauce-115/) > Pomelo NFT Series: Sold Out!
+- **시즌 1 에서 **, NFT 수집자들은 4 가지 재료를 혼합하여 (종자, 배양토, 물, 태양 ) 포멜로 트리 NFT를 혼합할 수 있으며, 이는 쥬시 포멜로 NFTs르 만들수 있습니다. 4 개의 쥬시 포멜로를 획득한 수집자는, 이들을 포멜로 트리와 혼합 진행하여 골든 포멜로를 제작할 수 있습니다.!
+   - 상세 내용: [EOS 핫소스 #115](https://eosnation.io/eos-hot-sauce-115/) > Pomelo NFT 시리즈: 매진!
 
-- **In Season 2**, NFT collectors blended 4 Kimberlites and 1 Grant Collectible to create the mysterious Diamond Potion. Each potion created 7 Diamond Fragments, which could be blended with a Golden Pomelo (from Season 1) to create a Golden Diamond Potion and more Diamond Fragments! The final NFT of the series was a stunning Diamond Pomelo, forged by combining 5 Diamond Fragments and 1 Diamond Potion.
-   - Read more: [Pomelo Season 2 NFT Series](https://eosnation.io/pomelo-season2-nfts/)
+- **시즌 2 에서**, NFT 수집자들은 킴버라이트 4 개와 그란트 수집품 한 개를 혼합하여 신비로운 다이아몬드 포션을 혼합할 수 있습니다. 매 포션마다 7 개의 다이아몬드 파편을 생성하며, 골든 포멜로와 (시즌 1에서 얻은)  혼합시 골든 다이아몬드 포션을 생성하며 이를 통해 더 많은 다이아몬드 파면을 얻게됩니다! 이 시리즈의 마감을 장식한 NFT는 눈부신 다이아몬드 포멜로이며, 다섯개의 다이아몬드 파편과 한개의 다이아몬드 포션으로 제작됩니다. 
+   - 상세 내용: [Pomelo 시즌 2 NFT 시리즈](https://eosnation.io/pomelo-season2-nfts/)
 
-- **In Season 3**, NFT collectors are blending 4 Carbon NFTs and 1 Grant Collectible to create a Rocket Potion, which generates Rocket NFTs. Boost your Rocket Potion with a Diamond Pomelo and you've got more power--and more rockets! The rocket launch will bring you to strange new worlds as you blend Pomelo Moons. Some lucky people will reach an Ultra Rare Moon. And finally, collectors have the chance to blend a Pomelo Astronaut Token!
-   - Read more: [Your Guide to the Pomelo Season 3 NFT Adventure](https://medium.com/@PomeloGrants/your-guide-to-the-pomelo-season-3-nft-adventure-de780edfa380#2d91)
+- **시즌 3 에서 **, NFT 수집자들은 탄소 NFT 4 개와 그란트 수집품 1 개를 혼합하여 로겟포션을 제작하며, 이를 통해 로켓 NFT를 생성해 냅니다. 다이아몬드 포멜로를 통하여 로켓포션을부스팅할 수 있으며 더 많은 파워 및 더 많은 로켓을 생성하게 됩니다! 로켓을 발사하여 미지의 세계를 탐구하실 수 있으며 이로써 포멜로 문(Moon)을 혼합하게 됩니다. 일부 운이 좋은 사람들은 울트라 문(Moon)에 도달할 수 있습니다. 그리고 마지막으로, 수집자들은 포멜로 우주비행사 토큰을 혼합할 기회도 있습니다!  
+   - 상세 내용: [Pomelo 시즌 3 NFT 어드벤처 가이드](https://medium.com/@PomeloGrants/your-guide-to-the-pomelo-season-3-nft-adventure-de780edfa380#2d91)
 
-NFTs for top donors and most successful grant owners
+상위 기부자와 가장 성공적인 그란트 오너를 위한 NFTs  
 ----------------------------------------------------
 
-Top donors and most successful grant owners receive achievement badges in the form of non-transferable NFTs. The achievement badges earn free Pomelo NFTs and bonuses in future seasons!
+상위 기부자 및 가장 성공적인 그란트 오너는 전송불가한 형식의 NFT로 된 성과뱃지를 받게 됩니다. 성과뱃지를 통하여 앞으로의 시즌에서 무료 Pomelo NFT 와 보너스를 얻을 수 있습니다!
 
 Top donors contribute the most EOS to grants in a season, and most successful owners achieve the highest amount from the matching pool.
 
