@@ -22,25 +22,25 @@ Pomelo의 목표는 개발자, 비즈니스 및 개인을 도와서 여러 시�
 쿼드라틱펀딩 이란?
 --------------------------
 
-Pomelo has two components, a crowdfunding round and a large matching pool of funds. During the crowdfund, grant owners seek donations from the community, and the community supports the projects they care about. The matching pool is distributed to grants using quadratic funding.
+Pomelo는 두 개의 구성 요소가 있는데, 크라우드펀딩 라운드와 거대한 매칭풀 자금입니다.크라우드펀딩 기간에 그란트 오너는 커뮤니티의 기부를 찾으며, 커뮤니티는 그들이 관심갖는 프로젝트를 지지할 수 있습니다. 매칭풀은 쿼드라틱펀딩을 통하여 프로젝트에 분배됩니다.
 
-[Quadratic funding](https://wtfisqf.com/?grant=&grant=&grant=&grant=&match=1000) (QF) is the optimal way of funding public goods in a democratic society. Inspired by Gitcoin, Pomelo employs QF as a funding mechanism for digital public goods.
+[쿼드라틱펀딩](https://wtfisqf.com/?grant=&grant=&grant=&grant=&match=1000) (QF)은 민주적인 사회에서 공공재에 기부하는 최적의 방식입니다. Gitcoin 에서 영감을 받아,Pomelo 는 QF를 디티털 공공재를 위한 펀딩 메커니즘으로 사용하였습니다.
 
-The QF mechanism means that the number of contributions and the total amount contributed to the project influence the total amount allocated from the matching pool. The greater the number of community members that support a project, the more funds the project will receive from the matching pool. Even lower value contributions can result in a high matched amount.
+QF 메커니즘이 의미하는 것은 기부 수량과 총 기부금액이 프로젝트에 분배되는 매칭풀 금액에 영향주는 것입니다. 프로젝트를 지지하는 커뮤니티 멤버의 인수가 많을 수록 프록젝트가 받게되는 매칭풀 금액은 더 많아집니다. 보다 낮은 가치의 기부일지라도 높은 매칭 금액을 이룰수 있습니다.
 
-### Why quadratic funding through Pomelo matters
+### Pomelo에 있어서 쿼드라틱펀딩의 중요성
 
-Pomelo allows the community to determine which grants receive the most funds. When community members donate funds to a grant, they signal their support for it, becoming a vote for its importance. Their participation determines how much of the matching pool a grant receives, and because of the QF mechanism, their vote has a quadratic impact.
+Pomelo 는 커뮤니티 스스로가 어떤 프로젝트에 가장 많은 펀딩이 주어질지 결정하도록 합니다. 커뮤니티 멤버가 프로젝트에 기부함으로써 그들은 프로젝트에 대한 지지를 보여주며 이로인한 투표를 진행하는 것과 같습니다. 그들의 참여가 프로젝트가 얼마만한 매칭풀을 분배받을지 결정하며, QF 메커니즘으로 인하여,그들의 투표는 쿼드라틱 작용을 하게 됩니다.
 
-Pomelo supports open source web development, but beyond that, we view Pomelo as a vital experiment in QF. Testing is important because we believe QF is a potential future approach to allocate public resources.
+Pomelo는 오픈소스 웹 발전을 지지하며, 또한, 저희는 Pomelo를 QF에 대한 생동한 실험으로 간주합니다. 테트스가 의미를 가지는 이유는 저희는 QF가 미래에 공공자원을 분배하는 가능한 방식이라고 믿기 때문입니다.
 
-Each round offers more opportunity for our community to learn and test the system together, while the stakes get increasingly higher as the rounds become more successful. We believe it's crucial to pause and reflect on all aspects of the round---the accomplishments and the challenges---as part of our quarterly grant round cadence. In doing so, we learn how to improve the integrity of the system and the transparency of the process.
+매 라운드는 커뮤니티가 다같이 시스템을 요해하고 테스트 할수 있는 기회를 제공하며, 라운드가 더욱 성공적일 수록 스테이크는 현저히 높아지게 됩니다. 잠시 멈추어 라운드의 모든 측면에 대해 사고해 볼 필요가 있다고 생각합니다--- 모든 성과 및 도전---이는 저희의 매 분기 그란트 라운드의 마침입니다.이렇게 함으로써, 저희는 시스템의 진실성과 과정의 투명함을 높이기 위한 방법을 알아갈수 있습니다.
 
-### Protecting Pomelo integrity 
+### Pomelo 진실성을 보호하다
 
-QF is potent as it amplifies the contributions of small donors considerably. Still, it comes with the challenge of preventing people from unfairly influencing the system through Sybil and collusion attacks. This is why identity verification for grant owners and grant donors is vital. 
+QF가 가진 힘은 바로 작은 기부를 상당한 정도 확대하기 때문입니다. 사람들의 시빌과 결탁 공격을 통한 시스템에 대한 불공평한 영향은 여전히 존재하며 이를 방지하는 것은 하나의 도전입니다. 때문에 그란트 오너 및 그란트 기부자가 개인신원 인증을 진행하는 것이 더없이 중요합니다.
 
-Each round, our team identifies and categorizes attacks aimed at gaming the system, so that moving forward, our community has a defence against them. That way, we can scale up the positive impact of QF.
+매 라운드 마다 저희 팀은 시시템을 속이려는 공격에 대하여 검측 및 분류를 진행하며, 이를 통해 앞으로 우리의 커뮤니티가 이런 공격을 방어할 수 있도록 합니다. 이런 방식으로 저희는 QF의 긍정적인 영향을 확대할 수 있습니다.
 
 One way we can counter Sybil attacks is through donor adoption of the trust bonus (Pomelo's identity verification tool). The trust bonus increases the impact of donor contributions while helping defend Pomelo against Sybil attacks. There are multiple ways to increase your trust bonus: you can validate your passport (without sharing your personal information) and/or link several social media accounts.
 
