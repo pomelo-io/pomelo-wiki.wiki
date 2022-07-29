@@ -165,91 +165,90 @@ NFT 축제에 참가하세요! 매 시즌의 시작에 앞서, .gems 팀이 NFT 
 매칭풀은 어떤 방식으로 분배되는가? 
 -------------------------------------
 
-Matching pool distribution is determined by quadratic voting results from all community contributors.
+매칭풀 분배는 전체 커뮤니티 기부의 쿼드라틱 투표 결과에 의해 결정됩니다.
 
-After a round ends, the Pomelo team thoroughly audits the results and disqualifies any deceptive grants or contributions before calculating the final matching pool allocation. Qualified grant owners need to complete Know Your Client (KYC) identity screening to receive their matching allocation.
+한 개 라운드가 결속된 다음, Pomelo 팀은 결과를 자세히 검토하여 거짓된 그란트와 기부를 실격시키며 그뒤로 최종 매칭풀 배정을 산출합니다. 자격에 부합되는 그란트 오너는 Know Your Client (KYC) 신분 검증을 완성해야만 그들의 매칭 금액을 받을 수 있습니다. 
 
-### Who provides the matching pool funds?
+### 매칭풀 펀드를 제공하는 사람은?
 
-Partners may vary from season to season but may include:
--   EOS Network Foundation (ENF)
--   The .gems team's Pomelo season NFT sales
--   Previous season's contribution fees
+시즌마다 파트너가 부동할 수 있지만 아래 몇몇이 가능한 제공자입니다:
+-   EOS 네트원크 재단 (ENF)
+-   .gems 팀의 Pomelo 시즌 NFT 판매
+-   지난 시즌의 기부 비용
 
-### Additional opportunities for funding
+### 추가적인 펀딩 기회
 
-By participating in Pomelo, grant owners and team members are able to strengthen their reputations and show what they can build, season after season. This can lead to even more funding opportunities, like the grants that received direct contributions from the ENF in Season 2.
--   Season 2: $125,000 direct grant contributions from the ENF
+Pomelo에 참여함으로써 그란트 오너 및 팀멤버들은 여러 시즌을 거쳐 그들의 평판을 세우고 그들이 무엇을 구축할 수 있는지를 보여주게 됩니다. 이는 더 많은 펀딩 기회로 이어지며, 예를 들면 일부 프로젝트는 시즌 2에서 ENF의 직접 기부를 받게 되었습니다. - 시즌 2: ENF 로 부터의 $125,000 달러의 프로젝트에 대한 직접 기부
 
-Season Summaries
+시즌 요약
 ================
 
-Season 1
+시즌 1
 --------
 
-The EOS community responded enthusiastically to support the first season of Pomelo grants. Together, we raised a total of $635,869 for public goods.  
+EOS 커뮤니티는 첫 시즌의 Pomelo 그란트에 열성적인 지지를 보여 주었습니다. 저희는 공공재를 위하여, 총 $635,869 달러를 모집하였습니다.
 
-Matching partners included:
--   The EOS Network Foundation: $500,000
--   .gems NFT sales: 1,000 EOS
+매칭 파트너:
+-   EOS 네트워크 재단: $500,000
+-   .gems NFT 판매: 1,000 EOS
 
-Key stats
--   Total # of approved grants: 75
--   5,796 donations from 1,022 donors
--   Total dollars raised: $132,989 (30,759 EOS)
--   Total dollars matched: $502,867 (175,398 EOS)
+중요한 수치
+-   통과된 프로젝트 총 수량: 75
+-   1,022명 기부자로 부터의 5,796개 기부
+-   모집된 총 달러금액: $132,989 (30,759 EOS)
+-   매칭된 총 달러금액: $502,867 (175,398 EOS)
 
-Read more about Season 1
--   [Pomelo Season 1 Matching Pool Distribution Analysis](https://medium.com/@PomeloGrants/pomelo-season-1-matching-pool-distribution-analysis-7189145e4338)
+시즌 1 상세 내용 읽어보기
+-   [Pomelo 시즌 1 매칭풀 분배에 대한 분석](https://medium.com/@PomeloGrants/pomelo-season-1-matching-pool-distribution-analysis-7189145e4338)
 
-Season 2
+시즌 2
 --------
 
-We learned from community feedback and made changes during Season 1 and Season 2 to better support grant owners and improve the donor experience. Season 2 saw increased participation with more grant owners and donors and a larger matching pool, raising a total of $1,061,724 to support public goods on EOS.  
+그란트 오너에 대한 지지를 증가하고 기부 체험을 향상시키기 위하여 저희는 커뮤니티 피드백에서 많은 것을 배우며 시즌 1 과 시즌 2 를 거쳐 여러 수정을 진행하였습니다. 시즌 2 에는 더 많은 참여가 있었는데 이는 증가된 그란트 오너와 기부자, 그리고 더 커진 매칭풀에서 알수 있으며, EOS 공공재를 위하여 총 $1,061,724 달러를 모집하였습니다.
 
-Matching partners included:
--   The EOS Network Foundation: $888,888.88
--   .gems NFT sales: 5,000 EOS
--   Previous season's contribution fees: 3,182 EOS
+매칭 파트너:
+-   EOS 네트워크 재단: $888,888.88
+-   .gems NFT 판매: 5,000 EOS
+-   지난 시즌의 기부 비용: 3,182 EOS
 
-Key stats
--   Total # of approved grants: 140
--   7,326 donations from 1,790 donors
--   Total dollars raised: $148,836 (58,522 EOS)
--   Total dollars matched: $912,884 (704,257 EOS)
--   Total direct contributions from EOS Network Foundation: $125,000 (97,885 EOS)
+중요한 수치
+-   통과된 프로젝트 총 수량: 140
+-   1,790 명 기부자로 부터의 7,326 개 기부
+-   모집된 총 달러 금액: $148,836 (58,522 EOS)
+-   매칭된 총 달러 금액: $912,884 (704,257 EOS)
+-   EOS 네트워크 재단의 총 직접기부 금액: $125,000 (97,885 EOS)
 
-Read more about Season 2
--   [Pomelo Season 2 begins March 22 with $888,888 matching pool](https://medium.com/@PomeloGrants/pomelo-season-2-begins-march-22-with-888-888-matching-pool-b3880be9cc93)
--   [Pomelo Season 2 Analysis: Matching Pool Distribution](https://medium.com/@PomeloGrants/pomelo-season-2-analysis-matching-pool-distribution-98af766162f2)
--   [Claim Your Pomelo Matching Funds Now](https://medium.com/@PomeloGrants/claim-your-pomelo-matching-funds-now-6df06c0ca71a)
--   [Pomelo Season 2 in the Rear View](https://medium.com/@PomeloGrants/pomelo-season-2-in-the-rear-view-1ab933f32e78) (Team Retrospective)
+시즌 2 에 관한 상세 내용 읽어보기
+-   [Pomelo 시즌 2 가 3월 22일 $888,888 매칭풀로 시작되다](https://medium.com/@PomeloGrants/pomelo-season-2-begins-march-22-with-888-888-matching-pool-b3880be9cc93)
+-   [Pomelo 시즌 2 분석 보고: 매칭풀 분배](https://medium.com/@PomeloGrants/pomelo-season-2-analysis-matching-pool-distribution-98af766162f2)
+-   [당신의 Pomelo 매칭 펀드를 신청 획득하세요](https://medium.com/@PomeloGrants/claim-your-pomelo-matching-funds-now-6df06c0ca71a)
+-   [Pomelo 시즌 2 되돌아보기](https://medium.com/@PomeloGrants/pomelo-season-2-in-the-rear-view-1ab933f32e78) (Team Retrospective)
 
-Season 3
+시즌 3
 --------
 
-Matching partners include:
--   The EOS Network Foundation: $350,000
--   .gems NFT sales: $10,000 EOS ($9,670)
--   Previous season's contribution fees: 6,738 EOS ($6,516)
+매칭 파트너:
+-   EOS 네트워크 재단: $350,000
+-   .gems NFT 판매: $10,000 EOS ($9,670)
+-   지난 시즌 기부 비용: 6,738 EOS ($6,516)
 
-Read more about Season 3
--   [Let the Pomelo Season 3 Festivities Begin](https://medium.com/@PomeloGrants/let-the-pomelo-season-3-festivities-begin-69f18d6a0d34)
--   [Your Guide to the Pomelo Season 3 NFT Adventure](https://medium.com/@PomeloGrants/your-guide-to-the-pomelo-season-3-nft-adventure-de780edfa380)
+시즌 3 상세 내용 읽어보기
+-   [Pomelo 시즌 3 축제가 시작되었습니다](https://medium.com/@PomeloGrants/let-the-pomelo-season-3-festivities-begin-69f18d6a0d34)
+-   [Pomelo 시즌 3 NFT 어드벤처 가이드](https://medium.com/@PomeloGrants/your-guide-to-the-pomelo-season-3-nft-adventure-de780edfa380)
 
-Operations
+운영 방식
 ==========
 
-About Pomelo governance
+Pomelo 거버넌스
 -----------------------
 
-- The Pomelo team's mission is to provide a way to fund digital public goods and serve the Web3 community, whether by stopping Sybil attacks, improving grants discoverability, or defining the kinds of public goods that can be funded. We are the stewards of Pomelo city.
-- The Pomelo team helps build appropriate governance processes and manages modifications, community feedback integration, and other needs as they arise to improve fraud and collusion prevention.
-- Pomelo uses quadratic funding to determine matching pool allocation to individual grants. Approval of the payout is facilitated by the Pomelo team through a governance proposal. After the proposal is accepted by the matching partners, grant owners claim their matching funds from our claim smart contract. 
-- We're building on the success of Gitcoin. Our rules and this wiki come from what we've learned observing its success. We will adjust the rules over time as we gather our own data.
-- We're working towards decentralizing Pomelo's grant administration to give the greater EOS community the opportunity to participate more in Pomelo governance.
+- Pomelo 팀의 미션은 디지털 공공재를 지원하고 Web3 커뮤니티를 도울수 있는 방법을 제공하는 것이며, 그 속에는 시빌 공격을 제지하고, 그란트의 검색 용이성을 향상시키고, 펀딩받을수 있는 공공재 종류에 대해 정의를 내리는 등등이 포함됩니다. 저희는 Pomelo 시티의 간사입니다.
+- Pomelo 팀은 합리한 거버넌스 프로세스를 구축하도록 노력하며, 수정, 커뮤니티 피드백 통합 및 기타 수요를 관리하며 사기와 결탁에 대한 방지를 증가하도록 노력합니다.
+- Pomelo 는 쿼드라틱 펀딩을 통하여 각 그란트에 배정되는 매칭풀 금액을 결정합니다. 지불 승인은 Pomelo 팀의 거버넌스 프로포즐을 통하여 실행됩니다. 매칭 파트너가 프로포즐을 받으들이면, 그란트 오너는 저희의 클레임 스마트 계약을 통하여 그들의 매칭펀드를 신청 획들할 수 있습니다. 
+- 저희의 구축은 Gitcoin 의 성공을 토대로 한 것입니다. 저희의 규정 및 이 위키는 저희가 그의 성공에 대한 연구에서 형성됬습니다. 저희가 자신의 데이터를 축적해 가면서 규정에 대하여 조정을 할 것입니다.
+- 저희는 Pomelo의 그란트 행정 관리를 탈중앙화 하도록 노력하고 있으며 보다 더 힘있는 EOS 커뮤니티에게 Pomelo 거버넌스에 참여할수 있는 기회를 드리려고 합니다.
 
-Pomelo team operations
+Pomelo 팀 운영 
 ----------------------
 
 Any user that is signed in can create a new grant. This grant is then visible to the community but can't participate in the matching round until it's approved by the Pomelo team.
