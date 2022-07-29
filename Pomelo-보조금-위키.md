@@ -1,16 +1,16 @@
-This wiki will be revised and updated as needed. The updated rules or content will take effect at the start of the next Pomelo season.
+본 위키은 수요에 따라 수정될 수 있습니다. 업데이트 된 규정 및 내용은 다음 Pomelo 시즌의 시작과 동시에 효과가 발생합니다.
 
-Are you looking for a quick reference for the Pomelo rules? Skip to [The rules, in short](https://github.com/pomelo-io/pomelo-wiki/wiki/Pomelo-Grants-Wiki#the-rules-in-short). Please ensure you also refer to the [Pomelo Terms and Conditions](https://pomelo.io/terms) before participating.
+Pomelo 규정을 빠르게 확인하고 싶은가요? 아래 링크로[규정, 요약](https://github.com/pomelo-io/pomelo-wiki/wiki/Pomelo-Grants-Wiki#the-rules-in-short). 참가하기 전에 아래 거래약관 [Pomelo Terms and Conditions](https://pomelo.io/terms) 을 반드시 확인하세요.
 
-Overview
+개요
 ========
 
-Pomelo mission
+Pomelo 미션
 --------------
 
 Our mission is to empower anyone to fund and build the open web. We do that by giving creators and builders the opportunity to fund their projects through four seasons of Pomelo per year. The quadratic funding mechanism allows the community to have full involvement in determining the allocation of funds.
 
-What is Pomelo?
+Pomelo란 무엇인가?
 ---------------
 
 Pomelo is an open-source crowdfunding platform that enables anyone to contribute directly to projects seeking funding. Projects that provide a public good for the EOS community will have contributions matched from a pool of funds. 
