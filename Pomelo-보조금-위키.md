@@ -323,33 +323,33 @@ Pomelo 팀 운영
 -   모든 사용자는 (Pomelo 에 가입 ) 새로운 그란트 프로젝트를 생성할 수 있습니다.
 -   Pomelo 팀은 각 그란트를 검토하고 매칭 라운드의 참여 여부를 승인 또는 거절합니다.
 
-Pre-round, a grant may be denied because:
--   The grant does not comply with the eligibility criteria (e.g., not a public good).
--   There is a new situation that the current criteria does not address.
+란운드 전단계에서, 그란트가 아래 이유로 거절될 수 있습니다:
+-   그란트가 자격 표준에 부합되지 않음(예, 공공재가 아님 ).
+-   새로운 상황으로 하여 현재의 기준이 더이상 적용되지 않음.
 
-During the round, if a grant or its contributions violate Pomelo's rules, the grant may:
--   Have its matching allocation reduced or nullified
--   Be disqualified
+라운드 진행 중, 그란트 또는 기부가 Pomelo 규정을 위반할 시:
+-   매칭 금액을 감소하거나 무효로 함.
+-   실격됨.
 
-### Grant donors
+### 그란트 기부
 
--   Users are not reviewed upon activation on the platform. They are only reviewed when we or other users flag them for presenting as fraudulent or a Sybil attack.
--   Users in violation of the rules or values of the ecosystem may have their contribution's effect on match allocations diminished or turned off. They may also be blocked from accessing the platform.
--   Currently, there is no public oversight page for user sanctions due to personally identifiable information (PII) and potential vulnerabilities.
+-   저희 또는 기타 사용자에 의하여 사기 및 시빌공격과 연관됨을 제보받았을 시 검토를 받게 됩니다.
+-   규정 또는 생태계 가치에 어긋나는 사용자는 그들의 매칭 분배에 대한 기부 효과가 감소되거나 취소됩니다.
+-   현재, 사용자 제재에 관련된 공개적인 감독 페이지가 없는데 이는 개인신원정보 (PII) 및 잠재적 취약성을 고려해서 입니다.
 
-## The rules, in short
+## 간략한 규정
 
-The following rules apply to all Pomelo participants (grant owners and grant donors). For full agreement terms, please refer to [Pomelo Terms and Conditions](https://pomelo.io/terms).
+아래 규정은 모든 Pomelo 참여자에 부합됩니다 (그란트 오너와 그란트 기부자 ). 전체 약관을 확인하시려면, 아래 내용 확인 바랍니다[Pomelo 거래약관](https://pomelo.io/terms).
 
-> 1.  **Do not offer payment or other benefits in exchange for contributions** through public or private channels (e.g., do not offer to reciprocate contributions on fellow grant owners' projects). 
-> 2.  **Do not create a new identity  or fake accounts** to contribute to grants.
-> 3.  **Do not covertly coordinate with others** to unfairly manipulate the system.
-> 4.  **Do not falsify a contribution** through any type of hacking.
-> 5.  **Do not use grants to advertise something you are selling** like a token sale or NFT drop.
-> 6.  **Do not post any hateful content** that is racist, sexist, or otherwise offensive.
-> 7.  **Do not deceive participants** with malicious content that could cause harm or unintended consequences.
+> 1.  **공개적인 또는 사적인 채널을 통한** 기부에 대한 보상으로 금전이나 이익을 제공하지 말것 (예, 다른 그란트 오너의 프로젝트에 서로 기부를 주고 받으면 안됨). 
+> 2.  **그란트에 기부하기 위한** 새로운 신분 또는 거짓 계정을 만들지 말것.
+> 3.  **불공평하게 시스템을 조종하기 위하여** 암암리에 다른 사람과 합작하지 말것.
+> 4.  **그 어떤 형식의 해킹을 통하여 ** 기부를 위조하지 말것.
+> 5.  **그란트를 이용하여 자신이 판매하는 물품을 광고하지 말것 ** 예를 들면 토큰 판매 또는 NFT 드랍.
+> 6.  **인종차별,성별차별 및 기타 공격적인** 혐오적인 내용을 발표하지 말것.
+> 7.  ** 피해 또는 의도치 않은 결과를 초래할 수 있는 악의적인 내용으로** 참여자를 기만하지 않을 것.
 
-Appeals
+항소
 -------
 
 If you would like to appeal a decision, send a description of the action taken and any evidence you have to support your appeal to support@pomelo.io. 
