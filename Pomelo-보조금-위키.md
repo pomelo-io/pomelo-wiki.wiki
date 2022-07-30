@@ -422,58 +422,58 @@ Pomelo 팀이 직접 매 하나의 항소를 검토합니다.
 자주 묻는 질문
 ==========================
 
-### Are Pomelo grants only available in EOS, or is there a way to create multi-currency grants?
+### Pomelo 그란트는 EOS로만 가능한가요? 다중 화페 그란트가 가능한가요?
 
--   We are planning to add other currencies for future seasons of Pomelo.
+-   향후 Pomelo 시즌에서 기타 화페를 추가할 계획입니다.
 
-### Are Pomelo grants free?
+### Pomelo 그란트는 무료인가요?
 
--   Yes, Pomelo grants are free, although we do deduct a 10% fee from each grant contribution as a Sybil defence mechanism. The collected fees are added to the next season's matching pool.
+-   그렇습니다, Pomelo 그란트는 무료입니다, 다만 매 하나의 그란트 기부에서 10%의 비용을 차감하며 시빌 방어 메커니즘에 사용합니다. 수금된 비용은 다음 시즌의 매칭풀에 추가됩니다.
 
-### Is there a limit to the amount of matching funds a single grant can receive?
+### 한 그란트가 받을 수 있는 매칭펀드가 제한되어 있나요?
 
--   Yes, a single grant cannot receive more than 10% of the matching pool. However, your donations still matter as the estimated amount will change as donations continue throughout the round.
+-   그렇습니다, 한 그란트가 받을 수 있는 금액은 매칭풀의 10%를 초과할 수 없습니다. 하지만 기부가 진행되면서 예측 매칭 금액이 변화하기 때문에 당신의 기부는 여전히 중요하게 작용합니다.
 
-### Where can I see my grant contribution history?
+### 그란트 기부내역을 어디서 확인 가능한가요?
 
--   Go to your [Pomelo profile](http://pomelo.io/profile/) and look under the [Contributions tab](https://pomelo.io/profile?tab=contributions).
+-  [포멜로 프로필](http://pomelo.io/profile/) 로 들어가서 [기부목록](https://pomelo.io/profile?tab=contributions)에서 확인 가능합니다.
 
-### Where can I increase my trust bonus?
+### 신뢰보너스 증가를 어떻게 하나요?
 
--   You can increase your trust bonus in your Pomelo profile on the [Trust Bonus tab](https://pomelo.io/profile?tab=trust).
+-   Pomelo 프로필로 들어가서  [신뢰보너스](https://pomelo.io/profile?tab=trust)를 클릭하고 진행하면 됩니다.
 
-### I'm trying to use Port to scan my passport with my smartphone NFC chip, but it's not working. What can I try?
+### Port 에서 스마트폰 NFC 칩으로 여권을 스캔하려고 시도했는데 실패했다면 어떻게 해야 되나요?
 
--   You can try holding the top of your phone towards the centre of the front cover or holding the phone right up against the inside of the open back cover. If you continue to have difficulty, contact the Port team on their [Telegram channel](https://t.me/zeropass) for help.
+-   휴대폰 윗부분을 앞면 커버의 중간 위치에 가져가거나 뒷면 커버 안쪽에 가져다 대보실수 있습니다. 계속하여 인증이 안되면, Port 팀 [Telegram 채널](https://t.me/zeropass) 로 연락하여 도움을 청하세요.
 
-### I accidentally created more than one Pomelo account. How do I deactivate an account?
+### Pomelo 계정을 한 개 이상 생성했는데, 계정 비활성화 하는 방법이 있나요?
 
--   If you need to deactivate a Pomelo account, please email us at support@pomelo.io.
+-   Pomelo 계정을 비활성화 하려면, support@pomelo.io 로 연락주세요.
 
-### When pasting content in the grant description field, I get an error that I have reached the character limit, but it's because of an image I copied in (not too much text).
+### 그란트 설명 섹션에 복사한 내용을 붙이는 과정에 글자수 초과라는 에러가 뜨는데, 복사한 이미지 때문입니다 (문장이 길어서가 아니라).
 
--   Sometimes when images are copied into the grant description field, they count as a lot of characters and cause this error. You can work around it by uploading your image using Pomelo's newly added image uploader. 
+-   이미지를 그란트 설명 섹션에 붙여넣을 시 글자수로 계산되어 에러가 발생할 수 있습니다. Pomelo 에 새로 추가된 이미지 업로드를 통하여 이미지를 업로드 하면 이 문제를 피면할 수 있습니다.
 
-### How do I customize my Pomelo profile picture and border with NFTs?
+### NFT를 사용하여 Pomelo 프로필 사진과 보더를 설정하는 방법은 ?
 
-1.  Go to the [Pomelo NFT Harvest](https://harvest.pomelo.io/) page.
-2.  Below the Asset ID fields, there is a My Assets button. Click it to look in your AtomicHub inventory.
-3.  In AtomicHub, click the NFT you want to display as your avatar (or border) and copy the 13 digit ID number.
-4.  Go back to the NFT Harvest page and paste the number in the Avatar Asset ID field (or Border Asset ID field). The # character is not required.
-5.  Click Set Avatar (or Set Border).
+1.  [Pomelo NFT Harvest](https://harvest.pomelo.io/) 페이지 방문.
+2.  Asset ID 아래에 보시면, My Assets 버튼이 있음. 클릭하고 들어가서 AtomicHub 물품 목록을 볼수 있습니다.
+3.  AtomicHub 에서, 아바타 (또는 보더)로 사용할 NFT 를 클릭하여 13자리의 아이디 번호를 복사합니다.  
+4.  NFT Harvest 페이지로 돌아가서 Avatar Asset ID 영역에 (또는 Border Asset ID 영역) 번호를 붙여넣습니다. # 부호는 필요없습니다.
+5.  Set Avatar (또는 Set Border)클릭.
 
-### Do I have to complete KYC (or Know Your Client) screening as a grant owner?
+### 그란트 오너는 반드시 KYC ( Know Your Client) 검증을 진행해야 하나요?
 
--   Yes. You'll need to complete KYC before you claim your matching funds.
+-   그렇습니다. 매칭펀드를 신청하려면 우선 KYC를 진행해야 합니다.
 
-### I have a question that's not listed here. Where do I ask it?
+### 기타 질문이 있으면 어디로 연락드려야 할가요?
 
 -   support@pomelo.io
 
 Pomelo 용어 사전
 ===============
 
-Terms are defined based on how they relate to Pomelo.
+Pomelo 과의 연관을 중심으로 아래 용어에 대하여 해석을 진행하였습니다.
 
 ### A--D
 
