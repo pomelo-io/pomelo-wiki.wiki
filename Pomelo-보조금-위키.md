@@ -477,37 +477,37 @@ Pomelo 과의 연관을 중심으로 아래 용어에 대하여 해석을 진행
 
 ### A--D
 
-**Bounty** in Pomelo  is a way for grant owners to post a piece of work they need completed for their project, fund it, and find the skills in the community to complete it. (coming soon)
+**바운티** 는 Pomelo 에서 그란트 오너가 프로젝트를 위해 진행이 필요한 작업을 포스팅하고, 펀딩을 함으로써 커뮤니티에서 상응한 스킬의 지원을 찾는 것입니다. (곧 추가됨)
 
-**Collections** are portfolios of good quality Pomelo projects put together by an expert curator for people who may not have the time or the technical knowledge to evaluate the projects themselves. (coming soon)
+**컬렉션** 은 전문적인 큐레이터에 의하여 집중된 고 퀄리티의 Pomelo 프로젝트 작품집이며, 시간이 없거나 기술적인 지식이 부족한 사람들은 이를 통해 프로젝트를 평가할 수 있습니다. (곧 추가됨)
 
-**Collusion** is a covert agreement between individuals to work together to unfairly influence the system for their own advantage. Collusion is not allowed on Pomelo.
+**결탁** 은 두 사람사이에 암암리에 협의를 달성하여 시스템에 불공평하게 영향을 주어 자신의 이익을 얻는 것입니다. Pomelo 는 결탁을 금지합니다.
 
-**Crowdfunding** is a way to raise funds to complete projects by enabling project owners to collect small, individual contributions from a large number of donors through an online platform like Pomelo.
+**크라우드펀딩** 은 프로젝트 오너가 Pomelo와 같은 온라인 플랫폼을 통하여 대량의 기부자로부터 작은 , 각각이 기부를 모집하여 자신의 프로젝트를 완성하는 펀딩 모집 방식입니다. 
 
-**dApps** (or decentralized applications) are applications that have their data open on a blockchain instead of relying on a single computer or owner.
+**dApps** (또는 탈중앙화 애플리케이션) 은 자신의 데이터를 한 개 컴퓨터 또는 오너가 갖고 있지 않고, 블록체인에 오픈해 두는 애플리케이션입니다. 
 
-**DeFi** (or Decentralized Finance) is a financial system that uses cryptocurrency and blockchain technology to manage financial transactions, removing the control banks and institutions have on financial services.
+**DeFi** (Decentralized Finance) 은 가상화페와 블록체인 기술로 경재적 거래를 관리하며 은행과 기관의 경제 서비스에 대한 통제를 제거하기 위한 경제적 시스템입니다. 
 
 ### E--H
 
-**ENF** (or EOS Network Foundation) is a not-for-profit organization that supports the EOS network to encourage its growth and development. The ENF contributed the largest share of Pomelo's matching pool for Season 1 and 2.
+**ENF** (EOS 네트워크 재단) 은 비영리단체로서, EOS 네트워크가 성장 및 발전하도록 지지합니다. ENF 는 시즌 1 과 2 에 Pomelo 매칭불에 가장 큰 지분을 기여하였습니다.
 
-**EOS** is a blockchain built on EOSIO technology, where anyone can develop, host, and run decentralized business applications. Some of the advantages of EOS include free to low-cost smart contract transactions and higher performance.
+**EOS** 는 EOSIO 기술에 기반한 블록체인이며, 누구나 이 위에서 개발, 저장 및 탈중앙화된 비즈니스 애플리케이션을 운영할 수 있습니다. EOS의 장점은 무료 또는 낮은 비용의 스마트계약 거래와 훌륭한 퍼포먼스입니다.
 
-**EOS community** is a global group of blockchain enthusiasts who hold EOS tokens and develop, invest, and support EOS projects.
+**EOS 커뮤니티** 는 EOS 토큰을 소유하고, EOS 프로젝트를 개발, 투자 및 지지하는 블록체인 지지자들의 글로벌한 그룹입니다. 
 
-**EOS ecosystem** is the community of stakeholders and applications that support the EOS platform.
+**EOS 생태** EOS 플랫폼을 지지하는 이해관계자와 애플리케이션으로 구성된 커뮤니티입니다. 
 
-**EOS token** is the cryptocurrency used for payment on the EOS network.
+**EOS 토큰** 은 EOS 네트워크 지불에 사용되는 암호화페입니다. 
 
-**EOSIO** is open source software that is used to create blockchains like EOS.
+**EOSIO** 는 EOS와 같은 블록체인을 만드는데 사용되는 오픈소스 소프트웨어입니다. 
 
-**A grant** is your proposed project for a Pomelo round. It describes the public good that you will achieve with your contributions and share of the matching pool.
+**그란트** 란 Pomelo 라운드를 위한 당신이 제의한 프로젝트입니다.이는 당신이 기부와 매칭풀 분배를 통해 달성하고자 하는 공공재에 대해 설명하고 있습니다. 
 
-**Grant donor** is an EOS community member who contributes EOS to projects during the Pomelo round.
+**그란트 기부자** 는 Pomelo 라운드에서 프로젝트에 EOS를 기부하는 EOS 커뮤니티 멤버입니다. 
 
-**Grant owner** is an EOS community member who enters a project they want to fund through Pomelo. After the round closes, they are responsible for completing the project using contributions from the community and matching pool.
+**그란트 오너** 는 프로젝트를 제출하여 Pomelo를 통한 펀딩을 구하는 EOS 커뮤니티 멤버입니다. 라운드가 결속된 다음, 그들은 커뮤니와 매칭풀 기부를 이용하여 프로젝트를 완성할 책임이 있습니다.
 
 ### I--L
 
