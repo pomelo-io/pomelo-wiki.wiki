@@ -403,23 +403,23 @@ Pomelo 팀이 직접 매 하나의 항소를 검토합니다.
 -   Google 번역
 -   만약 당신이 번역 서비스를 제공할 수 있다면 support@pomelo.io 로 연락주세요.
 
-### Share your grant to your community
+### 당신의 그란트를 커뮤니티에 공유하기
 
--   Now that your grant page is ready with a swanky header, clear descriptions, and up-to-date info, it's time to share with your community! 
--   Choose a compelling image and promote your grant through platforms such as Twitter, Reddit, Discord, or Telegram. You can also pin a GitHub issue at the top of your GitHub and mention it in the README or wiki docs---the more eyeballs you get on your grant page, the more potential funding you're going to get.
+-   이제 당신의 그란트 페이지에 고급진 제목, 알기쉬운 설명, 업데이트된 정보가 작성되 있으니 당신의 프로젝트를 커뮤니티에 공유해보세요!
+-   강력한 이미지를 선택하여 트위터, 레딧,디트코드, 또는 텔레그램 등 플랫폼에서 당신의 프로젝트를 홍보. 그리고 GitHub 상단에 GitHub 이슈를 고정하고 README 또는 위키 문서에서 언급하기---많은 사람들이 당신의 그란트 페이지를 방문할수록 펀딩을 받을 가능성이 커짐.
 
-### Follow the rules
+### 규정 준수
 
--   Please be sure to follow [the rules](#the-rules-in-short). 
--   Rule violations can lead to a reduction or nullification of your matching bonus or even disqualification.
--   If you see a grant not following the rules, flag it using the Report button on its grant page.
+-   반드시 [규정](#the-rules-in-short)에 준수하기.
+-   규정 위반은 당신의 매칭 보너스의 감소 또는 무효, 심지어 실격을 초래함.
+-   규정을 위반한 그란트 발견시, 그란트 페이지에 있는 신고 버튼을 통하여 제보하기.
 
-### Get to know your grant supporters
+### 당신의 그란트 지지자를 요해하기
 
--   Talk to your contributors through the Pomelo social media channels. Discover who your biggest supporters are to benefit from feedback, collaboration opportunities, and more.
--   Thank your fans and followers for supporting your grant (throughout the round lifecycle). Build relationships and communicate consistently to help build trust.
+-   Pomelo 소셜미디어 채널을 통해 기부자와 소통하기. 당신의 가장 큰 지지자를 발견함으로써 피드백 및 콜라보레이션의 기회도 찾아옴.
+-   당신의 팬과 팔로어가 당신의 그란트에 보낸 지지에 대하여 고마움을 표시 (전체적인 라운드 단계). 관계를 쌓고 일관적인 소통을 진행하여 서로간의 신뢰를 쌓음.
 
-Frequently Asked Questions
+자주 묻는 질문
 ==========================
 
 ### Are Pomelo grants only available in EOS, or is there a way to create multi-currency grants?
@@ -470,7 +470,7 @@ Frequently Asked Questions
 
 -   support@pomelo.io
 
-Pomelo Glossary
+Pomelo 용어 사전
 ===============
 
 Terms are defined based on how they relate to Pomelo.
