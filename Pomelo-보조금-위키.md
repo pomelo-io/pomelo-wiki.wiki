@@ -297,9 +297,9 @@ Pomelo 팀 운영
 "... 컴퓨터 네트워크 서비스에 대한 일종의 공격이며, 공격자가 대량의 익명의 신분을 생성함으로써 불공평하게 큰 영향력을 작용하여 서비스의 평판을 흔드는 것입니다.  "
 
 저희는 아래 내용을 감시합니다:
--   Auth0 anti-bot account creation
--   On-chain token transfer analysis
--   Common user behavioural patterns
+-   Auth0 안티봇 계정 생성
+-   온체인 토큰 전송 분석
+-   일반 사용자 행위 패턴
 -   Isolated donation clustering
 -   Circulation donation pattern
 -   On-chain EOS account linking
