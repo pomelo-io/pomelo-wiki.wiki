@@ -511,13 +511,13 @@ Pomelo 과의 연관을 중심으로 아래 용어에 대하여 해석을 진행
 
 ### I--L
 
-**KYC** (or Know Your Client) is a screening that verifies the identity of grant owners before they are eligible to claim their matching funds.
+**KYC** (Know Your Client) 는 그란트 오너가 그들의 매칭펀드를 수령하기 위하여 진행해야만 하는 신분 검증입니다. 
 
 ### M--P
 
-**Matching pool** (aka prize pool) is money provided by matching partners that is distributed to Pomelo grants based on the number of community contributions and the quadratic formula.
+**매칭풀** (장려풀) 은 매칭 파트너가 제공하는 금액이며 커뮤니티 기부 수량과 쿼드라틱 공식에 의하여 Pomelo 그란트 프로젝트에 분배됩니다. 
 
-**Matching partner** is a company, group, or individual that provides prize funds to support public good projects.
+**매칭 파트너** 는 공공재 프로젝트를 지지하기 위한 장려 펀드를 제공하는 회사, 그룹, 또는 개인입니다. 
 
 **NFTs** (or non-fungible tokens) are unique assets that can have different values depending on their attributes, like their mint number. Some NFTs represent a unique item and provide proof of ownership. Pomelo NFTs are a promotional series of digital collectibles.
 
