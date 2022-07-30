@@ -300,28 +300,28 @@ Pomelo 팀 운영
 -   Auth0 안티봇 계정 생성
 -   온체인 토큰 전송 분석
 -   일반 사용자 행위 패턴
--   Isolated donation clustering
--   Circulation donation pattern
--   On-chain EOS account linking
+-   단독 기부 군집
+-   순환 기부 패턴
+-   온체인 EOS 계정 연결
 
 결탁
 
-We define collusion according to [A Flexible Design for Funding Public Goods](https://arxiv.org/pdf/1809.06421.pdf) (Buterin, Hitzig, and Weyl):
+저희는 아래 내용에 근거하여 결탁을 정의합니다 [공공재 펀딩을 위한 플렉서블 디자인](https://arxiv.org/pdf/1809.06421.pdf) (Buterin, Hitzig,그리고 Weyl):
 
-"Collusion takes place when multiple agents act in their mutual interest to the detriment of other participants." 
+"결탁은 여러 이익단체가 그들의 공동의 이익을 위하여 다른 참여자들에게 손상을 주는 것입니다." 
 
 규정, 제재 및 항소
 =============================
 
-The rules are set by the Pomelo team and established norms of the community.
+모든 규정은 Pomelo 팀과 커뮤니티가 확립한 규범에 의해 정해 졌습니다.
 
-Participation rules 
+참여 규정 
 --------------------
 
-### Grant owners
+### 그란트 오너
 
--   Any user (signed in to Pomelo) can create a new grant.
--   The Pomelo team reviews each grant and approves or denies its participation in the matching round.
+-   모든 사용자는 (Pomelo 에 가입 ) 새로운 그란트 프로젝트를 생성할 수 있습니다.
+-   Pomelo 팀은 각 그란트를 검토하고 매칭 라운드의 참여 여부를 승인 또는 거절합니다.
 
 Pre-round, a grant may be denied because:
 -   The grant does not comply with the eligibility criteria (e.g., not a public good).
