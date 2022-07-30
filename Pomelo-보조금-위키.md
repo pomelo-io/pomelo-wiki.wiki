@@ -352,56 +352,56 @@ Pomelo 팀 운영
 항소
 -------
 
-If you would like to appeal a decision, send a description of the action taken and any evidence you have to support your appeal to support@pomelo.io. 
+결과에 대한 항소를 제기하려면, 취한 행동에 대한 설명과 항소에 도움이 되는 증거를 support@pomelo.io 로 제출하세요.
 
-The Pomelo team manually reviews each appeal.
+Pomelo 팀이 직접 매 하나의 항소를 검토합니다.
 
-How to Create a Successful Pomelo Grant
+성공적인 Pomelo 그란트 생성하기
 =======================================
 
-### Include clear project information
--   Use your project header to grab people's attention. 
--   Be creative, show your project's personality, and make it stand out. 
--   Describe your story clearly and explain your goals. 
+### 알기쉬운 프로젝트 정보
+-   프로젝트 제목을 통하여 사람들의 관심을 끌기.
+-   창의적으로 접근하며 자신의 프로젝트의 특징을 보여주며 돋보이게 하는 것.
+-   자신의 이야기를 쉽게 풀어가고 자신의 목표에 대해 설명하기.
 
-### Explain the project's value proposition
--   Be clear about the benefits of your project. 
--   Don't just show the cool tech behind it, tell your potential users how it will benefit them and what your project means for them.
+### 프로젝트의 가치 제안
+-   자신의 프로젝트의 유익한 점을 명확히 할 것.
+-   기술적인 면을 보여주는 것 외에, 당신의 미래의 사용자에게 프로젝트가 그들에게 가져다 주는 이익과 편리를 알려줄것.
 
-### Showcase yourself, the team, and your achievements
--   Build your reputation. Proof of your work goes a long way to convince the community that your project is here to stay.
--   Share your GitHub repo, user study, wireframes, etc. to show what you've built and achieved so far.
+### 본인, 팀, 그리고 당신의 성과를 보여줄 것 
+-   자신의 평판을 쌓기. 당신의 노력에 대한 증명은 커뮤니티에 당신의 프로젝트가 남아있어야 함을 설득해줌.
+-   당신의 GitHub repo, 사용자 연구, 와이어프레임, 등을 공유할 것. 자신이 만들어온 것과 실현한 것을 보여줌.
 
-### Request the help you need
--   Use the description area to your advantage. Let the community know how they can help your project by mentioning if you're looking for mentoring, team members, or additional resources.
+### 필요한 도움 요청
+-   설명 섹션을 잘 이용할 것. 커뮤니티에 그들이 당신의 프로젝트를 도울 수 있는 방법을 멘토링, 팀멤버 또는 추가적인 자원이 필요함 등 식으로 구체적으로 언급할 것.
 
-### Be clear on milestones
--   Describe how the funds from the community will help your project reach greater heights. What are the new features you plan to build or the parts that you want to maintain? 
--   Put clear milestones in the grant description to help the community get to know you and your project better.
--   Pomelo happens every quarter. Hit your milestones each time and provide updates to build trust with donors and communicate that your project is worthy to fund again next time. 
+### 명확한 단계별 목표
+-   커뮤니티의 펀드가 자신의 프로젝트를 도와 이룰 수 있는 목표를 설명하기. 새롭게 개발할 내용과 유지할 부분에 대해서 설명.
+-   그란트 설명에 명확한 단계별 목표를 보여줌으로써 커뮤니티가 당신과 당신의 프로젝트를 더 잘 요해할수 있음.
+-   Pomelo 는 매 분기마다 진행됨. 매번 자신의 목표에 달성하며 업데이트를 제공하여 기부자에게 신뢰를 주며 당신의 프로젝트가 다음번에도 기부받을 가치가 있음을 보여줄것.
 
-### Translate to other languages
+### 기타 언어로 번역
 
--   Reach more community members and increase the potential for more donations by translating your grant information to other languages (English, Chinese, and Korean). 
--   Community members that provide translation services:
-   -   TranslateMe has generously provided translation services for Pomelo grant owners. The free tier allows for 100,000 characters.
-      1.  Go to [translateme.market](https://translateme.market/).
-      2.  If you are a new user, sign up (Role: Customer). Your account will need to be confirmed before you can log in. 
-      3.  Sign up for the free trial. You do not need to enter payment information.
-      4.  Click Home.
-      5.  Click the ADD DOCUMENT button.
-      6.  Enter Title and Short description.
-      7.  Copy and paste your Pomelo grant description in the editing window.
-      8.  Enter and select languages (English, Chinese [Simplified], Korean).
-      9.  Click SUBMIT.
-      10. You will receive an email reporting that your document was created successfully. Click the link to view. 
-      11. See the translations by clicking the Languages drop-down menu at the top right.
-      12. Copy and paste the translations into Pomelo fields.
--   [EOS Bees on Discord](https://discord.gg/dKbHaMrn): DM Jesse#9179 on Discord for translation services.
+-   당신의 그란트 정보를 기타 언어로 번역함으로써 더 많은 커뮤니티 멤버에게 전달되고 가능한 기부를 증가 함(영어,중국어,한국어). 
+-   번역 서비스를 제공하는 커뮤니티 멥버들:
+   -   TranslateMe 가 고맙게도 Pomelo 그란트 오너를 위하여 번역 서비스를 제공하고 있음. 100,000 자 이내로 무료임.
+      1.  [translateme.market](https://translateme.market/)방문.
+      2.  새로운 사용자일 경우, 신규 가입해야 함 (가입선택: 고객). 인증 통과 후 계정 로그인이 가능함.
+      3.  무료 체험 가입함. 지불수단 정보를 입력할 필요가 없음.
+      4.  Home 클릭.
+      5.  ADD DOCUMENT 버튼 클릭.
+      6.  제목 및 간략한 설명 입력.
+      7.  편집창에 당신의 Pomelo 그란트 설명을 복사 및 붙이기.
+      8.  언어 입력 및 선택 (영어, 중국어 [간체], 한국어).
+      9.  SUBMIT 클릭.
+      10. 당신의 문서가 성공적으로 작성되었음을 메일로 확인받음. 링크를 클릭하여 확인.
+      11. 맨 오른쪽 윗 부분의 언어 드롭다운 메뉴를 클릭하여 번역 확인.
+      12. Pomelo 편집 섹션에 번역을 복사 및 붙이기.
+-   [EOS Bees on Discord](https://discord.gg/dKbHaMrn): Discord 에서 Jesse#9179 를 DM 하여 번역 서비스 요청. 
 
-Additional options:
--   Google Translate
--   Do you have a translation service? Let us know at support@pomelo.io.
+기타 옵션:
+-   Google 번역
+-   만약 당신이 번역 서비스를 제공할 수 있다면 support@pomelo.io 로 연락주세요.
 
 ### Share your grant to your community
 
