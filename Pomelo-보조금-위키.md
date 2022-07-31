@@ -519,23 +519,23 @@ Pomelo 과의 연관을 중심으로 아래 용어에 대하여 해석을 진행
 
 **매칭 파트너** 는 공공재 프로젝트를 지지하기 위한 장려 펀드를 제공하는 회사, 그룹, 또는 개인입니다. 
 
-**NFTs** (or non-fungible tokens) are unique assets that can have different values depending on their attributes, like their mint number. Some NFTs represent a unique item and provide proof of ownership. Pomelo NFTs are a promotional series of digital collectibles.
+**NFTs** (대체 불가능한 토킁) 유니크한 자산이며 그들의 속성에 따라,예를 들면 민팅 수량에 따라, 부동한 가치를 지닙니다. 일부 NFT는 독특한 아이템을 대표하며 오너십을 증명할수 있습니다. Pomelo NFT는 디지털 수집품 홍보 시리즈 입니다. 
 
-**Open source web development** is where the source code is made available for use or modification by other developers or users.
+**오픈소스 웹개발** 을 통하여 다른 개발자와 사용자가 소스 코드를 사용 및 수정 가능합니다. 
 
-**Peer-to-peer network** (or P2P) is where computers are peers, sharing files directly between them, rather than the computer being a client and having a central server.
+**Peer-to-peer 네트워크 ** (P2P) 를 통하여 컴퓨터 사이에서 직접 파일을 공유할수 있으며 컴퓨터가 클라이언트로서 센트럴 서버를 갖는 구조가 아닙니다. 
 
-**Public good** is a commodity or service that is provided freely to all members of society. A public good must be non-excludable and non-rivalrous, which means one person cannot exclude others from using the good, and when one person uses the good, it doesn't prevent others from using it.
+**공공재** 는 모든 사회 구성원에게 무료로 제공되는 상품 또는 서비스입니다. 공공재는 반드시 비배타성 및 비경쟁성을 지녀야 하며, 이는 한 사람이 다른 사람들의 사용을 막을 수 없으며, 한 사람이 상품을 사용하고 있을때 다른 사람의 사용도 가능함을 의미합니다. 
 
 ### Q--T
 
-**Quadratic funding** is a crowdfunding campaign where you match contributions from individuals with a pool raised from bigger donors. The greater the number of individuals that support your project, the more funds your project will receive from the matching pool.
+**쿼드라틱 펀딩** 은 개체로 부터의 기부를 더 큰 기부자로 부터 모집된 자금 풀과 매칭 시키는 크라우드펀딩 캠페인입니다. 당신의 프로젝트를 지지하는 개인의 수량이 많을수록 당신의 프로젝트가 매칭풀로부터 분배받는 금액이 더 높습니다 .  
 
-**Quid pro quo** is when a person offers payment or other benefits in exchange for contributions to a grant. This type of exchange is not allowed on Pomelo.
+**보상거래** 는 한 사람이 자신의 프로젝트에 기부하는 보상으로 금전 또는 기타 이익을 제공하는 것입니다. 이런 교환은 Pomelo 에서 허용되지 않습니다. 
 
-**Sybil attack** is where an attacker creates multiple fake identities or fake accounts to make contributions to grants and makes it seem as if the contributions are coming from unique users. Sybil attacks are not allowed on Pomelo.
+**시빌 공격 ** 은 공격자가 여러개의 가짜 신분 또는 거짓 계정을 만들어 각각 독특한 개체인것 처럼 프로젝트에 기부를 진행하는 것입니다. 시빌 공격은 Pomelo 에서 허용되지 않습니다. 
 
-**Trust bonus** is a way that grant donors can increase the impact of their contributions while helping defend Pomelo against Sybil attacks. It involves validating a passport (without sharing your identity) and/or linking multiple social media accounts. The more you verify, the more your trust bonus is boosted.
+**신뢰보너스** 는 기부자가 자신의 기부 영향력을 증가하는 동시에 Pomelo 를 시빌 공격으로부터 보호하는 한개 방식입니다. 이는 여권 인증(개인신분 공유할  필요없이) 및/또는 여러개의 소셜미디어 계정 연동을 통하여 이루어 집니다. 인증을 많이 진행할수록 더 많은 신뢰보너스를 높이 The more you verify, the more your trust bonus is boosted.
 
 ### U--Z
 
