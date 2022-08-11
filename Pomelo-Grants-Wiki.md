@@ -24,7 +24,7 @@ What is quadratic funding?
 
 Pomelo has two components, a crowdfunding round and a large matching pool of funds. During the crowdfund, grant owners seek donations from the community, and the community supports the projects they care about. The matching pool is distributed to grants using quadratic funding.
 
-[Quadratic funding](https://wtfisqf.com/?grant=&grant=&grant=&grant=&match=1000) (QF) is the optimal way of funding public goods in a democratic society. Inspired by Gitcoin, Pomelo employs QF as a funding mechanism for digital public goods.
+[Quadratic funding](https://medium.com/@PomeloGrants/the-magic-of-quadratic-funding-89b9649a6b3a) (QF) is the optimal way of funding public goods in a democratic society. Inspired by Gitcoin, Pomelo employs QF as a funding mechanism for digital public goods.
 
 The QF mechanism means that the number of contributions and the total amount contributed to the project influence the total amount allocated from the matching pool. The greater the number of community members that support a project, the more funds the project will receive from the matching pool. Even lower value contributions can result in a high matched amount.
 
