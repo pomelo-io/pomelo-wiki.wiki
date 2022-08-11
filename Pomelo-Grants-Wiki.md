@@ -28,7 +28,6 @@ Pomelo has two components, a crowdfunding round and a large matching pool of fun
 
 The QF mechanism means that the number of contributions and the total amount contributed to the project influence the total amount allocated from the matching pool. The greater the number of community members that support a project, the more funds the project will receive from the matching pool. Even lower value contributions can result in a high matched amount.
 
-To learn more, read our article, [The Magic of Quadratic Funding](https://medium.com/@PomeloGrants/the-magic-of-quadratic-funding-89b9649a6b3a).
 
 ### Why quadratic funding through Pomelo matters
 
