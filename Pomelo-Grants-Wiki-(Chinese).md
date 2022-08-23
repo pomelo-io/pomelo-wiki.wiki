@@ -234,8 +234,9 @@ EOS社区热情响应支持Pomelo的第一季活动。我们一共为公共产�
 -   上赛季费用: 6,738 EOS ($6,516)
 
 阅读更多关于第三季的内容
--   [Pomelo第三季活动开始](https://medium.com/@PomeloGrants/let-the-pomelo-season-3-festivities-begin-69f18d6a0d34)
--   [Pomelo第三季NFT冒险指南](https://medium.com/@PomeloGrants/your-guide-to-the-pomelo-season-3-nft-adventure-de780edfa380)
+-   [Pomelo第三季活动开始](https://medium.com/@PomeloGrants/let-the-pomelo-season-3-festivities-begin-69f18d6a0d34#d388)
+-   [Pomelo第三季NFT冒险指南](https://medium.com/@PomeloGrants/your-guide-to-the-pomelo-season-3-nft-adventure-de780edfa380#1d23)
+-   [Pomelo有什么令人兴奋的更新呢?](https://medium.com/@PomeloGrants/whats-new-and-exciting-on-pomelo-f2a2fe889e1#f8dd)
 
 运营
 ==========
