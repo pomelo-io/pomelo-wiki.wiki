@@ -233,8 +233,9 @@ EOS 커뮤니티는 첫 시즌의 Pomelo 그란트에 열성적인 지지를 보
 -   지난 시즌 기부 비용: 6,738 EOS ($6,516)
 
 시즌 3 상세 내용 읽어보기
--   [Pomelo 시즌 3 축제가 시작되었습니다](https://medium.com/@PomeloGrants/let-the-pomelo-season-3-festivities-begin-69f18d6a0d34)
--   [Pomelo 시즌 3 NFT 어드벤처 가이드](https://medium.com/@PomeloGrants/your-guide-to-the-pomelo-season-3-nft-adventure-de780edfa380)
+-   [Pomelo 시즌 3 축제가 시작되었습니다](https://medium.com/@PomeloGrants/let-the-pomelo-season-3-festivities-begin-69f18d6a0d34#77ff)
+-   [Pomelo 시즌 3 NFT 어드벤처 가이드](https://medium.com/@PomeloGrants/your-guide-to-the-pomelo-season-3-nft-adventure-de780edfa380#2d91)
+-   [Pomelo 의 새로운 업데이트에 대해 궁금하신가요?](https://medium.com/@PomeloGrants/whats-new-and-exciting-on-pomelo-f2a2fe889e1#873c)
 
 운영 방식
 ==========
