@@ -24,7 +24,7 @@ Pomelo旨在帮助开发者、企业和个人在生态系统中逐步建立声�
 
 Pomelo资金有两个组成部分，众筹和大型匹配资金池。在众筹期间，项目所有者从社区寻求捐助，社区支持他们所关心的项目。匹配池的资金采用二次融资的方式分配给项目。
 
-[二次融资机制](https://medium.com/@PomeloGrants/the-magic-of-quadratic-funding-89b9649a6b3a) (QF)是民主集体中资助公共产品的最佳方式。受Gitcoin的启发，Pomelo采用了QF作为数字公共产品的资助机制。
+[二次融资机制](https://medium.com/@PomeloGrants/the-magic-of-quadratic-funding-89b9649a6b3a#859e) (QF)是民主集体中资助公共产品的最佳方式。受Gitcoin的启发，Pomelo采用了QF作为数字公共产品的资助机制。
 
 QF机制意味着独立捐助者的数量和项目的筹款总额将影响到从匹配池中分配的总金额。支持一个项目的社区成员数量越多，项目从匹配池中获得的资金越多。即使是单个捐助额很低也能带来高额的匹配金。
 
