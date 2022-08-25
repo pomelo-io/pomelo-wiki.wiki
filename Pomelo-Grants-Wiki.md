@@ -234,6 +234,12 @@ Matching partners include:
 -   .gems NFT sales: $10,000 EOS ($9,670)
 -   Previous season's contribution fees: 6,738 EOS ($6,516)
 
+Key stats (updates to come!)
+-   Total # of approved grants: 172
+-   6,904 donations 
+-   Total dollars raised: $134,000
+-   Total dollars matched: $366,186
+
 Read more about Season 3
 -   [Let the Pomelo Season 3 Festivities Begin](https://medium.com/@PomeloGrants/let-the-pomelo-season-3-festivities-begin-69f18d6a0d34)
 -   [Your Guide to the Pomelo Season 3 NFT Adventure](https://medium.com/@PomeloGrants/your-guide-to-the-pomelo-season-3-nft-adventure-de780edfa380)
