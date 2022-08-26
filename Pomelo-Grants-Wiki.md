@@ -96,7 +96,7 @@ A round is a phase that enables individual community contributors to vote for th
 
 <img width="1283" alt="Screen Shot 2022-07-17 at 11 03 07 AM" src="https://user-images.githubusercontent.com/37008057/179404370-ca5ca5a3-3235-4926-84e3-ea9e70bd904d.png">
 
-[Round architecture displays](https://www.figma.com/embed?embed_host=notion&url=https%3A%2F%2Fwww.figma.com%2Ffile%2FLCfWtnez0uLsyc3PiJ4wbB%2F%3Fnode-id%3D2%253A290)
+[Round architecture](https://www.figma.com/embed?embed_host=notion&url=https%3A%2F%2Fwww.figma.com%2Ffile%2FLCfWtnez0uLsyc3PiJ4wbB%2F%3Fnode-id%3D2%253A290)
 
 ### The round lifecycle
 
