@@ -184,6 +184,7 @@ By participating in Pomelo, grant owners and team members are able to strengthen
 
 Season Summaries
 ================
+Over 3 seasons of Pomelo, $2.2 million has funded public goods on EOS!
 
 Season 1
 --------
