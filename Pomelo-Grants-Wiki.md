@@ -234,7 +234,7 @@ Matching partners include:
 -   .gems NFT sales: $10,000 EOS ($9,670)
 -   Previous season's contribution fees: 6,738 EOS ($6,516)
 
-Key stats (updates to come!)
+Key stats
 -   Total # of approved grants: 172
 -   6,904 donations from 1,314 donors
 -   Total dollars raised: ~$133,399 (97,911 EOS)
