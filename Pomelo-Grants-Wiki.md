@@ -146,7 +146,7 @@ All NFT sales are donated to that season's matching pool. Participants are able 
 - **In Season 2**, NFT collectors blended 4 Kimberlites and 1 Grant Collectible to create the mysterious Diamond Potion. Each potion created 7 Diamond Fragments, which could be blended with a Golden Pomelo (from Season 1) to create a Golden Diamond Potion and more Diamond Fragments! The final NFT of the series was a stunning Diamond Pomelo, forged by combining 5 Diamond Fragments and 1 Diamond Potion.
    - Read more: [Pomelo Season 2 NFT Series](https://eosnation.io/pomelo-season2-nfts/)
 
-- **In Season 3**, NFT collectors are blending 4 Carbon NFTs and 1 Grant Collectible to create a Rocket Potion, which generates Rocket NFTs. Boost your Rocket Potion with a Diamond Pomelo and you've got more power--and more rockets! The rocket launch will bring you to strange new worlds as you blend Pomelo Moons. Some lucky people will reach an Ultra Rare Moon. And finally, collectors have the chance to blend a Pomelo Astronaut Token!
+- **In Season 3**, NFT collectors blended 4 Carbon NFTs and 1 Grant Collectible to create a Rocket Potion, which generated Rocket NFTs. If the Rocket Potion was boosted with a Diamond Pomelo, you got more power--and more rockets! The rocket launch brought us to strange new worlds as we blended Pomelo Moons. Some lucky people reached an Ultra Rare Moon. And finally, collectors had the chance to blend a Pomelo Astronaut Token!
    - Read more: [Your Guide to the Pomelo Season 3 NFT Adventure](https://medium.com/@PomeloGrants/your-guide-to-the-pomelo-season-3-nft-adventure-de780edfa380#2d91)
 
 NFTs for top donors and most successful grant owners
@@ -236,8 +236,8 @@ Matching partners include:
 
 Key stats (updates to come!)
 -   Total # of approved grants: 172
--   6,904 donations 
--   Total dollars raised: $134,000
+-   6,904 donations from 1,314 donors
+-   Total dollars raised: ~$133,399 (97,911 EOS)
 -   Total dollars matched: $366,186
 
 Read more about Season 3
