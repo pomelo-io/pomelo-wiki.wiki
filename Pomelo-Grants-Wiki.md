@@ -238,7 +238,7 @@ Matching partners include:
 Key stats
 -   Total # of approved grants: 172
 -   6,904 donations from 1,314 donors
--   Total dollars raised: ~$133,399 (97,911 EOS)
+-   Total dollars raised: $133,399 (97,911 EOS)
 -   Total dollars matched: $366,186
 
 Read more about Season 3
