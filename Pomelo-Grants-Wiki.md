@@ -245,6 +245,7 @@ Read more about Season 3
 -   [Let the Pomelo Season 3 Festivities Begin](https://medium.com/@PomeloGrants/let-the-pomelo-season-3-festivities-begin-69f18d6a0d34)
 -   [Your Guide to the Pomelo Season 3 NFT Adventure](https://medium.com/@PomeloGrants/your-guide-to-the-pomelo-season-3-nft-adventure-de780edfa380)
 -   [What’s New and Exciting on Pomelo?](https://medium.com/@PomeloGrants/whats-new-and-exciting-on-pomelo-f2a2fe889e1)
+-   [Pomelo Season 3 Analysis: Matching Pool Distribution](https://medium.com/@PomeloGrants/pomelo-season-3-analysis-matching-pool-distribution-783c5cea21d4)
 
 Operations
 ==========
