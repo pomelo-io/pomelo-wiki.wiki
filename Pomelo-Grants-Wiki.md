@@ -512,7 +512,7 @@ Terms are defined based on how they relate to Pomelo.
 
 **EOS token** is the cryptocurrency used for payment on the EOS network.
 
-**EOSIO** is open source software that is used to create blockchains like EOS.
+**Antelope (formerly EOSIO)** is open source software that is used to create blockchains like EOS.
 
 **A grant** is your proposed project for a Pomelo round. It describes the public good that you will achieve with your contributions and share of the matching pool.
 
