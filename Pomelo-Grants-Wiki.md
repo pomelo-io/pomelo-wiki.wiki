@@ -488,6 +488,8 @@ Terms are defined based on how they relate to Pomelo.
 
 ### A--D
 
+**Antelope (formerly EOSIO)** is open source software that is used to create blockchains like EOS.
+
 **Bounty** in Pomelo  is a way for grant owners to post a piece of work they need completed for their project, fund it, and find the skills in the community to complete it. (coming soon)
 
 **Collections** are portfolios of good quality Pomelo projects put together by an expert curator for people who may not have the time or the technical knowledge to evaluate the projects themselves. (coming soon)
@@ -511,8 +513,6 @@ Terms are defined based on how they relate to Pomelo.
 **EOS ecosystem** is the community of stakeholders and applications that support the EOS platform.
 
 **EOS token** is the cryptocurrency used for payment on the EOS network.
-
-**Antelope (formerly EOSIO)** is open source software that is used to create blockchains like EOS.
 
 **A grant** is your proposed project for a Pomelo round. It describes the public good that you will achieve with your contributions and share of the matching pool.
 
