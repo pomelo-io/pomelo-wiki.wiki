@@ -247,6 +247,13 @@ Read more about Season 3
 -   [What’s New and Exciting on Pomelo?](https://medium.com/@PomeloGrants/whats-new-and-exciting-on-pomelo-f2a2fe889e1)
 -   [Pomelo Season 3 Analysis: Matching Pool Distribution](https://medium.com/@PomeloGrants/pomelo-season-3-analysis-matching-pool-distribution-783c5cea21d4)
 
+Season 4
+--------
+
+Read more about Season 4
+-   [Pomelo Season 4: What You Need to Know](https://medium.com/@PomeloGrants/pomelo-season-4-what-you-need-to-know-270196358c17)
+
+
 Operations
 ==========
 
