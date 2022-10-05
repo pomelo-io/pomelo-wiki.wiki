@@ -107,7 +107,7 @@ Pomelo위의 공공재 예시:
 매 시즌마다 13 주의 시간이 주어집니다:
 -   라운드 시작전,5 주의 준비 (매칭풀 금액 발표, 공식 일정, NFT 판매) 
 
-![1*VOaWFYb6vJi_DCrYX0wYEQ](https://user-images.githubusercontent.com/37008057/179404548-b9ae0c18-4bae-4528-876c-e7482118a12c.png)
+![ApplicationTimelineKorean02](https://user-images.githubusercontent.com/104906637/194144391-84e58051-0cae-4b14-935b-9f9e01914ea8.png)
 
 -   3 주의 신청기간
 -   3 주의 기부기간 (신청이 시작된지 1 주 뒤에 기부가 시작됩니다)
