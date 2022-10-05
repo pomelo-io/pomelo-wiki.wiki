@@ -107,7 +107,7 @@ QF有效之处在于大大放大了小额捐助者的影响。尽管如此，其
 每一季有13周:
 -   每轮开始前5周为准备工作（宣布匹配池金额、正式日期、NFT销售）
 
-![1*VOaWFYb6vJi_DCrYX0wYEQ](https://user-images.githubusercontent.com/37008057/179404548-b9ae0c18-4bae-4528-876c-e7482118a12c.png)
+![ApplicationTimelineChinese02](https://user-images.githubusercontent.com/104906637/194139771-c66caaad-9c48-4030-899e-b096c646aa5b.png)
 
 -   项目申请为期3周
 -   项目捐助为期3周（申请开始1周后开放捐助）
