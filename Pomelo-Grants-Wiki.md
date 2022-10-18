@@ -19,6 +19,8 @@ We use quadratic funding to allocate more matching funds to the projects that re
 
 Pomelo aims to help developers, businesses, and individuals build a reputation in the ecosystem, season after season. Grant owners are encouraged to promote their grants and build their communities, using the opportunity to get noticed by larger funding bodies. 
 
+For more, see the article, [What Is Pomelo?](https://medium.com/@PomeloGrants/what-is-pomelo-feb059bfd531)
+
 What is quadratic funding?
 --------------------------
 
