@@ -379,6 +379,8 @@ The Pomelo team manually reviews each appeal.
 How to Create a Successful Pomelo Grant
 =======================================
 
+For a step-by-step guide to writing a successful grant and a template, see [Your Guide to a Clear and Direct Pomelo Grant](https://medium.com/@PomeloGrants/your-guide-to-a-clear-and-direct-pomelo-grant-f003d1f1fbe2).
+
 ### Include clear project information
 -   Use your project header to grab people's attention. 
 -   Be creative, show your project's personality, and make it stand out. 
