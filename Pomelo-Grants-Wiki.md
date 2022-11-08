@@ -299,7 +299,7 @@ The grant review process is designed to prevent fraud grants. We review all gran
 
 Offers of payment or other benefits in exchange for contributions (quid pro quo)
 
-A quid pro quo deal is when a grant owner offers payment or other benefits to grant donors in exchange for their contributions to a specific project. Avoid any form of quid pro quo, even reciprocating contributions on grants or offering NFTs.
+A quid pro quo deal is when a grant owner offers payment or other benefits to grant donors in exchange for their contributions to a specific project. Avoid any form of quid pro quo, even reciprocating contributions on grants or offering NFTs. This rule also applies to collections (e.g., offering something in exchange for a grant being added to a collection). 
 
 Duplicate identities and impersonation
 
@@ -361,7 +361,7 @@ During the round, if a grant or its contributions violate Pomelo's rules, the gr
 
 The following rules apply to all Pomelo participants (grant owners and grant donors). For full agreement terms, please refer to [Pomelo Terms and Conditions](https://pomelo.io/terms).
 
-> 1.  **Do not offer payment or other benefits in exchange for contributions** through public or private channels (e.g., do not offer to reciprocate contributions on fellow grant owners' projects). 
+> 1.  **Do not offer payment or other benefits in exchange for contributions** through public or private channels or in exchange for being added to a collection (e.g., do not offer to reciprocate contributions on fellow grant owners' projects). 
 > 2.  **Do not create a new identity  or fake accounts** to contribute to grants.
 > 3.  **Do not covertly coordinate with others** to unfairly manipulate the system.
 > 4.  **Do not falsify a contribution** through any type of hacking.
