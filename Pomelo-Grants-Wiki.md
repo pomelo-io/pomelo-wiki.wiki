@@ -255,6 +255,7 @@ Season 4
 Read more about Season 4
 -   [Pomelo Season 4: What You Need to Know](https://medium.com/@PomeloGrants/pomelo-season-4-what-you-need-to-know-270196358c17)
 -   [What Are Pomelo Pitch Sessions?](https://medium.com/@PomeloGrants/what-are-pomelo-pitch-sessions-57800cfa2404)
+-   [New Features for a Stellar Pomelo Season 4](https://medium.com/@PomeloGrants/new-features-for-a-stellar-pomelo-season-4-5a87901a399b)
 
 Operations
 ==========
