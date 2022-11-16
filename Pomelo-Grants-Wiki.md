@@ -151,6 +151,9 @@ All NFT sales are donated to that season's matching pool. Participants are able 
 - **In Season 3**, NFT collectors blended 4 Carbon NFTs and 1 Grant Collectible to create a Rocket Potion, which generated Rocket NFTs. If the Rocket Potion was boosted with a Diamond Pomelo, you got more power--and more rockets! The rocket launch brought us to strange new worlds as we blended Pomelo Moons. Some lucky people reached an Ultra Rare Moon. And finally, collectors had the chance to blend a Pomelo Astronaut Token!
    - Read more: [Your Guide to the Pomelo Season 3 NFT Adventure](https://medium.com/@PomeloGrants/your-guide-to-the-pomelo-season-3-nft-adventure-de780edfa380#2d91)
 
+- **In Season 4**, NFT collectors blended 4 Moon Rock NFTs and 1 Season 3 Grant Collectible to create a Robot Potion, which randomly generated 5 different types of Robots. If the Robot Potion was boosted with a Pomelo Moon, you got even more Robots. The Robots were crucial to building epic Moon Bases. The finale was an Astronaut Token airdrop for collectors holding Ultra Rare or Common Moon Bases!
+   - Read more: [Your Guide to the Pomelo Season 4 Adventure](https://medium.com/@PomeloGrants/your-guide-to-the-pomelo-season-4-adventure-4deb33511de4)
+
 NFTs for top donors and most successful grant owners
 ----------------------------------------------------
 
