@@ -1,6 +1,6 @@
 本维基介绍将根据需要进行修改和更新。更新后的规则或内容将在下个Pomelo赛季开始生效。
 
-你是否在寻找Pomelo规则的快速参考？点击[这里](https://github.com/pomelo-io/pomelo-wiki/wiki/Pomelo-Grants-Wiki#the-rules-in-short)查看。请确保在参与前，您已参考[Pomelo条款和约束](https://pomelo.io/terms)文档。
+你是否在寻找Pomelo规则的快速参考？点击[这里](https://github.com/pomelo-io/pomelo-wiki/wiki/Pomelo-Grants-Wiki-(Chinese)#%E7%AE%80%E8%80%8C%E8%A8%80%E4%B9%8B%E8%B0%A8%E8%AE%B0)查看。请确保在参与前，您已参考[Pomelo条款和约束](https://pomelo.io/terms)文档。
 
 概述
 ========
