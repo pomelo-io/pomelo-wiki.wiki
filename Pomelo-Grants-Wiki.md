@@ -235,7 +235,9 @@ Read more about Season 2
 Season 3
 --------
 
-Matching partners include:
+Season 3 raised a total of $499,585 for public goods in the Antelope ecosystem. 
+
+Matching partners included:
 -   The EOS Network Foundation: $350,000
 -   .gems NFT sales: $10,000 EOS ($9,670)
 -   Previous season's contribution fees: 6,738 EOS ($6,516)
@@ -254,6 +256,11 @@ Read more about Season 3
 
 Season 4
 --------
+
+Matching partners included:
+-   The EOS Network Foundation: $350,000
+-   .gems NFT sales: $15,000 EOS ($21,600)
+-   Previous season's contribution fees: 9,791 EOS ($14,099)
 
 Read more about Season 4
 -   [Pomelo Season 4: What You Need to Know](https://medium.com/@PomeloGrants/pomelo-season-4-what-you-need-to-know-270196358c17)
