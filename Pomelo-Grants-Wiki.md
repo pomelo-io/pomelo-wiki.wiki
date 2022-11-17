@@ -349,7 +349,7 @@ We define collusion according to [A Flexible Design for Funding Public Goods](ht
 Rules, Sanctions, and Appeals
 =============================
 
-The rules are set by the Pomelo team and established norms of the community.
+The rules are set by the Pomelo team and established norms of the community. For more information and examples of rule breaking, read our article, [Pomelo Rules](https://medium.com/@PomeloGrants/pomelo-rules-7d4daf63d95).
 
 Participation rules 
 --------------------
