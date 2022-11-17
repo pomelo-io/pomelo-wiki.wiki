@@ -1,6 +1,6 @@
 본 위키은 수요에 따라 수정될 수 있습니다. 업데이트 된 규정 및 내용은 다음 Pomelo 시즌의 시작과 동시에 효과가 발생합니다.
 
-Pomelo 규정을 빠르게 확인하고 싶은가요? 아래 링크로 들어가세요 [규정,요약](https://github.com/pomelo-io/pomelo-wiki/wiki/Pomelo-Grants-Wiki#the-rules-in-short). 참가하기 전에 아래 거래약관 [Pomelo 거래약관](https://pomelo.io/terms) 을 반드시 확인하세요.
+Pomelo 규정을 빠르게 확인하고 싶은가요? 아래 링크로 들어가세요 [규정,요약](https://github.com/pomelo-io/pomelo-wiki/wiki/Pomelo-%EB%B3%B4%EC%A1%B0%EA%B8%88-%EC%9C%84%ED%82%A4#%EA%B0%84%EB%9E%B5%ED%95%9C-%EA%B7%9C%EC%A0%95). 참가하기 전에 아래 거래약관 [Pomelo 거래약관](https://pomelo.io/terms) 을 반드시 확인하세요.
 
 개요
 ========
