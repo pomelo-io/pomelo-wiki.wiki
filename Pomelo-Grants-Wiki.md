@@ -2,7 +2,7 @@ This wiki will be revised and updated as needed. The updated rules or content wi
 
 Looking for a quick reference for the Pomelo rules? 
 
-* [The rules, in short](https://github.com/pomelo-io/pomelo-wiki/wiki/Pomelo-Grants-Wiki#the-rules-in-short). 
+* [The rules, in short](https://github.com/pomelo-io/pomelo-wiki/wiki/Pomelo-Grants-Wiki#the-rules-in-short)
 * [Pomelo Rules](https://medium.com/@PomeloGrants/pomelo-rules-7d4daf63d95)
 
 Please ensure you also refer to the [Pomelo Terms and Conditions](https://pomelo.io/terms) before participating.
