@@ -1,6 +1,10 @@
 本维基介绍将根据需要进行修改和更新。更新后的规则或内容将在下个Pomelo赛季开始生效。
 
-你是否在寻找Pomelo规则的快速参考？点击[这里](https://github.com/pomelo-io/pomelo-wiki/wiki/Pomelo-Grants-Wiki-(Chinese)#%E7%AE%80%E8%80%8C%E8%A8%80%E4%B9%8B%E8%B0%A8%E8%AE%B0)查看。请确保在参与前，您已参考[Pomelo条款和约束](https://pomelo.io/terms)文档。
+你是否在寻找Pomelo规则的快速参考？
+-   [简版规则](https://github.com/pomelo-io/pomelo-wiki/wiki/Pomelo-Grants-Wiki#the-rules-in-short)
+-   [Pomelo规则](https://medium.com/@PomeloGrants/pomelo-rules-7d4daf63d95)
+
+请确保在参与前，您已参考[Pomelo条款和约束](https://pomelo.io/terms)文档。
 
 概述
 ========
@@ -18,6 +22,8 @@ Pomelo是一个开源的众筹平台，任何人都可以直接向寻求资金�
 我们使用二次融资机制将更多的匹配资金分配给那些得到更多独立捐助者支持的项目。 
 
 Pomelo旨在帮助开发者、企业和个人在生态系统中逐步建立声誉。我们鼓励项目所有者推广他们的项目并建立社区，利用这个机会得到整个社区的关注。 
+
+更多信息请参见文章，[什么是Pomelo](https://medium.com/@PomeloGrants/what-is-pomelo-feb059bfd531)？
 
 什么是二次融资机制？
 --------------------------
@@ -148,6 +154,9 @@ Pomelo NFT销售
 - **在第三季中**, NFT收集者混合4个碳能量NFT和1个项目收集卡来创造一个火箭药水，它可以产生火箭NFT。用钻石柚子提升火箭药水，你就有了更多的动力和更多的火箭! 当你混合Pomelo月亮时，火箭发射将把你带到陌生的新世界。幸运的人将获得一个超稀有的月亮。最后，收藏家们有机会混合出一个Pomelo宇航员代币!
    - 阅读更多相关信息: [Pomelo第三季NFT探险指南](https://medium.com/@PomeloGrants/your-guide-to-the-pomelo-season-3-nft-adventure-de780edfa380#2d91)
 
+- **在第四季中**, NFT收集者将4个月球岩石NFTs和1个第三季项目卡混合在一起，创造一个机器人药水，这将随机生成5种不同类型的机器人。如果机器人药水可以被Pomelo月亮助力，您就会得到更多机器人。机器人对建造史诗般的月球基地至关重要。惊喜依旧，最后持有超级稀有或普通月球基地的用户可以获得一个宇航员代币空投!
+   - 阅读更多相关信息: [Pomelo第四季冒险指南](https://medium.com/@PomeloGrants/your-guide-to-the-pomelo-season-4-adventure-4deb33511de4)
+
 为顶级捐助者和最成功的项目所有者准备的NFT
 ----------------------------------------------------
 
@@ -238,6 +247,19 @@ EOS社区热情响应支持Pomelo的第一季活动。我们一共为公共产�
 -   [Pomelo第三季NFT冒险指南](https://medium.com/@PomeloGrants/your-guide-to-the-pomelo-season-3-nft-adventure-de780edfa380#1d23)
 -   [Pomelo有什么令人兴奋的更新呢?](https://medium.com/@PomeloGrants/whats-new-and-exciting-on-pomelo-f2a2fe889e1#f8dd)
 -   [Pomelo第3季分析报告：匹配池分布](https://medium.com/@PomeloGrants/pomelo-season-3-analysis-matching-pool-distribution-783c5cea21d4)
+
+第四季
+--------
+
+匹配池合作伙伴包括:
+-   EOS网络基金会: $350,000
+-   .gems NFT销售额: $15,000 EOS ($21,600)
+-   上赛季费用: 9,791 EOS ($14,099)
+
+阅读更多关于第四季的内容
+-   [Pomelo第四季:您需要知道的一切内容](https://medium.com/@PomeloGrants/pomelo-season-4-what-you-need-to-know-270196358c17)
+-   [什么是Pomelo宣讲会系列?](https://medium.com/@PomeloGrants/what-are-pomelo-pitch-sessions-57800cfa2404)
+-   [Pomelo第四季的新功能](https://medium.com/@PomeloGrants/new-features-for-a-stellar-pomelo-season-4-5a87901a399b)
 
 运营
 ==========
