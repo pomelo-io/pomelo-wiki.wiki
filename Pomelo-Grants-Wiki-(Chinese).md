@@ -519,7 +519,7 @@ Pomelo 术语表
 
 **Bounty 奖励金** 在Pomelo中，奖励金是一种项目所有者张贴出来的工作任务，寻求资助并在社区中找到完成该任务的方式。(很快跟大家见面)
 
-**Collections 推荐集合** 是由专业人员为那些可能没有时间或技术知识来评估项目本身的人整理的高质量Pomelo项目组合。(很快跟大家见面)
+**[Collections](https://medium.com/@PomeloGrants/what-are-collections-75757e25234b#f52c) 推荐集合** 是由专业人员为那些可能没有时间或技术知识来评估项目本身的人整理的高质量Pomelo项目组合。
 
 **Collusion 勾结共谋** 是一种个人之间的秘密协议，为了各自的利益，共谋勾结来不公平地影响系统。Pomelo不允许勾结共谋的行为。
 
