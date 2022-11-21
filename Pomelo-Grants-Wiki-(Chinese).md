@@ -270,6 +270,7 @@ EOS社区热情响应支持Pomelo的第一季活动。我们一共为公共产�
 -   [Pomelo第四季:您需要知道的一切内容](https://medium.com/@PomeloGrants/pomelo-season-4-what-you-need-to-know-270196358c17)
 -   [什么是Pomelo宣讲会系列?](https://medium.com/@PomeloGrants/what-are-pomelo-pitch-sessions-57800cfa2404)
 -   [Pomelo第四季的新功能](https://medium.com/@PomeloGrants/new-features-for-a-stellar-pomelo-season-4-5a87901a399b)
+-   [什么是推荐集合?](https://medium.com/@PomeloGrants/what-are-collections-75757e25234b)
 
 运营
 ==========
