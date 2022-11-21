@@ -271,6 +271,7 @@ Read more about Season 4
 -   [Pomelo Season 4: What You Need to Know](https://medium.com/@PomeloGrants/pomelo-season-4-what-you-need-to-know-270196358c17)
 -   [What Are Pomelo Pitch Sessions?](https://medium.com/@PomeloGrants/what-are-pomelo-pitch-sessions-57800cfa2404)
 -   [New Features for a Stellar Pomelo Season 4](https://medium.com/@PomeloGrants/new-features-for-a-stellar-pomelo-season-4-5a87901a399b)
+-   [What Are Collections?](https://medium.com/@PomeloGrants/what-are-collections-75757e25234b)
 
 Operations
 ==========
@@ -519,7 +520,7 @@ Terms are defined based on how they relate to Pomelo.
 
 **Bounty** in Pomelo  is a way for grant owners to post a piece of work they need completed for their project, fund it, and find the skills in the community to complete it. (coming soon)
 
-**Collections** are portfolios of good quality Pomelo projects put together by an expert curator for people who may not have the time or the technical knowledge to evaluate the projects themselves. (coming soon)
+**[Collections](https://medium.com/@PomeloGrants/what-are-collections-75757e25234b)** are portfolios of good quality Pomelo projects put together by an expert curator for people who may not have the time or the technical knowledge to evaluate the projects themselves. 
 
 **Collusion** is a covert agreement between individuals to work together to unfairly influence the system for their own advantage. Collusion is not allowed on Pomelo.
 
