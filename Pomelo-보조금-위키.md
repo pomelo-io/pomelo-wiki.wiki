@@ -391,6 +391,8 @@ Pomelo 팀이 직접 매 하나의 항소를 검토합니다.
 
 성공적인 Pomelo 그란트 생성하기
 =======================================
+성공적인 그란트 작성을 위한 단계별 가이드 및 템플릿을 확인하려면, [Pomelo 그란트 신청 가이드](https://medium.com/@PomeloGrants/your-guide-to-a-clear-and-direct-pomelo-grant-f003d1f1fbe2#8a91)를 읽어보세요.
+
 
 ### 알기쉬운 프로젝트 정보
 -   프로젝트 제목을 통하여 사람들의 관심을 끌기.
