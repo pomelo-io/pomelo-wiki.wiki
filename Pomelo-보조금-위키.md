@@ -191,7 +191,7 @@ Pomelo에 참여함으로써 그란트 오너 및 팀멤버들은 여러 시즌�
 
 시즌 요약
 ================
-세 시즌의 Pomelo 를 통하여, 총 $2,200,000 이 EOS 공공재를 펀딩 하였습니다!
+세 개 시즌의 Pomelo 를 통하여, 총 $2,200,000 이 EOS 공공재를 펀딩 하였습니다!
 
 시즌 1
 --------
@@ -205,8 +205,8 @@ EOS 커뮤니티는 첫 시즌의 Pomelo 그란트에 열성적인 지지를 보
 중요한 수치
 -   통과된 프로젝트 총 수량: 75
 -   1,022명 기부자로 부터의 5,796개 기부
--   모집된 총 달러금액: $132,989 (30,759 EOS)
--   매칭된 총 달러금액: $502,867 (175,398 EOS)
+-   모집된 총 금액: $132,989 (30,759 EOS)
+-   매칭된 총 금액: $502,867 (175,398 EOS)
 
 시즌 1 상세 내용 읽어보기
 -   [Pomelo 시즌 1 매칭풀 분배에 대한 분석](https://medium.com/@PomeloGrants/pomelo-season-1-matching-pool-distribution-analysis-7189145e4338)
@@ -224,8 +224,8 @@ EOS 커뮤니티는 첫 시즌의 Pomelo 그란트에 열성적인 지지를 보
 중요한 수치
 -   통과된 프로젝트 총 수량: 140
 -   1,790 명 기부자로 부터의 7,326 개 기부
--   모집된 총 달러 금액: $148,836 (58,522 EOS)
--   매칭된 총 달러 금액: $912,884 (704,257 EOS)
+-   모집된 총 금액: $148,836 (58,522 EOS)
+-   매칭된 총 금액: $912,884 (704,257 EOS)
 -   EOS 네트워크 재단의 총 직접기부 금액: $125,000 (97,885 EOS)
 
 시즌 2 에 관한 상세 내용 읽어보기
@@ -237,16 +237,37 @@ EOS 커뮤니티는 첫 시즌의 Pomelo 그란트에 열성적인 지지를 보
 시즌 3
 --------
 
+시즌 3 는 Antelope 생태의 공공재를 위하여 총 $499,585 를 모집하였습니다.
+
 매칭 파트너:
 -   EOS 네트워크 재단: $350,000
 -   .gems NFT 판매: $10,000 EOS ($9,670)
 -   지난 시즌 기부 비용: 6,738 EOS ($6,516)
+
+중요한 수치:
+-   총 통과된 그란트: 172
+-   1,314 기부자로부터의 6,904 개 기부
+-   모집된 총 금액: $133,399(97,911 EOS)
+-   매칭된 총 금액:$366,186
 
 시즌 3 상세 내용 읽어보기
 -   [Pomelo 시즌 3 축제가 시작되었습니다](https://medium.com/@PomeloGrants/let-the-pomelo-season-3-festivities-begin-69f18d6a0d34#77ff)
 -   [Pomelo 시즌 3 NFT 어드벤처 가이드](https://medium.com/@PomeloGrants/your-guide-to-the-pomelo-season-3-nft-adventure-de780edfa380#2d91)
 -   [Pomelo 의 새로운 업데이트에 대해 궁금하신가요?](https://medium.com/@PomeloGrants/whats-new-and-exciting-on-pomelo-f2a2fe889e1#873c)
 -   [Pomelo 시즌 3 분석: 매칭풀분배](https://medium.com/@PomeloGrants/pomelo-season-3-analysis-matching-pool-distribution-783c5cea21d4)
+
+시즌 4
+--------
+
+매칭 파트너:
+-   EOS 네트워크 재단: $350,000
+-   .gems NFT 판매: $15,000 EOS ($21,600)
+-   지난 시즌의 기부 비용: 9,791 EOS ($14,099)
+
+시즌 4 상세내용 읽어보기
+-   [Pomelo 시즌 4:당신이 알아야 할 것](https://medium.com/@PomeloGrants/pomelo-season-4-what-you-need-to-know-270196358c17#3809)
+-   [Pomelo 피치 세션이란?](https://medium.com/@PomeloGrants/what-are-pomelo-pitch-sessions-57800cfa2404#8c77)
+-   [환상적인 Pomelo 시즌 4 의 새로운 기능들](https://medium.com/@PomeloGrants/new-features-for-a-stellar-pomelo-season-4-5a87901a399b#50ff)
 
 운영 방식
 ==========
