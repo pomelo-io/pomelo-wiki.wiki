@@ -1,8 +1,8 @@
 본 위키는 수요에 따라 수정될 수 있습니다. 업데이트 된 규정 및 내용은 다음 Pomelo 시즌의 시작과 동시에 효과가 발생합니다.
 
 Pomelo 규정을 빠르게 확인하고 싶은가요? 
-- [규정,요약](https://github.com/pomelo-io/pomelo-wiki/wiki/Pomelo-%EB%B3%B4%EC%A1%B0%EA%B8%88-%EC%9C%84%ED%82%A4#%EA%B0%84%EB%9E%B5%ED%95%9C-%EA%B7%9C%EC%A0%95). 
 - [Pomelo 규정](https://medium.com/@PomeloGrants/pomelo-rules-7d4daf63d95#dd42).
+- [규정,요약](https://github.com/pomelo-io/pomelo-wiki/wiki/Pomelo-%EB%B3%B4%EC%A1%B0%EA%B8%88-%EC%9C%84%ED%82%A4#%EA%B0%84%EB%9E%B5%ED%95%9C-%EA%B7%9C%EC%A0%95). 
 
 참가하기 전에 아래 거래약관 [Pomelo 거래약관](https://pomelo.io/terms) 을 반드시 확인하세요.
 
@@ -418,20 +418,6 @@ Pomelo 팀이 직접 매 하나의 항소를 검토합니다.
 ### 기타 언어로 번역
 
 -   당신의 그란트 정보를 기타 언어로 번역함으로써 더 많은 커뮤니티 멤버에게 전달되고 가능한 기부를 증가 함(영어,중국어,한국어). 
--   번역 서비스를 제공하는 커뮤니티 멥버들:
-   -   TranslateMe 가 고맙게도 Pomelo 그란트 오너를 위하여 번역 서비스를 제공하고 있음. 100,000 자 이내로 무료임.
-      1.  [translateme.market](https://translateme.market/)방문.
-      2.  새로운 사용자일 경우, 신규 가입해야 함 (가입선택: 고객). 인증 통과 후 계정 로그인이 가능함.
-      3.  무료 체험 가입함. 지불수단 정보를 입력할 필요가 없음.
-      4.  Home 클릭.
-      5.  ADD DOCUMENT 버튼 클릭.
-      6.  제목 및 간략한 설명 입력.
-      7.  편집창에 당신의 Pomelo 그란트 설명을 복사 및 붙이기.
-      8.  언어 입력 및 선택 (영어, 중국어 [간체], 한국어).
-      9.  SUBMIT 클릭.
-      10. 당신의 문서가 성공적으로 작성되었음을 메일로 확인받음. 링크를 클릭하여 확인.
-      11. 맨 오른쪽 윗 부분의 언어 드롭다운 메뉴를 클릭하여 번역 확인.
-      12. Pomelo 편집 섹션에 번역을 복사 및 붙이기.
 -   [EOS Bees on Discord](https://discord.gg/dKbHaMrn): Discord 에서 Jesse#9179 를 DM 하여 번역 서비스 요청. 
 
 기타 옵션:
