@@ -479,13 +479,11 @@ Frequently Asked Questions
 
 -   Sometimes when images are copied into the grant description field, they count as a lot of characters and cause this error. You can work around it by uploading your image using Pomelo's newly added image uploader. 
 
-### How do I customize my Pomelo profile picture and border with NFTs?
+### How do I customize my Pomelo profile picture and banner with NFTs?
 
-1.  Go to the [Pomelo NFT Harvest](https://harvest.pomelo.io/) page.
-2.  Below the Asset ID fields, there is a My Assets button. Click it to look in your AtomicHub inventory.
-3.  In AtomicHub, click the NFT you want to display as your avatar (or border) and copy the 13 digit ID number.
-4.  Go back to the NFT Harvest page and paste the number in the Avatar Asset ID field (or Border Asset ID field). The # character is not required.
-5.  Click Set Avatar (or Set Border).
+1.  Go to the [Pomelo NFT](https://harvest.pomelo.io/) page to view your inventory.
+2.  Find the NFT you want to set as your profile picture or banner.
+3.  Click the **Set as Avatar** or **Set as Banner** button.
 
 ### Do I have to complete KYC (or Know Your Client) screening as a grant owner?
 
