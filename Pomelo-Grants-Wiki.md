@@ -422,7 +422,6 @@ For a step-by-step guide to writing a successful grant and a template, see [Your
 -   Pomelo happens every quarter. Hit your milestones each time and provide updates to build trust with donors and communicate that your project is worthy to fund again next time. 
 
 ### Translate to other languages
-
 -   Reach more community members and increase the potential for more donations by translating your grant information to other languages (English, Chinese, and Korean). 
   -   [EOS Bees on Discord](https://discord.gg/dKbHaMrn): DM Jesse#9179 on Discord for translation services.
 
@@ -431,9 +430,8 @@ Additional options:
 -   Do you have a translation service? Let us know at support@pomelo.io.
 
 ### Share your grant to your community
-
 -   Now that your grant page is ready with a swanky header, clear descriptions, and up-to-date info, it's time to share with your community! 
--   Choose a compelling image and promote your grant through platforms such as Twitter, Reddit, Discord, or Telegram. You can also pin a GitHub issue at the top of your GitHub and mention it in the README or wiki docs---the more eyeballs you get on your grant page, the more potential funding you're going to get.
+-   Choose a compelling image and [4 Surefire Steps for Promoting Your Pomelo Grant](https://medium.com/@PomeloGrants/4-surefire-steps-for-promoting-your-pomelo-grant-e9bbdb9e7d82) through platforms such as Twitter, Reddit, Discord, or Telegram. You can also pin a GitHub issue at the top of your GitHub and mention it in the README or wiki docs---the more eyeballs you get on your grant page, the more potential funding you're going to get.
 
 ### Follow the rules
 
