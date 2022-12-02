@@ -1,8 +1,8 @@
 本维基介绍将根据需要进行修改和更新。更新后的规则或内容将在下个Pomelo赛季开始生效。
 
 你是否在寻找Pomelo规则的快速参考？
--   [简版规则](https://github.com/pomelo-io/pomelo-wiki/wiki/Pomelo-Grants-Wiki#the-rules-in-short)
 -   [Pomelo规则](https://medium.com/@PomeloGrants/pomelo-rules-7d4daf63d95)
+-   [简版规则](https://github.com/pomelo-io/pomelo-wiki/wiki/Pomelo-Grants-Wiki#the-rules-in-short)
 
 请确保在参与前，您已参考[Pomelo条款和约束](https://pomelo.io/terms)文档。
 
@@ -421,20 +421,6 @@ Pomelo团队会手工审查每一个申诉。
 ### 翻译成其他语言
 
 -   通过将您的项目信息翻译成其他语言(英语、汉语和韩语)，接触更多的社区成员，增加获得更多捐助的潜力。
--   提供翻译服务的社区成员:
-   -   TranslateMe 可以为Pomelo项目所有者提供翻译服务。免费服务允许10万个字符。
-      1.  浏览 [translateme.market](https://translateme.market/).
-      2.  如果您是新用户，请注册 (Role: Customer). 您的帐户需要确认后才能登录。 
-      3.  注册免费试用。您不需要输入支付信息。
-      4.  点击 Home.
-      5.  点击 ADD DOCUMENT 按钮.
-      6.  输入标题和简短描述。
-      7.  在编辑窗口中复制并粘贴Pomelo项目描述。
-      8.  输入并选择语言(英文、中文[简体]、韩语)。
-      9.  点击 SUBMIT.
-      10. 您将收到一封电子邮件，提醒您报告文档已成功创建。单击链接查看。
-      11. 点击右上角的语言下拉菜单查看翻译。
-      12. 复制并粘贴翻译到Pomelo字段。
 -   [EOS Bees on Discord](https://discord.gg/dKbHaMrn): 在Discord上联系 Jesse#9179 寻求翻译服务。
 
 其他选项:
