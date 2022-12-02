@@ -422,7 +422,6 @@ For a step-by-step guide to writing a successful grant and a template, see [Your
 ### Translate to other languages
 
 -   Reach more community members and increase the potential for more donations by translating your grant information to other languages (English, Chinese, and Korean). 
--   Community members that provide translation services:
   -   [EOS Bees on Discord](https://discord.gg/dKbHaMrn): DM Jesse#9179 on Discord for translation services.
 
 Additional options:
