@@ -480,11 +480,15 @@ Pomelo团队会手工审查每一个申诉。
 
 ### 如何用NFTs个性化定义我的Pomelo头像和边框?
 
-1.  进入 [Pomelo NFT Harvest](https://harvest.pomelo.io/) 页面。
-2.  在 Asset ID 字段下面，有一个My Assets按钮。单击查看AtomicHub库存。
-3.  在AtomicHub中，单击您想要显示为头像(或边框)的NFT，并复制13位ID号。
-4.  回到NFT Harvest页面，将数字粘贴到Avatar Asset ID字段(或Border Asset ID字段)中。# 字符不是必需的。
-5.  点击设置虚拟头像 (或设置边框).
+1.  转到[Pomelo NFT](https://harvest.pomelo.io/) 页面查看您的库存。
+2.  找到要设置为头像的NFT。
+3.  点击设置为头像按钮。
+
+定制您的个人资料横幅，请使用:
+
+1. 转到Pomelo [NFT](https://harvest.pomelo.io/) 页面查看您的库存。
+2. 找到要设置为横幅的NFT。
+3. 点击设置为横幅按钮。
 
 ### 作为项目所有人，必须完成KYC验证吗?
 
