@@ -429,7 +429,7 @@ Pomelo团队会手工审查每一个申诉。
 
 ### 分享项目给社区
 
--   现在您的项目已经准备好了，有了新颖的标题、清晰的描述和最新的信息，是时候与社区分享了!
+-   现在您的项目已经准备好了，有了新颖的标题、清晰的描述和最新的信息，[是时候与社区分享了](https://medium.com/@PomeloGrants/4-surefire-steps-for-promoting-your-pomelo-grant-e9bbdb9e7d82#b331)!
 -   选择一个引人注目的形象，并通过平台，如Twitter, Reddit, Discord，或Telegram来推广您的项目。可以把GitHub问题放在GitHub的顶部，并在README或wiki文档中提及 —— 项目页面上获得的关注越多，将获得的潜在资金就越多。
 
 ### 遵守规则
