@@ -272,6 +272,8 @@ Read more about Season 4
 -   [What Are Pomelo Pitch Sessions?](https://medium.com/@PomeloGrants/what-are-pomelo-pitch-sessions-57800cfa2404)
 -   [New Features for a Stellar Pomelo Season 4](https://medium.com/@PomeloGrants/new-features-for-a-stellar-pomelo-season-4-5a87901a399b)
 -   [What Are Collections?](https://medium.com/@PomeloGrants/what-are-collections-75757e25234b)
+-   [Your Guide to a Clear and Direct Pomelo Grant](https://medium.com/@PomeloGrants/your-guide-to-a-clear-and-direct-pomelo-grant-f003d1f1fbe2)
+-   [4 Surefire Steps for Promoting Your Pomelo Grant](https://medium.com/@PomeloGrants/4-surefire-steps-for-promoting-your-pomelo-grant-e9bbdb9e7d82)
 
 Operations
 ==========
@@ -453,7 +455,7 @@ Frequently Asked Questions
 
 ### Are Pomelo grants free?
 
--   Yes, Pomelo grants are free, although we do deduct a 10% fee from each grant contribution as a Sybil defence mechanism. The collected fees are added to the next season's matching pool.
+-   Yes, Pomelo grants are free, although we do deduct a 20% fee from each grant contribution. 10% is a Sybil defence mechanism and the collected fees are added to the next season's matching pool. 10% is for Pomelo community initiatives. 
 
 ### Is there a limit to the amount of matching funds a single grant can receive?
 
