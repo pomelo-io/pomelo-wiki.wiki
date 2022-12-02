@@ -423,20 +423,7 @@ For a step-by-step guide to writing a successful grant and a template, see [Your
 
 -   Reach more community members and increase the potential for more donations by translating your grant information to other languages (English, Chinese, and Korean). 
 -   Community members that provide translation services:
-   -   TranslateMe has generously provided translation services for Pomelo grant owners. The free tier allows for 100,000 characters.
-      1.  Go to [translateme.market](https://translateme.market/).
-      2.  If you are a new user, sign up (Role: Customer). Your account will need to be confirmed before you can log in. 
-      3.  Sign up for the free trial. You do not need to enter payment information.
-      4.  Click Home.
-      5.  Click the ADD DOCUMENT button.
-      6.  Enter Title and Short description.
-      7.  Copy and paste your Pomelo grant description in the editing window.
-      8.  Enter and select languages (English, Chinese [Simplified], Korean).
-      9.  Click SUBMIT.
-      10. You will receive an email reporting that your document was created successfully. Click the link to view. 
-      11. See the translations by clicking the Languages drop-down menu at the top right.
-      12. Copy and paste the translations into Pomelo fields.
--   [EOS Bees on Discord](https://discord.gg/dKbHaMrn): DM Jesse#9179 on Discord for translation services.
+  -   [EOS Bees on Discord](https://discord.gg/dKbHaMrn): DM Jesse#9179 on Discord for translation services.
 
 Additional options:
 -   Google Translate
