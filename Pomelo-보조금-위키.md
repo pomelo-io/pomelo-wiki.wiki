@@ -486,7 +486,7 @@ Pomelo 팀이 직접 매 하나의 항소를 검토합니다.
 당신의 프로필 배너를 설정하려면, 아래에서 사용 가능:
 - 희귀 또는 울트라 Pomelo 문
 
-1. Pomelo [NFT](https://harvest.pomelo.io/) 페이지에서 당신의 물품목록을 확인하세요.
+1. [Pomelo NFT](https://harvest.pomelo.io/) 페이지에서 당신의 물품목록을 확인하세요.
 2. 당신이 배너로 사용하고자 하는 NFT 를 확정하세요.
 3. 배너로 설정 (Set as Banner) 버튼을 클릭하세요.
 
