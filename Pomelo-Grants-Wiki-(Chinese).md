@@ -480,13 +480,16 @@ Pomelo团队会手工审查每一个申诉。
 
 ### 如何用NFTs个性化定义我的Pomelo头像和边框?
 
+个性化头像，可以使用以下列表中的NFT:
+
 1.  转到[Pomelo NFT](https://harvest.pomelo.io/) 页面查看您的库存。
 2.  找到要设置为头像的NFT。
 3.  点击设置为头像按钮。
 
 定制您的个人资料横幅，请使用:
+- 稀有或超稀有Pomelo月亮
 
-1. 转到Pomelo [NFT](https://harvest.pomelo.io/) 页面查看您的库存。
+1. 转到[Pomelo NFT](https://harvest.pomelo.io/) 页面查看您的库存。
 2. 找到要设置为横幅的NFT。
 3. 点击设置为横幅按钮。
 
