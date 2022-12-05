@@ -477,11 +477,18 @@ Pomelo 팀이 직접 매 하나의 항소를 검토합니다.
 
 ### NFT를 사용하여 Pomelo 프로필 사진과 보더를 설정하는 방법은 ?
 
-1.  [Pomelo NFT Harvest](https://harvest.pomelo.io/) 페이지 방문.
-2.  Asset ID 아래에 보시면, My Assets 버튼이 있음. 클릭하고 들어가서 AtomicHub 물품 목록을 볼수 있습니다.
-3.  AtomicHub 에서, 아바타 (또는 보더)로 사용할 NFT 를 클릭하여 13자리의 아이디 번호를 복사합니다.  
-4.  NFT Harvest 페이지로 돌아가서 Avatar Asset ID 영역에 (또는 Border Asset ID 영역) 번호를 붙여넣습니다. # 부호는 필요없습니다.
-5.  Set Avatar (또는 Set Border)클릭.
+당신의 아바타를 개성있게 꾸미려면, 아래 리스트의 NFT 를 사용하세요:
+
+1.  [Pomelo NFT](https://harvest.pomelo.io/) 페이지에서 당신의 물품목록을 확인하세요.
+2. 당신이 프로필 사진으로 사용하고자 하는  NFT 를 확정하세요.
+3. 아바타로 설정 (Set as Avatar) 버튼을 클릭하세요.
+
+당신의 프로필 배너를 설정하려면, 아래에서 사용 가능:
+- 희귀 또는 울트라 Pomelo 문
+
+1. Pomelo [NFT](https://harvest.pomelo.io/) 페이지에서 당신의 물품목록을 확인하세요.
+2. 당신이 배너로 사용하고자 하는 NFT 를 확정하세요.
+3. 배너로 설정 (Set as Banner) 버튼을 클릭하세요.
 
 ### 그란트 오너는 반드시 KYC ( Know Your Client) 검증을 진행해야 하나요?
 
