@@ -50,7 +50,12 @@ QF is potent as it amplifies the contributions of small donors considerably. Sti
 
 Each round, our team identifies and categorizes attacks aimed at gaming the system, so that moving forward, our community has a defence against them. That way, we can scale up the positive impact of QF.
 
-One way we can counter Sybil attacks is through donor adoption of the [trust bonus](https://medium.com/@PomeloGrants/boost-your-pomelo-trust-bonus-today-b7029a5b47c8). The trust bonus increases the impact of donor contributions while helping defend Pomelo against Sybil attacks. There are multiple ways to increase your trust bonus: you can validate your passport (without sharing your personal information) and/or link several social media accounts.
+One way we can counter Sybil attacks is through donor adoption of the [trust bonus](https://medium.com/@PomeloGrants/boost-your-pomelo-trust-bonus-today-b7029a5b47c8). The trust bonus increases the impact of donor contributions while helping defend Pomelo against Sybil attacks. 
+
+There are multiple ways to increase your trust bonus: 
+- Validate your passport (without sharing your personal information)
+- Link several social media accounts
+- Verify your mobile phone number with SMS
 
 We view grant round integrity as a public good in itself, so sharing what we've witnessed is an important priority for us. We release an analysis report following each round to share what rule violations we've identified and the action we've taken as a result.
 
