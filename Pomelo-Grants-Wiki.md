@@ -519,7 +519,7 @@ Terms are defined based on how they relate to Pomelo.
 
 ### E--H
 
-**ENF** (or EOS Network Foundation) is a not-for-profit organization that supports the EOS network to encourage its growth and development. The ENF contributed the largest share of Pomelo's matching pool for Season 1 and 2.
+**ENF** (or EOS Network Foundation) is a not-for-profit organization that supports the EOS network to encourage its growth and development. The ENF contributes the largest share of Pomelo's matching pool.
 
 **EOS** is a blockchain built on AntelopeIO technology, where anyone can develop, host, and run decentralized business applications. Some of the advantages of EOS include free to low-cost smart contract transactions and higher performance.
 
