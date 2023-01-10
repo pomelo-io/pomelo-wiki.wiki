@@ -15,6 +15,8 @@ Pomelo mission
 
 Our mission is to empower anyone to fund and build the open web. We do that by giving creators and builders the opportunity to fund their projects through four seasons of Pomelo per year. The quadratic funding mechanism allows the community to have full involvement in determining the allocation of funds.
 
+To hear from those who have benefitted from Pomelo, check out our [testimonial video collection](https://www.youtube.com/watch?v=NSNH1qUKXag&list=PLwV0OcnQsvXbvXB6jL8B6b4BkV0WwY_ic).
+
 What is Pomelo?
 ---------------
 
