@@ -444,7 +444,8 @@ Additional options:
 
 ### Share your grant to your community
 -   Now that your grant page is ready with a swanky header, clear descriptions, and up-to-date info, it's time to share with your community! 
--   Choose a compelling image and [promote your grant](https://medium.com/@PomeloGrants/4-surefire-steps-for-promoting-your-pomelo-grant-e9bbdb9e7d82) through platforms such as Twitter, Reddit, Discord, or Telegram. You can also pin a GitHub issue at the top of your GitHub and mention it in the README or wiki docs---the more eyeballs you get on your grant page, the more potential funding you're going to get.
+-   Choose a compelling image and [promote your grant](https://medium.com/@PomeloGrants/4-surefire-steps-for-promoting-your-pomelo-grant-e9bbdb9e7d82) through platforms such as Twitter, Reddit, Discord, or Telegram. Sign up for a [Pomelo Pitch Session](https://medium.com/@PomeloGrants/what-are-pomelo-pitch-sessions-57800cfa2404)!
+-   You can also pin a GitHub issue at the top of your GitHub and mention it in the README or wiki docs---the more eyeballs you get on your grant page, the more potential funding you're going to get.
 
 ### Follow the rules
 
