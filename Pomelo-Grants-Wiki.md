@@ -201,7 +201,7 @@ By participating in Pomelo, grant owners and team members are able to strengthen
 
 Season Summaries
 ================
-Over 3 seasons of Pomelo, $2.2 million has funded public goods on EOS!
+Over our first year of Pomelo, $2.2 million has been raised for public goods on EOS!
 
 Season 1
 --------
@@ -269,16 +269,24 @@ Read more about Season 3
 Season 4
 --------
 
+Season 4 raised over $450K for public goods.
+
 Matching partners included:
 -   The EOS Network Foundation: $350,000
--   .gems NFT sales: $15,000 EOS ($21,600)
--   Previous season's contribution fees: 9,791 EOS ($14,099)
+-   .gems NFT sales: $5,000
+-   Previous season's contribution fees: $10,000
+
+Key stats
+-   Total # of approved grants: 138
+-   Total # of donors: 907
+-   Total dollars raised: $93,740
+-   Total dollars matched: $365,000
 
 Read more about Season 4
 -   [Pomelo Season 4: What You Need to Know](https://medium.com/@PomeloGrants/pomelo-season-4-what-you-need-to-know-270196358c17)
--   [What Are Pomelo Pitch Sessions?](https://medium.com/@PomeloGrants/what-are-pomelo-pitch-sessions-57800cfa2404)
+-   [Your Guide to the Pomelo Season 4 NFT Adventure](https://medium.com/@PomeloGrants/your-guide-to-the-pomelo-season-4-adventure-4deb33511de4)
 -   [New Features for a Stellar Pomelo Season 4](https://medium.com/@PomeloGrants/new-features-for-a-stellar-pomelo-season-4-5a87901a399b)
--   [What Are Collections?](https://medium.com/@PomeloGrants/what-are-collections-75757e25234b)
+-   [Pomelo Season 4 Analysis: Matching Pool Distribution](https://medium.com/@PomeloGrants/pomelo-season-4-analysis-matching-pool-distribution-106a20771350)
 
 Operations
 ==========
