@@ -69,7 +69,7 @@ For more details on how we protect Pomelo integrity, please see: 
 What is a public good?
 ----------------------
 
-To be approved as a Pomelo grant and be eligible to receive donor and matching contributions, a project must be a public good. Read all about public goods in [What's a public good?](https://medium.com/@PomeloGrants/whats-a-public-good-acefa59fa2c6)
+To be approved as a Pomelo grant and be eligible to receive donor and matching contributions, a project must be a public good. Read all about public goods in [What's a Public Good?](https://medium.com/@PomeloGrants/whats-a-public-good-acefa59fa2c6)
 
 There are two main requirements:
 1.  Non-rivalrous means there is always enough of the good to go around, and it doesn't run out as more people use it. In other words, you don't have to compete with others for a public good.
