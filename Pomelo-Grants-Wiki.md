@@ -166,6 +166,9 @@ All NFT sales are donated to that season's matching pool. Participants are able 
 - **In Season 4**, NFT collectors blended 4 Moon Rock NFTs and 1 Season 3 Grant Collectible to create a Robot Potion, which randomly generated 5 different types of Robots. If the Robot Potion was boosted with a Pomelo Moon, you got even more Robots. The Robots were crucial to building epic Moon Bases. The finale was an Astronaut Token airdrop for collectors holding Ultra Rare or Common Moon Bases!
    - Read more: [Your Guide to the Pomelo Season 4 Adventure](https://medium.com/@PomeloGrants/your-guide-to-the-pomelo-season-4-adventure-4deb33511de4)
 
+- **In Season 5**, NFT collectors blended 4 Artifacts and 1 Season 4 Grant Collectible to create a DNA Potion, which randomly generated 5 different types of Crew members. The Crew is crucial to staffing your ships and exploring deep space. 
+   - Read more: [The Chronicles of Pomelo: A New Dawn](https://medium.com/@PomeloGrants/the-chronicles-of-pomelo-a-new-dawn-eee0d3893880)
+
 NFTs for top donors and most successful grant owners
 ----------------------------------------------------
 
@@ -179,6 +182,8 @@ Achievement badges:
 -   Honorable Donor badge awarded to top 26--100 donors
 -   Exceptional Creator badge awarded to top 10 grant creators, based on matching amounts raised
 -   Honorable Creator badge awarded to top 11--50 grant creators, based on matching amounts raised
+-   Exceptional Collection badge awarded to top 1--5 collectors
+-   Honorable Collection badge awarded to top 6--25 collectors
 
 How is the matching pool distributed?
 -------------------------------------
@@ -287,6 +292,18 @@ Read more about Season 4
 -   [Your Guide to the Pomelo Season 4 NFT Adventure](https://medium.com/@PomeloGrants/your-guide-to-the-pomelo-season-4-adventure-4deb33511de4)
 -   [New Features for a Stellar Pomelo Season 4](https://medium.com/@PomeloGrants/new-features-for-a-stellar-pomelo-season-4-5a87901a399b)
 -   [Pomelo Season 4 Analysis: Matching Pool Distribution](https://medium.com/@PomeloGrants/pomelo-season-4-analysis-matching-pool-distribution-106a20771350)
+
+Season 5
+--------
+
+Matching partners included:
+-   The EOS Network Foundation: $150,000
+-   .gems NFT sales
+-   Previous season's contribution fees
+
+Read more about Season 5
+-   [Announcing Pomelo Season 5! Applications open Feb. 22.](https://medium.com/@PomeloGrants/announcing-pomelo-season-5-applications-open-feb-22-6dc1b934deff)
+-   [The Chronicles of Pomelo: A New Dawn](https://medium.com/@PomeloGrants/the-chronicles-of-pomelo-a-new-dawn-eee0d3893880)
 
 Operations
 ==========
