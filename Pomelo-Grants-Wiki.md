@@ -384,6 +384,8 @@ Rules, Sanctions, and Appeals
 
 The rules are set by the Pomelo team and established norms of the community. For more information and examples of rule breaking, read our article, [Pomelo Rules](https://medium.com/@PomeloGrants/pomelo-rules-7d4daf63d95).
 
+Sometimes we need to consider new or updated rules and we value community input when this need arises. For an example of this, read [Pomelo Donation Rules: Updates You Need to Know](https://medium.com/@PomeloGrants/pomelo-donation-rules-updates-you-need-to-know-532e91f28c37).
+
 Participation rules 
 --------------------
 
