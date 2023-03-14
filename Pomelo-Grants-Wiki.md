@@ -86,6 +86,10 @@ Examples of public goods listed on Pomelo:
     - Developing and maintaining hardware and software components that benefit the EOS ecosystem
 - Developer tooling
     - Programs and toolkits that enable developers to more easily build on EOS
+- GameFi
+    - Play-to-earn blockchain games that offer economic incentives to players
+- IBC (Inter-blockchain communication)
+    - Involves communication and trade between blockchains 
 - Arts & media
     - News, magazines, film, music, visual art, etc. on EOS
 - Community
@@ -168,6 +172,7 @@ All NFT sales are donated to that season's matching pool. Participants are able 
 
 - **In Season 5**, NFT collectors blended 4 Artifacts and 1 Season 4 Grant Collectible to create a DNA Potion, which randomly generated 5 different types of Crew members. The Crew is crucial to staffing your ships and exploring deep space. 
    - Read more: [The Chronicles of Pomelo: A New Dawn](https://medium.com/@PomeloGrants/the-chronicles-of-pomelo-a-new-dawn-eee0d3893880)
+   - Read more: [Your Guide to the Pomelo Season 5 NFT Adventure](https://medium.com/@PomeloGrants/your-guide-to-the-pomelo-season-5-nft-adventure-567e88707a32)
 
 NFTs for top donors and most successful grant owners
 ----------------------------------------------------
@@ -283,7 +288,7 @@ Matching partners included:
 
 Key stats
 -   Total # of approved grants: 138
--   Total # of donors: 907
+-   5,281 donations from 907 donors
 -   Total dollars raised: $93,740
 -   Total dollars matched: $365,000
 
@@ -292,6 +297,7 @@ Read more about Season 4
 -   [Your Guide to the Pomelo Season 4 NFT Adventure](https://medium.com/@PomeloGrants/your-guide-to-the-pomelo-season-4-adventure-4deb33511de4)
 -   [New Features for a Stellar Pomelo Season 4](https://medium.com/@PomeloGrants/new-features-for-a-stellar-pomelo-season-4-5a87901a399b)
 -   [Pomelo Season 4 Analysis: Matching Pool Distribution](https://medium.com/@PomeloGrants/pomelo-season-4-analysis-matching-pool-distribution-106a20771350)
+-   [Pomelo Wraps Up Season 4 and Launches a Strong Season 5](https://medium.com/@PomeloGrants/pomelo-wraps-up-season-4-and-launches-a-strong-season-5-17caac27720d)
 
 Season 5
 --------
