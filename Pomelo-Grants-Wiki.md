@@ -298,6 +298,7 @@ Read more about Season 4
 -   [New Features for a Stellar Pomelo Season 4](https://medium.com/@PomeloGrants/new-features-for-a-stellar-pomelo-season-4-5a87901a399b)
 -   [Pomelo Season 4 Analysis: Matching Pool Distribution](https://medium.com/@PomeloGrants/pomelo-season-4-analysis-matching-pool-distribution-106a20771350)
 -   [Pomelo Wraps Up Season 4 and Launches a Strong Season 5](https://medium.com/@PomeloGrants/pomelo-wraps-up-season-4-and-launches-a-strong-season-5-17caac27720d)
+-   [Pomelo Astronauts Blasting Your Way](https://medium.com/@PomeloGrants/pomelo-astronauts-blasting-your-way-806bea102dbf)
 
 Season 5
 --------
