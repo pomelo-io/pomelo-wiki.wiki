@@ -277,6 +277,7 @@ EOS社区热情响应支持Pomelo的第一季活动。我们一共为公共产�
 -   [您的Pomelo第四季NFT冒险指南](https://medium.com/@PomeloGrants/your-guide-to-the-pomelo-season-4-adventure-4deb33511de4#7520)
 -   [Pomelo 第四季分析报告：匹配池分布情况](https://medium.com/@PomeloGrants/pomelo-season-4-analysis-matching-pool-distribution-106a20771350#2f75)
 -   [Pomelo 第 4 季完美收官，第 5 季强势来袭](https://medium.com/@PomeloGrants/pomelo-%E7%AC%AC-4-%E5%AD%A3%E5%AE%8C%E7%BE%8E%E6%94%B6%E5%AE%98-%E7%AC%AC-5-%E5%AD%A3%E5%BC%BA%E5%8A%BF%E6%9D%A5%E8%A2%AD-7b25f7e7a73e)
+-   [Pomelo 宇航员强力来袭](https://medium.com/@PomeloGrants/pomelo-astronauts-blasting-your-way-806bea102dbf#0774)
 
 运营
 ==========
