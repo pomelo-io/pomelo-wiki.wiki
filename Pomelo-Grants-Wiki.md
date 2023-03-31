@@ -65,6 +65,7 @@ For more details on how we protect Pomelo integrity, please see: 
 -   [Grant verification process](#grant-verification-process)
 -   [Grant review process](#grant-review-process)
 -   [Rules, Sanctions, and Appeals](#rules-sanctions-and-appeals)
+-   [Pomelo Offers Rewards for Community Reporting](https://medium.com/@PomeloGrants/pomelo-offers-rewards-for-community-reporting-338290dd4267)
 
 What is a public good?
 ----------------------
