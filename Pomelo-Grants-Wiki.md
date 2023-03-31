@@ -171,7 +171,7 @@ All NFT sales are donated to that season's matching pool. Participants are able 
 - **In Season 4**, NFT collectors blended 4 Moon Rock NFTs and 1 Season 3 Grant Collectible to create a Robot Potion, which randomly generated 5 different types of Robots. If the Robot Potion was boosted with a Pomelo Moon, you got even more Robots. The Robots were crucial to building epic Moon Bases. The finale was an Astronaut Token airdrop for collectors holding Ultra Rare or Common Moon Bases!
    - Read more: [Your Guide to the Pomelo Season 4 Adventure](https://medium.com/@PomeloGrants/your-guide-to-the-pomelo-season-4-adventure-4deb33511de4)
 
-- **In Season 5**, NFT collectors blended 4 Artifacts and 1 Season 4 Grant Collectible to create a DNA Potion, which randomly generated 5 different types of Crew members. The Crew is crucial to staffing your ships and exploring deep space. 
+- **In Season 5**, NFT collectors blended 4 Artifacts and 1 Season 4 Grant Collectible to create a DNA Potion, which randomly generated 5 different types of Crew members. The Crew is crucial to staffing your epic new Starships and exploring deep space. 
    - Read more: [The Chronicles of Pomelo: A New Dawn](https://medium.com/@PomeloGrants/the-chronicles-of-pomelo-a-new-dawn-eee0d3893880)
    - Read more: [Your Guide to the Pomelo Season 5 NFT Adventure](https://medium.com/@PomeloGrants/your-guide-to-the-pomelo-season-5-nft-adventure-567e88707a32)
 
@@ -309,9 +309,18 @@ Matching partners included:
 -   .gems NFT sales
 -   Previous season's contribution fees
 
+Key stats
+-   Total # of approved grants: 127
+-   4,537 donations from 609 donors
+-   Total dollars raised: 73,897 EOS (~$84,058)
+-   Total dollars matched: $170,730
+
 Read more about Season 5
 -   [Announcing Pomelo Season 5! Applications open Feb. 22.](https://medium.com/@PomeloGrants/announcing-pomelo-season-5-applications-open-feb-22-6dc1b934deff)
 -   [The Chronicles of Pomelo: A New Dawn](https://medium.com/@PomeloGrants/the-chronicles-of-pomelo-a-new-dawn-eee0d3893880)
+-   [Your Guide to the Pomelo Season 5 NFT Adventure](https://medium.com/@PomeloGrants/your-guide-to-the-pomelo-season-5-nft-adventure-567e88707a32)
+-   [Pomelo Donation Rules: Updates You Need to Know](https://medium.com/@PomeloGrants/pomelo-donation-rules-updates-you-need-to-know-532e91f28c37)
+-   [The BTC Ordinals Mission](https://medium.com/@PomeloGrants/the-btc-ordinals-mission-3b7ecb61dce3)
 
 Operations
 ==========
