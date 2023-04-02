@@ -480,6 +480,9 @@ Pomelo团队会手工审查每一个申诉。
 
 -   现在您的项目已经准备好了，有了新颖的标题、清晰的描述和最新的信息，[是时候与社区分享了](https://medium.com/@PomeloGrants/4-surefire-steps-for-promoting-your-pomelo-grant-e9bbdb9e7d82#b331)!
 -   选择一个引人注目的形象，并通过平台，如Twitter, Reddit, Discord，或Telegram来推广您的项目。可以把GitHub问题放在GitHub的顶部，并在README或wiki文档中提及 —— 项目页面上获得的关注越多，将获得的潜在资金就越多。
+-   现在项目页面展示已经做的很不错了，可以直观展示漂亮的标题、清晰的描述和最新的信息，是时候把自己的项目页面分享给社区了!
+-   选择一张吸睛的图片，通过Twitter、Reddit、Discord或Telegram等平台[推广您的项目](https://medium.com/@PomeloGrants/4-surefire-steps-for-promoting-your-pomelo-grant-e9bbdb9e7d82#b331)，报名[Pomelo宣讲会](https://medium.com/@PomeloGrants/what-are-pomelo-pitch-sessions-57800cfa2404#24f0)！
+-   您也可以在GitHub上置顶一个GitHub事件，并在README或wiki文档中强调 —— 注意您在项目页面上获得的关注越多，获得的潜在资金支持的可能就越大。
 
 ### 遵守规则
 
