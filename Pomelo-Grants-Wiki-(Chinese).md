@@ -63,6 +63,7 @@ QF有效之处在于大大放大了小额捐助者的影响。尽管如此，其
 -   [项目验证过程](#grant-verification-process)
 -   [项目审核过程](#grant-review-process)
 -   [规则、仲裁和上诉](#rules-sanctions-and-appeals)
+-   [Pomelo 将为社区有效举报信息提供奖励](https://medium.com/@PomeloGrants/pomelo-offers-rewards-for-community-reporting-cn-cbf396283f8)
 
 什么是公共产品？
 ----------------------
@@ -152,17 +153,21 @@ Pomelo NFT销售
 
 所有NFT的一级销售额都将捐给该季的匹配池。参与者能够参加NFT的探险活动，同时支持Pomelo的公共产品。
 
-- **在第一季中**, NFT收集者混合了4种材料（种子、土壤、水和阳光）来种植柚子树NFT，然后生长出多汁柚子NFT（Juicy Pomelo）。一旦收集者申领了4个多汁柚子，就能将它们与柚子树混合，创造出一个金柚子!
+- **在第1季中**, NFT收集者混合了4种材料（种子、土壤、水和阳光）来种植柚子树NFT，然后生长出多汁柚子NFT（Juicy Pomelo）。一旦收集者申领了4个多汁柚子，就能将它们与柚子树混合，创造出一个金柚子!
    - 阅读更多相关信息: [EOS辣讲第115期](https://eosnation.io/eos-hot-sauce-115/) > Pomelo NFT系列: 售磬!
 
-- **在第二季中**, NFT收藏者混合了4个Kimberlite和1个项目收藏卡，创造了神秘的钻石药水。每种药水创造了7个钻石碎片，可以与金柚子（来自第一季）混合，创造一个金钻药水和更多的钻石碎片！该系列的最后一个NFT是惊艳的钻石柚子，由5个钻石碎片和1个钻石药水混合而成。
+- **在第2季中**, NFT收藏者混合了4个Kimberlite和1个项目收藏卡，创造了神秘的钻石药水。每种药水创造了7个钻石碎片，可以与金柚子（来自第一季）混合，创造一个金钻药水和更多的钻石碎片！该系列的最后一个NFT是惊艳的钻石柚子，由5个钻石碎片和1个钻石药水混合而成。
    - 阅读更多相关信息: [Pomelo第二季NFT系列](https://eosnation.io/pomelo-season2-nfts/)
 
-- **在第三季中**, NFT收集者混合4个碳能量NFT和1个项目收集卡来创造一个火箭药水，它可以产生火箭NFT。用钻石柚子提升火箭药水，你就有了更多的动力和更多的火箭! 当你混合Pomelo月亮时，火箭发射将把你带到陌生的新世界。幸运的人获得一个超稀有的月亮。最后，收藏家们有机会混合出一个Pomelo宇航员代币!
+- **在第3季中**, NFT收集者混合4个碳能量NFT和1个项目收集卡来创造一个火箭药水，它可以产生火箭NFT。用钻石柚子提升火箭药水，你就有了更多的动力和更多的火箭! 当你混合Pomelo月亮时，火箭发射将把你带到陌生的新世界。幸运的人获得一个超稀有的月亮。最后，收藏家们有机会混合出一个Pomelo宇航员代币!
    - 阅读更多相关信息: [Pomelo第三季NFT探险指南](https://medium.com/@PomeloGrants/your-guide-to-the-pomelo-season-3-nft-adventure-de780edfa380#2d91)
 
-- **在第四季中**, NFT收集者将4个月球岩石NFTs和1个第三季项目卡混合在一起，创造一个机器人药水，这将随机生成5种不同类型的机器人。如果机器人药水可以被Pomelo月亮助力，您就会得到更多机器人。机器人对建造史诗般的月球基地至关重要。惊喜依旧，最后持有超级稀有或普通月球基地的用户可以获得一个宇航员代币空投!
+- **在第4季中**, NFT收集者将4个月球岩石NFTs和1个第三季项目卡混合在一起，创造一个机器人药水，这将随机生成5种不同类型的机器人。如果机器人药水可以被Pomelo月亮助力，您就会得到更多机器人。机器人对建造史诗般的月球基地至关重要。惊喜依旧，最后持有超级稀有或普通月球基地的用户可以获得一个宇航员代币空投!
    - 阅读更多相关信息: [Pomelo第四季冒险指南](https://medium.com/@PomeloGrants/your-guide-to-the-pomelo-season-4-adventure-4deb33511de4)
+
+- **在第5季中**, NFT收集者将4件神器和1个第4季的项目卡混合在一起，创造出了一种DNA药水，随机生成5种不同类型的飞船船员。船员是至关重要的人员配备，是飞船和探索深空的重要组成部分。
+   - 阅读更多相关信息: [Pomelo编年史:崭新的黎明](https://medium.com/@PomeloGrants/the-chronicles-of-pomelo-a-new-dawn-eee0d3893880)
+   - 阅读更多相关信息: [Pomelo第五季NFT冒险指南](https://medium.com/@PomeloGrants/your-guide-to-the-pomelo-season-5-nft-adventure-cn-700d6e717cd4)
 
 为顶级捐助者和最成功的项目所有者准备的NFT
 ----------------------------------------------------
@@ -177,6 +182,8 @@ Pomelo NFT销售
 -   向前26--100名捐助者颁发荣誉捐助徽章
 -   根据筹集到的匹配金，向前10名项目所有者颁发杰出创建徽章
 -   根据筹集到的匹配金，向前11--50名项目所有者颁发荣誉创建徽章
+-   向前1-5名推荐集合创建者颁发杰出集合徽章
+-   向前6-25名推荐集合创建者颁发荣誉集合徽章
 
 匹配池是如何分配的？
 -------------------------------------
@@ -202,7 +209,7 @@ Pomelo NFT销售
 
 在三季的Pomelo结束后，已经有220万美元用于EOS上的公共产品事业!
 
-第一季
+第1季
 --------
 
 EOS社区热情响应支持Pomelo的第一季活动。我们一共为公共产品筹集了635,869美元。
@@ -217,10 +224,10 @@ EOS社区热情响应支持Pomelo的第一季活动。我们一共为公共产�
 -   总筹集金额: $132,989 (30,759 EOS)
 -   总匹配额: $502,867 (175,398 EOS)
 
-阅读更多关于第一季的内容
+阅读更多关于第1季的内容
 -   [Pomelo第一季匹配池分布分析](https://medium.com/@PomeloGrants/pomelo-season-1-matching-pool-distribution-analysis-7189145e4338)
 
-第二季
+第2季
 --------
 
 我们从社区反馈中吸取经验，并在第二季中做出了改变，以更好地支持项目所有者并改善捐助体验。第二季的参与度大幅增加，有更多的项目所有者和捐助者，以及更大的匹配池，共筹集了1,061,724美元，用于支持EOS上的公共产品。
@@ -237,16 +244,16 @@ EOS社区热情响应支持Pomelo的第一季活动。我们一共为公共产�
 -   总匹配额: $912,884 (704,257 EOS)
 -   总ENF直接捐助额: $125,000 (97,885 EOS)
 
-阅读更多关于第二季的内容
+阅读更多关于第2季的内容
 -   [Pomelo第二季将于3月22日开始，匹配池总额为888,888美元](https://medium.com/@PomeloGrants/pomelo-season-2-begins-march-22-with-888-888-matching-pool-b3880be9cc93)
 -   [Pomelo第二季分析：匹配池分布](https://medium.com/@PomeloGrants/pomelo-season-2-analysis-matching-pool-distribution-98af766162f2)
 -   [申领Pomelo匹配资金](https://medium.com/@PomeloGrants/claim-your-pomelo-matching-funds-now-6df06c0ca71a)
 -   [Pomelo第二季后视镜](https://medium.com/@PomeloGrants/pomelo-season-2-in-the-rear-view-1ab933f32e78) (Team Retrospective)
 
-第三季
+第3季
 --------
 
-第三季为羚羊（Antelope）生态系统共筹集了499,585美元的资金。
+第3季为羚羊（Antelope）生态系统共筹集了499,585美元的资金。
 
 匹配池合作伙伴包括:
 -   EOS网络基金会: $350,000
@@ -259,13 +266,13 @@ EOS社区热情响应支持Pomelo的第一季活动。我们一共为公共产�
 -   总筹集金额: $133,399 (97,911 EOS)
 -   总匹配额: $366,186
 
-阅读更多关于第三季的内容
+阅读更多关于第3季的内容
 -   [Pomelo第三季活动开始](https://medium.com/@PomeloGrants/let-the-pomelo-season-3-festivities-begin-69f18d6a0d34#d388)
 -   [Pomelo第三季NFT冒险指南](https://medium.com/@PomeloGrants/your-guide-to-the-pomelo-season-3-nft-adventure-de780edfa380#1d23)
 -   [Pomelo有什么令人兴奋的更新呢?](https://medium.com/@PomeloGrants/whats-new-and-exciting-on-pomelo-f2a2fe889e1#f8dd)
 -   [Pomelo第3季分析报告：匹配池分布](https://medium.com/@PomeloGrants/pomelo-season-3-analysis-matching-pool-distribution-783c5cea21d4)
 
-第四季
+第4季
 --------
 
 匹配池合作伙伴包括:
@@ -273,13 +280,40 @@ EOS社区热情响应支持Pomelo的第一季活动。我们一共为公共产�
 -   .gems NFT销售额: $15,000 EOS ($21,600)
 -   上赛季费用: 9,791 EOS ($14,099)
 
-阅读更多关于第四季的内容
+关键统计数据
+-   总 # 批准项目: 138
+-   来自907名捐助者的5,281笔捐助
+-   总筹集金额: $93,740 
+-   总匹配额: $365,000
+
+阅读更多关于第4季的内容
 -   [Pomelo第四季:您需要知道的一切内容](https://medium.com/@PomeloGrants/pomelo-season-4-what-you-need-to-know-270196358c17)
 -   [Pomelo第四季的新功能](https://medium.com/@PomeloGrants/new-features-for-a-stellar-pomelo-season-4-5a87901a399b)
 -   [您的Pomelo第四季NFT冒险指南](https://medium.com/@PomeloGrants/your-guide-to-the-pomelo-season-4-adventure-4deb33511de4#7520)
 -   [Pomelo 第四季分析报告：匹配池分布情况](https://medium.com/@PomeloGrants/pomelo-season-4-analysis-matching-pool-distribution-106a20771350#2f75)
 -   [Pomelo 第 4 季完美收官，第 5 季强势来袭](https://medium.com/@PomeloGrants/pomelo-%E7%AC%AC-4-%E5%AD%A3%E5%AE%8C%E7%BE%8E%E6%94%B6%E5%AE%98-%E7%AC%AC-5-%E5%AD%A3%E5%BC%BA%E5%8A%BF%E6%9D%A5%E8%A2%AD-7b25f7e7a73e)
 -   [Pomelo 宇航员强力来袭](https://medium.com/@PomeloGrants/pomelo-astronauts-blasting-your-way-806bea102dbf#0774)
+
+第5季
+--------
+
+匹配池合作伙伴包括:
+-   EOS网络基金会: $150,000
+-   .gems NFT销售额: $5,000 EOS (~$6,100)
+-   上赛季费用: 11,992.47 EOS (~$14,630)
+
+关键统计数据
+-   总 # 批准项目: 127
+-   来自609名捐助者的4,537笔捐助
+-   总筹集金额: 73,897 EOS (~$84,058) 
+-   总匹配额: $170,730
+
+阅读更多关于第5季的内容
+-   [宣布 Pomelo 第5季消息！项目申请将于2月22日开始。](https://medium.com/@PomeloGrants/announcing-pomelo-season-5-applications-open-feb-22-6dc1b934deff#31a3)
+-   [Pomelo 历代记: 崭新黎明](https://medium.com/@PomeloGrants/the-chronicles-of-pomelo-a-new-dawn-eee0d3893880)
+-   [您的Pomelo第五季NFT冒险指南](https://medium.com/@PomeloGrants/your-guide-to-the-pomelo-season-5-nft-adventure-cn-700d6e717cd4)
+-   [Pomelo 捐助规则：重要更新](https://medium.com/@PomeloGrants/pomelo-donation-rules-updates-you-need-to-know-532e91f28c37#2a71)
+-   [BTC Ordinals 任务](https://medium.com/@PomeloGrants/the-btc-ordinals-mission-cn-5676fb059d3a)
 
 运营
 ==========
