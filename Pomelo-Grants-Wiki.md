@@ -1,4 +1,4 @@
-This wiki will be revised and updated as needed. The updated rules or content will take effect at the start of the next Pomelo season.
+This wiki will be revised and updated as needed. The updated rules or content will take effect at the start of the next Pomelo Grants season.
 
 Looking for a quick reference for the Pomelo rules? 
 
@@ -17,10 +17,10 @@ Our mission is to empower anyone to fund and build the open web. We do that by g
 
 To hear from those who have benefitted from Pomelo, check out our [testimonial videos](https://www.youtube.com/watch?v=NSNH1qUKXag&list=PLwV0OcnQsvXbvXB6jL8B6b4BkV0WwY_ic).
 
-What is Pomelo?
+What is Pomelo Grants?
 ---------------
 
-Pomelo is an open-source crowdfunding platform that enables anyone to contribute directly to projects seeking funding. Projects that provide a public good for the EOS community will have contributions matched from a pool of funds. 
+Pomelo Grants is an open-source crowdfunding platform that enables anyone to contribute directly to projects seeking funding. Projects that provide a public good for the EOS community will have contributions matched from a pool of funds. 
 
 We use quadratic funding to allocate more matching funds to the projects that receive more contributions from more unique donors. 
 
