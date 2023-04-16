@@ -278,10 +278,39 @@ EOS 커뮤니티는 첫 시즌의 Pomelo 그란트에 열성적인 지지를 보
 -   .gems NFT 판매: $15,000 EOS ($21,600)
 -   지난 시즌의 기부 비용: 9,791 EOS ($14,099)
 
-시즌 4 상세내용 읽어보기
+중요한 수치:
+-  총 통과된 그란트: 138
+-  907 기부자로부터의 5,281 개 기부
+-  총 모집된 금액: $93,740
+-  총 매칭된 금액: $365,000
+
+
+시즌 4 상세내용 읽어보기:
 -   [Pomelo 시즌 4:당신이 알아야 할 것](https://medium.com/@PomeloGrants/pomelo-season-4-what-you-need-to-know-270196358c17#3809)
 -   [Pomelo 피치 세션이란?](https://medium.com/@PomeloGrants/what-are-pomelo-pitch-sessions-57800cfa2404#8c77)
 -   [환상적인 Pomelo 시즌 4 의 새로운 기능들](https://medium.com/@PomeloGrants/new-features-for-a-stellar-pomelo-season-4-5a87901a399b#50ff)
+
+시즌 5 
+--------
+
+매칭 파트너:
+-   EOS 네트워크 재단: $150,000
+-   .gems NFT 판매: 5,000 EOS (~$6,100)
+-   지난 시즌의 기부 비용:  11,992.47 EOS (~$14,630)
+
+중요한 수치:
+-   총 통과된 그란트: 127
+-   609 기부자로부터의 4,537 개 기부
+-   총 모집된 금액: 73,897 EOS (~$84,058)
+-   총 매칭된 금액: $170,730
+
+시즌 5 상세내용 읽어보기:
+-  [Pomelo 시즌 5 공식 발표! 신청이 2월 22일 오픈됩니다.](https://medium.com/@PomeloGrants/announcing-pomelo-season-5-applications-open-feb-22-6dc1b934deff#14ca)
+-  [Pomelo 역대기: 새로운 여명](https://medium.com/@PomeloGrants/the-chronicles-of-pomelo-a-new-dawn-eee0d3893880)
+-  [Pomelo 시즌 5 NFT 어드벤처 가이드](https://medium.com/@PomeloGrants/your-guide-to-the-pomelo-season-5-nft-adventure-kr-bb74d7de8202)
+-  [Pomelo 기부 규정: 당신이 알아야 할 업데이트](https://medium.com/@PomeloGrants/pomelo-donation-rules-updates-you-need-to-know-532e91f28c37#a68f)
+-  [BTC Ordinals 미션](https://medium.com/@PomeloGrants/the-btc-ordinals-mission-kr-35d5461e7aa4)
+
 
 운영 방식
 ==========
