@@ -433,8 +433,6 @@ Pomelo 팀이 직접 매 하나의 항소를 검토합니다.
 
 ### 당신의 그란트를 커뮤니티에 공유하기
 
--   이제 당신의 그란트 페이지에 고급진 제목, 알기쉬운 설명, 업데이트된 정보가 작성되 있으니 당신의 프로젝트를 커뮤니티에 공유해보세요!
--   강력한 이미지를 선택하여 트위터, 레딧,디트코드, [또는 텔레그램 등 플랫폼에서 당신의 프로젝트를 홍보](https://medium.com/@PomeloGrants/4-surefire-steps-for-promoting-your-pomelo-grant-e9bbdb9e7d82#f466). 그리고 GitHub 상단에 GitHub 이슈를 고정하고 README 또는 위키 문서에서 언급하기---많은 사람들이 당신의 그란트 페이지를 방문할수록 펀딩을 받을 가능성이 커짐.
 -   이제 당신의 그란트 페이지는 멋진 헤드라인, 명확한 설명 및 업데이트된 정보를 갖추었으니, 당신의 커뮤니티에 공유할 차례입니다! 
 -   사람을 끄는 이미지를 선택하여 트위터, 레딧, 디스코드, 또는 텔레그렘과 같은 플랫폼을 통하여 [당신의 그란트를 홍보하세요](https://medium.com/@PomeloGrants/4-surefire-steps-for-promoting-your-pomelo-grant-e9bbdb9e7d82#f466). 또한 [Pomelo 피치 세션](https://medium.com/@PomeloGrants/what-are-pomelo-pitch-sessions-57800cfa2404#9bd3) 을 신청하세요! 
 -   당신의 깃허브 상단에 깃허브 이슈 한개를 고정할수 있으며 README 또는 위키 문서에서 언급할수 있습니다---당신의 그란트 페이지가 더 많은 주목을 받을수록, 당신이 받을 잠재적인 펀딩이 더 많습니다.
