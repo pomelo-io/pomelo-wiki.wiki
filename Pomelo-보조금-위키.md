@@ -63,6 +63,7 @@ QF가 가진 힘은 바로 작은 기부를 상당한 정도 확대하기 때문
 -   [그란트 인증 과정](#grant-verification-process)
 -   [그란트 심사 과정](#grant-review-process)
 -   [규정,제재 및 항소 ](#rules-sanctions-and-appeals)
+-   [Pomelo 는 커뮤니티 제보에 대한 장려를 제공합니다](https://medium.com/@PomeloGrants/pomelo-offers-rewards-for-community-reporting-kr-71e67d8c0855)
 
 공공재란 무엇인가?
 ----------------------
