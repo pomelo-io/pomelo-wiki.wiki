@@ -164,6 +164,10 @@ NFT 축제에 참가하세요! 매 시즌의 시작에 앞서, .gems 팀이 NFT 
 - **시즌 4 에서** , NFT 수집자들은 4 개의 Moon Rock NFT 와 한 개의 시즌 3 그란트 수집품을 혼합하여 로봇 포션을 제작해 냈으며, 이를 통해 다섯 개 부동한 종류의 로봇을 랜덤으로 생성해냈습니다. 로봇 포션을 Pomelo 문으로 부스팅했다면 더 많은 로봇을 획득할수 있었습니다. 로봇은 에픽한 문 베이스를 건설하는데 더없이 중요했습니다. 시즌의 피날레는 울트라 레어 또는 풀 보통 문 베이스를 홀딩한 수집자들에게 우주비행사 토큰을 에어드랍한 것이었습니다!
   - [Pomelo 시즌 4 NFT 어드벤처 가이드](https://medium.com/@PomeloGrants/your-guide-to-the-pomelo-season-4-adventure-4deb33511de4#219c)
 
+- **시즌 5 에서 ** , NFT 수집자들은 4 개의 공예품과 시즌 4 그란트 수집품 한 개를 혼합하여 DNA 포션을 제작해 냈으며, 이를 통해 5 가지 부동한 종류의 우주선 선원을 랜덤으로 생성해냈습니다. 선원은 당신의 우주선을 운행하고 우주 깊은 곳을 탐구하는데 필수적입니다.  
+  - 상세내용: [Pomelo 역대기: 새로운 여명](https://medium.com/@PomeloGrants/the-chronicles-of-pomelo-a-new-dawn-eee0d3893880)
+  - 상세내용: [Pomelo 시즌 5 NFT 어드벤처 가이드](https://medium.com/@PomeloGrants/your-guide-to-the-pomelo-season-5-nft-adventure-kr-bb74d7de8202) 
+
 상위 기부자와 가장 성공적인 그란트 오너를 위한 NFTs  
 ----------------------------------------------------
 
