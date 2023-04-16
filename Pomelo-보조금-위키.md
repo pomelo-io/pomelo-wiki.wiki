@@ -392,6 +392,8 @@ Pomelo 팀 운영
 
 모든 규정은 Pomelo 팀과 커뮤니티가 확립한 규범에 의해 정해 졌습니다. 자세한 내용 및 규정 위반의 예시를 확인하려면 저희의 문장, [Pomelo 규정](https://medium.com/@PomeloGrants/pomelo-rules-7d4daf63d95#dd42)을 읽어보세요.
 
+때로는 새로운 또는 변화된 규정이 필요하며 이를 위한 커뮤니티의 생각을 저희는 가치있게 생각합니다. 이에 대한 예로,[Pomelo 기부 규정: 당신이 알아야 할 업데이트](https://medium.com/@PomeloGrants/pomelo-donation-rules-updates-you-need-to-know-532e91f28c37#a68f) 을 읽어보세요.
+
 참여 규정 
 --------------------
 
