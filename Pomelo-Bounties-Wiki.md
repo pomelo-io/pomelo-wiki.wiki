@@ -113,43 +113,43 @@ Bounties provide opportunities for the community to collaborate and fund each ot
 Bounty FAQs
 ========
 
-#**What do I need to fund a bounty?**
+### What do I need to fund a bounty?
 
 Connect your wallet or deposit funds manually to fund your bounty with EOS tokens.
 
-**What forms of payment are accepted?**
+### What forms of payment are accepted?
 
 Use EOS tokens to fund your bounty.
 
-**How much should I offer as a reward?**
+### How much should I offer as a reward?
 
 For some helpful guidelines, check out this [tutorial by Gitcoin](https://go.gitcoin.co/blog/tutorial-how-to-price-work-on-gitcoin) (our inspiration for Pomelo Bounties) that has tips on how to price work on its platform.
 
-**How long does it take after work is completed for the reward to be released?**
+### How long does it take after work is completed for the reward to be released?
 
 After the hunter submits the work, there is a 72-hour review period. If no action is taken by the funder to accept or reject the work within 72 hours, the reward is automatically released.
 
-**What if the funder rejects the work?**
+### What if the funder rejects the work?
 
 If the funder rejects the work, they will describe the revisions that are needed for acceptance and the hunter will perform the work and resubmit.
 
-**Can a funder cancel a bounty after they've approved a hunter to work on it?**
+### Can a funder cancel a bounty after they've approved a hunter to work on it?
 
 If a funder isn't satisfied with a hunter's progress and wants to try another hunter, the funder could ask the hunter to forfeit the bounty.
 
-**Can a hunter forfeit a bounty after they've been approved to work on it?**
+### Can a hunter forfeit a bounty after they've been approved to work on it?
 
 Yes. If a hunter has been approved to complete a bounty, but something comes up, they can withdraw their application.
 
-**Can a funder update their bounty with more information?**
+### Can a funder update their bounty with more information?
 
 Yes, a bounty funder can edit their bounty after it's been posted. Updates can also be added to the GitHub issue.
 
-**What happens if no one applies for my bounty?**
+### What happens if no one applies for my bounty?
 
 Consider if the bounty needs clearer specifications. The funder can cancel a bounty if no one applies for it.
 
-**Can more than one person work on a bounty?**
+### Can more than one person work on a bounty?
 
 No. Pomelo Bounties doesn't support multiple hunters at this time.
 
