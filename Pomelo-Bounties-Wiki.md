@@ -113,7 +113,7 @@ Bounties provide opportunities for the community to collaborate and fund each ot
 Bounty FAQs
 ========
 
-**What do I need to fund a bounty?**
+#**What do I need to fund a bounty?**
 
 Connect your wallet or deposit funds manually to fund your bounty with EOS tokens.
 
