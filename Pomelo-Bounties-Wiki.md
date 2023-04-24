@@ -4,6 +4,9 @@ Introducing Pomelo Bounties, where bounty funders find the skills they need to r
 
 Connect with EOS and Antelope communities and build your reputation as a funder or hunter, moving you closer to achieving your professional goals.
 
+Overview
+========
+
 ### What is a bounty?
 
 A bounty is a reward for a completed piece of work or task.
@@ -62,6 +65,9 @@ We recommend the task be something that makes sense to outsource, a task that so
 
 Review the full Pomelo Bounties Terms and Conditions (coming soon) before participating.
 
+Tips and Benefits
+========
+
 ### Tips for success
 
 Funders:
@@ -105,6 +111,7 @@ Bounties provide opportunities for the community to collaborate and fund each ot
 ###
 
 ### Bounty FAQs
+========
 
 **What do I need to fund a bounty?**
 
