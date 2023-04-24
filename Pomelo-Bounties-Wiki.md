@@ -46,8 +46,8 @@ We recommend the task be something that makes sense to outsource, a task that so
 4. Funder receives applications and approves a hunter, declines other hunters.
 5. Hunter completes the work and submits it.
 6. Funder reviews the work and accepts it or returns it for revisions:
--   Accepts the work, which releases the reward.
--   Returns the work to the hunter for revisions.
+-   Funder accepts the work, which releases the reward.
+-   Funder returns the work to the hunter for revisions.
 7. Funds are automatically released to the hunter 72 hours after completion of work if no action is taken by the funder.
 
 ### What are the different states of a bounty?
