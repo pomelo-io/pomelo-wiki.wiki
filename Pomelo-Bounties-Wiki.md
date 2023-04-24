@@ -1,4 +1,3 @@
-#
 ## Pomelo Bounties Wiki
 
 Introducing Pomelo Bounties, where bounty funders find the skills they need to reach their project milestones faster, and bounty hunters get paid for their talents while they help to grow the ecosystem.
@@ -41,13 +40,13 @@ We recommend the task be something that makes sense to outsource, a task that so
 **Bounty workflow:**
 
 1. Funder creates a GitHub issue.
-2. Funder creates and funds a bounty at https://pomelo.io/bounties.
+2. Funder creates and funds a bounty.
 3. Hunter explores bounties and applies to complete one by describing their solution.
 4. Funder receives applications and approves a hunter, declines other hunters.
 5. Hunter completes the work and submits it.
 6. Funder reviews the work and accepts it or returns it for revisions:
-  a. Accepts the work, which releases the reward.
-  b. Returns the work to the hunter for revisions.
+-   Accepts the work, which releases the reward.
+-   Returns the work to the hunter for revisions.
 7. Funds are automatically released to the hunter 72 hours after completion of work if no action is taken by the funder.
 
 ### What are the different states of a bounty?
