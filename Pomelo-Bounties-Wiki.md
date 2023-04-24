@@ -1,5 +1,3 @@
-## Pomelo Bounties Wiki
-
 Introducing Pomelo Bounties, where bounty funders find the skills they need to reach their project milestones faster, and bounty hunters get paid for their talents while they help to grow the ecosystem.
 
 Connect with EOS and Antelope communities and build your reputation as a funder or hunter, moving you closer to achieving your professional goals.
