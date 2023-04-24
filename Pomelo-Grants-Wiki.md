@@ -304,6 +304,8 @@ Read more about Season 4
 Season 5
 --------
 
+Season 5 generated over $250K for public goods on EOS.
+
 Matching partners included:
 -   The EOS Network Foundation: $150,000
 -   .gems NFT sales
@@ -321,6 +323,7 @@ Read more about Season 5
 -   [Your Guide to the Pomelo Season 5 NFT Adventure](https://medium.com/@PomeloGrants/your-guide-to-the-pomelo-season-5-nft-adventure-567e88707a32)
 -   [Pomelo Donation Rules: Updates You Need to Know](https://medium.com/@PomeloGrants/pomelo-donation-rules-updates-you-need-to-know-532e91f28c37)
 -   [The BTC Ordinals Mission](https://medium.com/@PomeloGrants/the-btc-ordinals-mission-3b7ecb61dce3)
+-   [Pomelo Season 5 Analysis Report](https://medium.com/@PomeloGrants/pomelo-season-5-analysis-report-643e86087265)
 
 Operations
 ==========
