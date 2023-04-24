@@ -110,7 +110,7 @@ Bounties provide opportunities for the community to collaborate and fund each ot
 
 ###
 
-### Bounty FAQs
+Bounty FAQs
 ========
 
 **What do I need to fund a bounty?**
