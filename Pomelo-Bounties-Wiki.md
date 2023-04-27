@@ -133,7 +133,7 @@ If the funder rejects the work, they will describe the revisions that are needed
 
 ### Can a funder cancel a bounty after they've approved a hunter to work on it?
 
-If a funder isn't satisfied with a hunter's progress and wants to try another hunter, the funder could ask the hunter to forfeit the bounty.
+If a funder isn't satisfied with a hunter's progress and wants to try another hunter, the funder could ask the hunter to forfeit the bounty. There is no guarantee the hunter will do so.
 
 ### Can a hunter forfeit a bounty after they've been approved to work on it?
 
