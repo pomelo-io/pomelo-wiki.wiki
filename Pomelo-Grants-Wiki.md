@@ -212,7 +212,7 @@ By participating in Pomelo, grant owners and team members are able to strengthen
 
 Season Summaries
 ================
-Over our first year of Pomelo, $2.2 million has been raised for public goods on EOS!
+Over our first year of Pomelo, $2.2 million was raised for public goods on EOS. After 5 seasons, we're at over $3 million!
 
 Season 1
 --------
