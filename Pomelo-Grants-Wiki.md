@@ -111,7 +111,9 @@ Examples of public goods listed on Pomelo:
 What is a matching round?
 -------------------------
 
-A round is a phase that enables individual community contributors to vote for their favourite projects by donating and pushing them ahead in the funding round.
+A round allows individual community contributors to vote for their favourite projects by donating to them. The more unique contributors that a grant has, the higher its allocation from the matching pool of funds will be. Each season may have multiple matching rounds depending on how many pools and matching partners are involved. 
+
+For more on multiple matching pools and how they work, see [Breaking Ground: Pomelo Grants Launches Multiple Matching Pools](https://medium.com/@PomeloGrants/breaking-ground-pomelo-grants-launches-multiple-matching-pools-b6e4ac6b2fab).
 
 <img width="1283" alt="Screen Shot 2022-07-17 at 11 03 07 AM" src="https://user-images.githubusercontent.com/37008057/179404370-ca5ca5a3-3235-4926-84e3-ea9e70bd904d.png">
 
@@ -119,8 +121,8 @@ A round is a phase that enables individual community contributors to vote for th
 
 ### The round lifecycle
 
--   Four rounds per year
--   Each round lasts about 3 weeks
+-   Approximately four rounds per year
+-   The donation period lasts about 3 weeks
 
 ### Season breakdown
 
