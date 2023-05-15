@@ -19,8 +19,8 @@ There is a 10% Pomelo fee deduction. During bounty creation, the fee is added on
 
 ### What are the different roles?
 
-- **Bounty Funder** : Creates and funds a bounty.
-- **Bounty Hunter** : Applies for bounties and if approved, completes the work.
+- **Bounty Funder**: Creates and funds a bounty.
+- **Bounty Hunter**: Applies for bounties and if approved, completes the work.
 
 ### How do bounties work?
 
