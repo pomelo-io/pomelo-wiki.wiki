@@ -202,7 +202,7 @@ After a round ends, the Pomelo team thoroughly audits the results and disqualifi
 
 ### Who provides the matching pool funds?
 
-Partners may vary from season to season but may include:
+Partners vary from season to season but may include:
 -   EOS Network Foundation (ENF)
 -   The .gems team's Pomelo season NFT sales
 -   Previous season's contribution fees
@@ -326,6 +326,18 @@ Read more about Season 5
 -   [Pomelo Donation Rules: Updates You Need to Know](https://medium.com/@PomeloGrants/pomelo-donation-rules-updates-you-need-to-know-532e91f28c37)
 -   [The BTC Ordinals Mission](https://medium.com/@PomeloGrants/the-btc-ordinals-mission-3b7ecb61dce3)
 -   [Pomelo Season 5 Analysis Report](https://medium.com/@PomeloGrants/pomelo-season-5-analysis-report-643e86087265)
+
+Season 6
+--------
+
+Matching partners include:
+-   The EOS Network Foundation: $150,000 
+-   Previous season's contribution fees: 9,237.1057 EOS ($8,000)
+-   Telos community: 140,000 TLOS (~$24,000*)
+    *Current estimated value and may change.
+
+Read more about Season 6
+-   [Multi-Pools and a New Partner Drop in Pomelo Grants Season 6](https://medium.com/@PomeloGrants/multi-pools-and-a-new-partner-drop-in-pomelo-grants-season-6-9d4193d66cc5)
 
 Operations
 ==========
