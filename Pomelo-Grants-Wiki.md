@@ -125,14 +125,15 @@ For more on multiple matching pools and how they work, see [Breaking Ground: Pom
 -   The donation period lasts about 3 weeks
 
 ### Season breakdown
+For a guide to the season phases, see [The Pomelo Grants Season Handbook](https://medium.com/@PomeloGrants/the-pomelo-grants-season-handbook-c11441ee0fed).
 
 There are 13 weeks per season:
 -   5 weeks of preparation before the round begins (announce matching pool amount, official dates, NFT sales) 
+-   3 weeks of applications
+-   3 weeks of donations (donations open after 1 week of applications)
 
 ![1*VOaWFYb6vJi_DCrYX0wYEQ](https://user-images.githubusercontent.com/37008057/179404548-b9ae0c18-4bae-4528-876c-e7482118a12c.png)
 
--   3 weeks of applications
--   3 weeks of donations (donations open after 1 week of applications)
 -   3 weeks of post-round analysis, appeals, matching pool distribution, retrospective activity 
 
 Season stages:
