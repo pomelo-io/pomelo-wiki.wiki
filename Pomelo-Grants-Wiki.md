@@ -527,6 +527,10 @@ Frequently Asked Questions
 
 -   Yes, a single grant cannot receive more than 10% of the matching pool. However, your donations still matter as the estimated amount will change as donations continue throughout the round.
 
+### If there are multiple matching pools, can I submit my grant application to more than one?
+
+-   Each grant can only qualify for one pool. You can create up to three grants yourself and adapt each one for a specific pool. They cannot be copies.
+
 ### Where can I see my grant contribution history?
 
 -   Go to your [Pomelo profile](http://pomelo.io/profile/) and look under the [Contributions tab](https://pomelo.io/profile?tab=contributions).
