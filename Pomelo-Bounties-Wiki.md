@@ -43,7 +43,8 @@ We recommend the task be something that makes sense to outsource, a task that so
 1. Funder creates a GitHub issue.
 2. Funder creates and funds a bounty.
 3. Hunter explores bounties and applies to complete one by describing their solution.
-4. Funder receives applications and approves a hunter, declines other hunters.
+4. Funder receives applications and approves a hunter.
+5. Any other hunters who applied are automatically declined.
 5. Hunter completes the work and submits it.
 6. Funder reviews the work and accepts it or returns it for revisions:
    -   Funder accepts the work, which releases the reward.
