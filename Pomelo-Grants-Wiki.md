@@ -517,19 +517,27 @@ Frequently Asked Questions
 
 ### Are Pomelo grants only available in EOS, or is there a way to create multi-currency grants?
 
--   We are planning to add other currencies for future seasons of Pomelo.
+-   Pomelo Grants currently supports matching funds and donations in EOS and TLOS. The platform can easily add support for tokens of any Antelope-based chain that supports inter-blockchain communication (IBC) if requested by matching partners. 
 
 ### Are Pomelo grants free?
 
--   Yes, Pomelo grants are free, although we do deduct a 20% fee from each grant contribution. 10% is a Sybil defence mechanism and the collected fees are added to the next season's matching pool. 10% is for Pomelo community initiatives. 
+-   There is no fee to create a Pomelo grant, but we take 20% from each donation as a Sybil defence mechanism.  
 
 ### Is there a limit to the amount of matching funds a single grant can receive?
 
--   Yes, a single grant cannot receive more than 10% of the matching pool. However, your donations still matter as the estimated amount will change as donations continue throughout the round.
+-   Depending on the size of the matching pool, there may be a limit on how much a single grant can receive. However, your donations still matter as the estimated amount will change as donations continue throughout the round.
 
-### If there are multiple matching pools, can I submit my grant application to more than one?
+### How long does it take to get my grant application approved?
 
--   Each grant can only qualify for one pool. You can create up to three grants yourself and adapt each one for a specific pool. They cannot be copies.
+-   Review and approval takes 1–3 business days, depending on how many applications are in the queue. Applications that clearly outline the public good and how they meet the matching pool criteria are easier and often quicker to be approved.
+
+### What if my grant application fits the criteria of more than one matching pool?
+
+-   A grant can only participate in one matching pool at a time, but a grant owner can create up to three grants, so you can enter multiple pools. Your grant applications cannot be identical, as each one must be modified to show how it fits the specific criteria of the pool you’re applying for. 
+
+### Can I connect my Telos wallet to my Pomelo profile to make donations?
+
+-   No, you need to connect an EOS account to make donations. Then you can use an IBC bridge like [UtilityX Bridge](http://utilityx.io/bridge) to send TLOS tokens to your EOS account. For a step-by-step guide, see [How to Transfer TLOS to EOS](https://medium.com/@PomeloGrants/how-to-transfer-tlos-to-eos-with-ux-ibc-7da758b262da).
 
 ### Where can I see my grant contribution history?
 
