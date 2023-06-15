@@ -520,7 +520,7 @@ Pomelo团队会手工审查每一个申诉。
 
 ### 我可以将我的Telos钱包连接到我的Pomelo个人资料进行捐助吗?
 
--   不可以。您需要连接EOS帐户才能开始捐助。然后，您可以使用IBC跨链桥，如[UtilityX Bridge](http://utilityx.io/bridge)，将TLOS代币发送到您的EOS帐户。请参阅我们的指南，[了解如何使用IBC将TLOS转移到EOS](https://medium.com/@PomeloGrants/how-to-transfer-tlos-to-eos-with-ux-ibc-7da758b262da)。
+-   不可以。您需要连接EOS帐户才能开始捐助。然后，您可以使用IBC跨链桥，如[UtilityX Bridge](http://utilityx.io/bridge)，将TLOS代币发送到您的EOS帐户。请参阅我们的指南，[了解如何使用IBC将TLOS转移到EOS](https://medium.com/@PomeloGrants/how-to-transfer-tlos-to-eos-with-ux-ibc-cn-45a873d80d3e)。
 
 ### 我在哪里可以看到项目捐助历史?
 
