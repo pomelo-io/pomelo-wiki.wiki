@@ -517,7 +517,7 @@ Pomelo 팀이 직접 매 하나의 항소를 검토합니다.
 
 ### 당신의 Telos 지갑을 Pomelo 프로필에 연결하여 기부할 수 있나요?
 
--   안됩니다. 기부를 하기 위해서 당신의 EOS 계정을 연결해야 합니다. 그다음 당신은 [UtilityX Bridge](http://utilityx.io/bridge) 와 같은 IBC 브리지를 통하여 TLOS 토큰을 당신의 EOS 계정으로 전송하실 수 있습니다. 상세한 가이드를 확인하려면 [TLOS를 EOS로 전환하는 방법](https://medium.com/@PomeloGrants/how-to-transfer-tlos-to-eos-with-ux-ibc-7da758b262da)을 읽어보세요.
+-   안됩니다. 기부를 하기 위해서 당신의 EOS 계정을 연결해야 합니다. 그다음 당신은 [UtilityX Bridge](http://utilityx.io/bridge) 와 같은 IBC 브리지를 통하여 TLOS 토큰을 당신의 EOS 계정으로 전송하실 수 있습니다. 상세한 가이드를 확인하려면 [TLOS를 EOS로 전환하는 방법](https://medium.com/@PomeloGrants/how-to-transfer-tlos-to-eos-with-ux-ibc-kr-593331235765)을 읽어보세요.
 
 ### 그란트 기부내역을 어디서 확인 가능한가요?
 
