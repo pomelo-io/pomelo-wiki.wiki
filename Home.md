@@ -1,6 +1,6 @@
 Welcome to the Pomelo Wikis, where you'll find answers to most of your questions about Grants and Bounties.
 
-**Grants** is a crowdfunding platform that empowers web3 project builders, supporters, and matching partners to shape their community’s ecosystem.
+**[Grants](https://pomelo.io/grants/)** is a crowdfunding platform that empowers web3 project builders, supporters, and matching partners to shape their community’s ecosystem.
 
 **Bounties** is a freelance marketplace that connects job posters (bounty funders) and job seekers (bounty hunters) to get more done, faster.
 
