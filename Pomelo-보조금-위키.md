@@ -316,6 +316,8 @@ EOS 커뮤니티는 첫 시즌의 Pomelo 그란트에 열성적인 지지를 보
 -  [Pomelo 시즌 5 NFT 어드벤처 가이드](https://medium.com/@PomeloGrants/your-guide-to-the-pomelo-season-5-nft-adventure-kr-bb74d7de8202)
 -  [Pomelo 기부 규정: 당신이 알아야 할 업데이트](https://medium.com/@PomeloGrants/pomelo-donation-rules-updates-you-need-to-know-532e91f28c37#a68f)
 -  [BTC Ordinals 미션](https://medium.com/@PomeloGrants/the-btc-ordinals-mission-kr-35d5461e7aa4)
+-  [Pomelo 시즌 5 분석 보고](https://medium.com/@PomeloGrants/https-medium-com-pomelogrants-pomelo-season-5-analysis-report-kr-2cf4ac764e2f)
+-  [Pomelo Grants, 시즌 6 및 미래를 향한 끊임없는 혁신](https://medium.com/@PomeloGrants/pomelo-grants-innovating-for-season-6-and-beyond-kr-161ca84fb563)
 
 
 운영 방식
