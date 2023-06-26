@@ -327,6 +327,7 @@ Read more about Season 5
 -   [Pomelo Donation Rules: Updates You Need to Know](https://medium.com/@PomeloGrants/pomelo-donation-rules-updates-you-need-to-know-532e91f28c37)
 -   [The BTC Ordinals Mission](https://medium.com/@PomeloGrants/the-btc-ordinals-mission-3b7ecb61dce3)
 -   [Pomelo Season 5 Analysis Report](https://medium.com/@PomeloGrants/pomelo-season-5-analysis-report-643e86087265)
+-   [Pomelo Grants, Innovating for Season 6 and Beyond](https://medium.com/@PomeloGrants/pomelo-grants-innovating-for-season-6-and-beyond-91ec0d16ce53)
 
 Season 6
 --------
