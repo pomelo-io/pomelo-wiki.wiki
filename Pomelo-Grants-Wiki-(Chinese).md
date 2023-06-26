@@ -318,6 +318,8 @@ EOS社区热情响应支持Pomelo的第一季活动。我们一共为公共产�
 -   [您的Pomelo第五季NFT冒险指南](https://medium.com/@PomeloGrants/your-guide-to-the-pomelo-season-5-nft-adventure-cn-700d6e717cd4)
 -   [Pomelo 捐助规则：重要更新](https://medium.com/@PomeloGrants/pomelo-donation-rules-updates-you-need-to-know-532e91f28c37#2a71)
 -   [BTC Ordinals 任务](https://medium.com/@PomeloGrants/the-btc-ordinals-mission-cn-5676fb059d3a)
+-   [Pomelo 第5季分析报告](https://medium.com/@PomeloGrants/https-medium-com-pomelogrants-pomelo-season-5-analysis-report-643e86087265-cn-d93c9e5a4538)
+-   [Pomelo 为第6季及未来提供远远不断的创新](https://medium.com/@PomeloGrants/pomelo-grants-innovating-for-season-6-and-beyond-cn-935cd4e41f97)
 
 运营
 ==========
