@@ -21,8 +21,8 @@ If you don't find the answer there, join us on Telegram and ask:
 只需点击右侧的相关维基介绍(项目或赏金计划)，就可深入了解。
 
 如果您未在这里找到想要的答案，请加入我们的Telegram电报频道并提问:
-* 关于项目: https://t.me/pomelo_io/13749 
-* 关于赏金计划: https://t.me/pomelo_io/13726
+-  关于项目: https://t.me/pomelo_io/13749 
+-  关于赏金计划: https://t.me/pomelo_io/13726
 
 ---
 
@@ -35,6 +35,6 @@ Grants는 크라우드 펀딩 플랫폼으로, web3 프로젝트 건설자, 지�
 오른 편에 관련 위키 (Grants 또는 바운티)를 클릭하시면 됩니다.
 
 기타 내용에 대해 궁금하시면 저희의 Telegram에 가입하여 문의하실 수 있습니다:
-* Grants: https://t.me/pomelo_io/13749 
-* 바운티: https://t.me/pomelo_io/13726
+-  Grants: https://t.me/pomelo_io/13749 
+-  바운티: https://t.me/pomelo_io/13726
 
