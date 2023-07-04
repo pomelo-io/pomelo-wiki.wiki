@@ -26,9 +26,9 @@ If you don't find the answer there, join us on Telegram and ask:
 
 ---
 
-Pomelo 위키에 오신 걸 환영합니다, 여기서 [Grants](https://pomelo.io/grants/) 및 바운티에 관한 내용을 확인 가능합니다. 
+Pomelo 위키에 오신 걸 환영합니다, 여기서 Grants 및 바운티에 관한 내용을 확인 가능합니다. 
 
-Grants는 크라우드 펀딩 플랫폼으로, web3 프로젝트 건설자, 지지자 및 매칭 파트너가 그들의 커뮤니티의 생태를 형성하는 데 힘을 부여합니다. 
+[Grants](https://pomelo.io/grants/)는 크라우드 펀딩 플랫폼으로, web3 프로젝트 건설자, 지지자 및 매칭 파트너가 그들의 커뮤니티의 생태를 형성하는 데 힘을 부여합니다. 
 
 바운티는 프리랜서 거래 시장으로, 일을 완성해야 하는 사람과 (바운티 제공자) 일을 찾는 사람을 (바운티 헌터) 연결시켜주는 작용을 합니다.
 
