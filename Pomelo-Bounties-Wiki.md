@@ -53,12 +53,14 @@ We recommend the task be something that makes sense to outsource, a task that so
 
 ### What are the different states of a bounty?
 
+- **Draft:** Bounty is not published and only visible to the funder.
 - **Pending funding:** Bounty is created but not funded or published.
 - **Open for applications:** Bounty is published and available for applications.
-- **Work in progress:** Bounty has an approved hunter working on it.
-- **Work submitted:** Task is complete and needs review by the funder within 72 hours.
-- **Paid out:** Work is accepted and funds are released.
-- **Cancelled:** Bounty has been withdrawn.
+- **Started:** Bounty has an approved hunter working on it.
+- **Submitted:** Bounty has work submitted and the funder needs to review it.
+- **Released:** Work is complete and needs review by the funder within 72 hours.
+- **Done:** Work is accepted and funds are released.
+- **Closed:** Bounty has been withdrawn by the funder.
 
 ### Terms and Conditions
 
