@@ -53,7 +53,7 @@ We recommend the task be something that makes sense to outsource, a task that so
 
 ### What are the different states of a bounty?
 
-- **Draft:** Bounty is not published and only visible to the funder.
+- **Draft:** Bounty is not published and is only visible to the funder.
 - **Pending funding:** Bounty is created but not funded or published.
 - **Open for applications:** Bounty is published and available for applications.
 - **Started:** Bounty has an approved hunter working on it.
