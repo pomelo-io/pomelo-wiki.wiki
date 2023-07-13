@@ -57,9 +57,9 @@ We recommend the task be something that makes sense to outsource, a task that so
 - **Pending funding:** Bounty is created but not funded or published.
 - **Open for applications:** Bounty is published and available for applications.
 - **Started:** Bounty has an approved hunter working on it.
-- **Submitted:** Bounty has work submitted and the funder needs to review it.
-- **Released:** Work is complete and needs review by the funder within 72 hours.
-- **Done:** Work is accepted and funds are released.
+- **Submitted:** Bounty has completed work submitted and needs review by the funder within 72 hours.
+- **Released:** Funder has approved the work and is releasing the funds.
+- **Done:** Hunter has claimed the funds.
 - **Closed:** Bounty has been withdrawn by the funder.
 
 ### Terms and Conditions
