@@ -332,14 +332,23 @@ Read more about Season 5
 Season 6
 --------
 
+Despite challenging market conditions, Season 6’s multi-pool adventure generated over $210K for web3 public goods.
+
 Matching partners include:
 -   The EOS Network Foundation: $150,000 
 -   Previous season's contribution fees: 9,237.1057 EOS ($8,000)
 -   Telos community: 140,000 TLOS (~$24,000*)
     *Current estimated value and may change.
 
+Key stats
+-   Total # of approved grants: 118
+-   3,521 donations from 468 donors
+-   Total dollars raised: 40,316 EOS, 1,040 TLOS  (~$28,494)
+-   Total dollars matched: $182,000
+
 Read more about Season 6
 -   [Multi-Pools and a New Partner Drop in Pomelo Grants Season 6](https://medium.com/@PomeloGrants/multi-pools-and-a-new-partner-drop-in-pomelo-grants-season-6-9d4193d66cc5)
+-   [Pomelo Season 6 Analysis Report](https://medium.com/@PomeloGrants/pomelo-season-6-analysis-report-29de21fd4b1b)
 
 Operations
 ==========
