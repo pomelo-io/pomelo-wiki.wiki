@@ -334,7 +334,7 @@ Season 6
 
 Despite challenging market conditions, Season 6’s multi-pool adventure generated over $210K for web3 public goods.
 
-Matching partners include:
+Matching partners included:
 -   The EOS Network Foundation: $150,000 
 -   Previous season's contribution fees: 9,237.1057 EOS ($8,000)
 -   Telos community: 140,000 TLOS (~$24,000*)
