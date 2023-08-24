@@ -349,6 +349,7 @@ Key stats
 Read more about Season 6
 -   [Multi-Pools and a New Partner Drop in Pomelo Grants Season 6](https://medium.com/@PomeloGrants/multi-pools-and-a-new-partner-drop-in-pomelo-grants-season-6-9d4193d66cc5)
 -   [Pomelo Season 6 Analysis Report](https://medium.com/@PomeloGrants/pomelo-season-6-analysis-report-29de21fd4b1b)
+-   [Season 6 Feedback Survey Results](https://pinaxnetwork.notion.site/Pomelo-Season-6-Survey-Results-10c1ef9dad164f39a25d9ce7502cad9e?pvs=4)
 
 Operations
 ==========
