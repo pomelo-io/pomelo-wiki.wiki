@@ -211,7 +211,7 @@ Pomelo에 참여함으로써 그란트 오너 및 팀멤버들은 여러 시즌�
 
 시즌 요약
 ================
-세 개 시즌의 Pomelo 를 통하여, 총 $2,200,000 이 EOS 공공재를 펀딩 하였습니다!
+세 개 시즌의 Pomelo 를 통하여, 총 $2,200,000 이 EOS 공공재를 펀딩 하였습니다! 시즌 6까지, 저희는 삼백만 달러를 초과하였습니다!
 
 시즌 1
 --------
@@ -319,6 +319,32 @@ EOS 커뮤니티는 첫 시즌의 Pomelo 그란트에 열성적인 지지를 보
 -  [Pomelo 시즌 5 분석 보고](https://medium.com/@PomeloGrants/https-medium-com-pomelogrants-pomelo-season-5-analysis-report-kr-2cf4ac764e2f)
 -  [Pomelo Grants, 시즌 6 및 미래를 향한 끊임없는 혁신](https://medium.com/@PomeloGrants/pomelo-grants-innovating-for-season-6-and-beyond-kr-161ca84fb563)
 
+시즌 6 
+--------
+
+힘든 마켓 여건에도 불구하고, 시즌 6의 다중 풀 어드벤처는 web3 공공재를 위하여 $210K가 넘는 금액을 모집하였습니다.
+
+매칭 파트너:
+
+* EOS 네트워크 재단: $150,000
+* 지난 시즌의 기부 비용: 9,237.1057 EOS ($8,000)
+* Telos 커뮤니티: 140,000 TLOS (~$24,000*) 
+  
+  *현시점 예측 가격이며 변화될 수 있음.
+
+관건 수치
+
+* 총 # 통과된 그란트 수량: 118
+* 468 기부자로부터의 3,521 개 기부
+* 총 모집된 금액: 40,316 EOS, 1,040 TLOS  (~$28,494)
+* 총 매칭 금액: $182,000
+
+시즌 6에 관한 상세 내용에 대해 알아보세요
+
+* [Pomelo 그란트 시즌 6 의 다중풀 및 새로운 파트너의 가입](https://medium.com/@PomeloGrants/multi-pools-and-a-new-partner-drop-in-pomelo-grants-season-6-kr-13d30700312b)
+* [Pomelo 시즌 6 분석 보고서](https://medium.com/@PomeloGrants/pomelo-season-6-analysis-report-kr-b01d6e9222ca)
+* [Pomelo 시즌  6 설문조사 결과](https://pinaxnetwork.notion.site/Pomelo-6-31f7198e907b499b9e54d134b382c1a5?pvs=4)
+ 
 
 운영 방식
 ==========
