@@ -109,7 +109,9 @@ QF有效之处在于大大放大了小额捐助者的影响。尽管如此，其
 什么是匹配轮次？
 -------------------------
 
-匹配轮次是一个阶段，使社区的个人贡献者能够通过捐助行为，来为他们最喜欢的项目投票，并在匹配资金时发挥作用。
+一个匹配轮次中，每个社区的贡献者通过捐助来投票选出他们最喜欢的项目。一个项目的独立捐助者越多，其从匹配资金池中分配的金额就会越高。每个赛季可能有多个匹配轮次，这取决于有多少匹配池和匹配池合作伙伴参与。
+
+有关多个匹配池及其工作原理的更多信息，请参阅 [爆炸新闻：Pomelo 迎来多个匹配资金池](https://medium.com/@PomeloGrants/breaking-ground-pomelo-grants-launches-multiple-matching-pools-cn-601e86a8ab5c).
 
 <img width="1283" alt="Screen Shot 2022-07-17 at 11 03 07 AM" src="https://user-images.githubusercontent.com/37008057/179404370-ca5ca5a3-3235-4926-84e3-ea9e70bd904d.png">
 
@@ -121,6 +123,8 @@ QF有效之处在于大大放大了小额捐助者的影响。尽管如此，其
 -   每赛季持续三周
 
 ### 赛季划分
+
+有关赛季阶段的指南，请参阅 [Pomelo 赛季指南](https://medium.com/@PomeloGrants/the-pomelo-grants-season-handbook-cn-5174703d3427).
 
 每一季有13周:
 -   每轮开始前5周为准备工作（宣布匹配池金额、正式日期、NFT销售）
@@ -211,7 +215,7 @@ Pomelo NFT销售
 赛季总结
 ================
 
-在三季的Pomelo结束后，已经有220万美元用于EOS上的公共产品事业!
+在三季的Pomelo结束后，已经有220万美元用于EOS上的公共产品事业! 经过6个赛季之后，我们的总资助额超过了300万美元!
 
 第1季
 --------
@@ -320,6 +324,31 @@ EOS社区热情响应支持Pomelo的第一季活动。我们一共为公共产�
 -   [BTC Ordinals 任务](https://medium.com/@PomeloGrants/the-btc-ordinals-mission-cn-5676fb059d3a)
 -   [Pomelo 第5季分析报告](https://medium.com/@PomeloGrants/https-medium-com-pomelogrants-pomelo-season-5-analysis-report-643e86087265-cn-d93c9e5a4538)
 -   [Pomelo 为第6季及未来提供远远不断的创新](https://medium.com/@PomeloGrants/pomelo-grants-innovating-for-season-6-and-beyond-cn-935cd4e41f97)
+
+第6季
+--------
+
+尽管市场环境充满挑战，但第6季的多池机制为web3公共产品仍然创造了超过21万美元的资金支持。
+
+匹配池合作伙伴包括:
+
+* EOS网络基金会： $150,000
+* 上赛季存额: 9,237.1057 EOS ($8,000)
+* Telos 社区: 140,000 TLOS (~$24,000*) 
+
+*目前的估计价值，可能会根据市场波动改变。
+
+关键统计数据
+
+* 总 # 批准项目: 118
+* 来自 468 名捐助者的3,521笔捐助
+* 总筹集金额: 40,316 EOS, 1,040 TLOS  (~$28,494)
+* 总筹集金额: $182,000
+
+阅读更多关于第6季的内容
+* [Pomelo 第6季将出现多个资金池以及一个新的合作伙伴](https://medium.com/@PomeloGrants/multi-pools-and-a-new-partner-drop-in-pomelo-grants-season-6-cn-aaccfb9d6ea1)
+* [Pomelo第6季分析报告](https://medium.com/@PomeloGrants/pomelo-season-6-analysis-report-cn-b76c3df2bfd9)
+* [Pomelo 第6季调查问卷结果](https://pinaxnetwork.notion.site/Pomelo-6-d1281ff9047846178d105b4ab2978b72?pvs=4)
 
 运营
 ==========
@@ -508,9 +537,9 @@ Pomelo团队会手工审查每一个申诉。
 
 -   在Pomelo上创建项目是不收费的，但我们会从项目获得的每笔捐助中抽取20%作为抵御女巫攻击的防御机制。
 
-### 每个项目可获得的匹配资金是否有上限?
+### 每一个项目所能获得的匹配资金是否有限制?
 
--   是的，单个项目不能获得超过匹配资金池10%的资金。然而，您的捐助仍然很重要，因为估计匹配金额将随着捐助在整个赛季中持续变化。
+-   根据匹配池的大小，单个项目可以获得的匹配资金可能会有最高限制。但是，大家的捐助仍然非常重要，因为在整个回合中，随着捐款的继续，预估匹配金额会发生变化。
 
 ### 我的项目申请需要多长时间才能获得批准?
 
