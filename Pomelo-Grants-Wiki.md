@@ -351,6 +351,15 @@ Read more about Season 6
 -   [Pomelo Season 6 Analysis Report](https://medium.com/@PomeloGrants/pomelo-season-6-analysis-report-29de21fd4b1b)
 -   [Season 6 Feedback Survey Results](https://pinaxnetwork.notion.site/Pomelo-Season-6-Survey-Results-10c1ef9dad164f39a25d9ce7502cad9e?pvs=4)
 
+Season 7
+--------
+Matching partners include:
+-   The EOS Network Foundation: $150,000 
+-   Previous season's contribution fees: TBA
+
+Read more about Season 7
+-   [Join Pomelo Season 7! Applications Open Sept. 20](https://medium.com/@PomeloGrants/join-pomelo-season-7-applications-open-sept-20-c9886927c278)
+
 Operations
 ==========
 
