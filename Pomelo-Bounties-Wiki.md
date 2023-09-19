@@ -38,7 +38,7 @@ A bounty must have a GitHub issue associated with it. Use the GitHub issue to:
 
 We recommend the task be something that makes sense to outsource, a task that someone outside your team can complete without too much context and background.
 
-**Bounty workflow:**
+**Bounties workflow:**
 
 1. Funder creates a GitHub issue.
 2. Funder creates and funds a bounty.
@@ -111,7 +111,7 @@ Bounties provide opportunities for the community to collaborate and fund each ot
 
 ###
 
-Bounty FAQs
+Bounties FAQs
 ========
 
 ### What do I need to fund a bounty?
