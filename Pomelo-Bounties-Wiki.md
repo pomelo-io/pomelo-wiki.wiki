@@ -1,6 +1,6 @@
 Introducing Pomelo Bounties, where bounty funders find the skills they need to reach their project milestones faster, and bounty hunters get paid for their talents while they help to grow the ecosystem.
 
-Connect with EOS and Antelope communities and build your reputation as a funder or hunter, moving you closer to achieving your professional goals.
+Build your reputation as a funder or hunter, moving you closer to achieving your professional goals.
 
 Overview
 ========
@@ -13,7 +13,7 @@ Pomelo Bounties is a central place where bounty funders and hunters can collabor
 
 ### How are bounties funded?
 
-Bounties are financed by the funder connecting their wallet or depositing manually when the bounty is created. The reward is paid in EOS.
+Bounties are financed by the funder connecting their wallet or depositing manually when the bounty is created. The reward is paid in USDT.
 
 There is a 20% Pomelo fee deduction. During bounty creation, the fee is added on top of the reward amount.
 
@@ -116,11 +116,11 @@ Bounties FAQs
 
 ### What do I need to fund a bounty?
 
-Connect your wallet or deposit funds manually to fund your bounty with EOS tokens.
+Connect your wallet or deposit funds manually to fund your bounty with USDT tokens.
 
 ### What forms of payment are accepted?
 
-Use EOS tokens to fund your bounty.
+Use USDT tokens to fund your bounty.
 
 ### How much should I offer as a reward?
 
@@ -153,105 +153,3 @@ Consider if the bounty needs clearer specifications. The funder can cancel a bou
 ### Can more than one person work on a bounty?
 
 No. Pomelo Bounties doesn't support multiple hunters at this time.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
