@@ -15,7 +15,7 @@ Pomelo Bounties is a central place where bounty funders and hunters can collabor
 
 Bounties are financed by the funder connecting their wallet or depositing manually when the bounty is created. The reward is paid in EOS.
 
-There is a 10% Pomelo fee deduction. During bounty creation, the fee is added on top of the reward amount.
+There is a 20% Pomelo fee deduction. During bounty creation, the fee is added on top of the reward amount.
 
 ### What are the different roles?
 
