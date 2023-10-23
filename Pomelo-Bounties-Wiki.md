@@ -24,7 +24,7 @@ There is a 20% Pomelo fee deduction. During bounty creation, the fee is added on
 
 ### How do bounties work?
 
-Pomelo Bounties is a freelance platform (like Upwork) where you can outsource Web3 work and community members can find work that interests them and suits their qualifications.
+Pomelo Bounties is a freelance platform (like Upwork) where you can outsource web3 work and community members can find work that interests them and suits their qualifications.
 
 A bounty provides a summary of the task with the level of experience and skills required. The funder can select from frontend, backend, design, or other, as well as the language required.
 
