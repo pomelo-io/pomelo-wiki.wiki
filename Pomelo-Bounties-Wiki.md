@@ -1,6 +1,8 @@
-Introducing Pomelo Bounties, where bounty funders find the skills they need to reach their project milestones faster, and bounty hunters get paid for their talents while they help to grow the ecosystem.
+[Pomelo Bounties](https://bounties.pomelo.io/) is a freelance marketplace where bounty funders find the skills and expertise they need to reach their project milestones faster, and bounty hunters get paid for their talents while building their reputations.
 
-Build your reputation as a funder or hunter, moving you closer to achieving your professional goals.
+Bounties can help you make connections and achieve your professional goals.
+
+Follow Pomelo Bounties on X at [@PomeloBounties](https://twitter.com/PomeloBounties) and on our [Medium blog](https://medium.com/@pomelobounties).
 
 Overview
 ========
@@ -11,24 +13,36 @@ A bounty is a reward for a completed piece of work or task.
 
 Pomelo Bounties is a central place where bounty funders and hunters can collaborate. A funder posts the work that they need done, along with the reward for the work, and hunters browse and apply to bounties they're interested in.
 
-### How are bounties funded?
+### How do I join Pomelo Bounties?
 
-Bounties are financed by the funder connecting their wallet or depositing manually when the bounty is created. The reward is paid in USDT.
+All you need is a [GitHub](https://github.com/) account.
 
-There is a 20% Pomelo fee deduction. During bounty creation, the fee is added on top of the reward amount.
+Go to https://bounties.pomelo.io/ and click Join Pomelo. You will sign in to Pomelo Bounties with your GitHub account. That’s all you need to explore the platform.
+
+### How are bounties created?
+
+Anyone can create a bounty. You need a GitHub issue in a public repository and some funds (USDT). 
+
+Click **Fund Bounty** and follow the steps to create and fund your bounty.
+
+A bounty is funded by connecting a wallet or depositing manually. The bounty can be funded and paid in USDT on EOS EVM or EOS Native. Additional chains may be added in future.
+
+There is a 20% service fee. During bounty creation, the fee is added on top of the reward amount.
 
 ### What are the different roles?
 
 - **Bounty Funder**: Creates and funds a bounty.
+     - Discovers talent, saves time, and makes progress on their projects.
 - **Bounty Hunter**: Applies for bounties and if approved, completes the work.
+     - Works on exciting projects, gets paid, and develops their skills and reputation along the way.
 
 ### How do bounties work?
 
-Pomelo Bounties is a freelance platform (like Upwork) where you can outsource web3 work and community members can find work that interests them and suits their qualifications.
+Pomelo Bounties is a freelance marketplace where project owners can outsource tasks and independent professionals can find work that interests them and suits their qualifications. 
 
-A bounty provides a summary of the task with the level of experience and skills required. The funder can select from frontend, backend, design, or other, as well as the language required.
+A bounty provides a summary of the task with the level of experience and skills required. The funder can select from frontend, backend, design, or other. 
 
-A bounty must have a GitHub issue associated with it. Use the GitHub issue to:
+A bounty must have an open GitHub issue associated with it. Use the GitHub issue to:
 
 - Describe the task in detail.
 - List all the requirements.
@@ -38,10 +52,12 @@ A bounty must have a GitHub issue associated with it. Use the GitHub issue to:
 
 We recommend the task be something that makes sense to outsource, a task that someone outside your team can complete without too much context and background.
 
+Funders and hunters can view each other’s GitHub profiles to get a sense of their reputation. Hunters can be confident they will be paid for completed work when a funder approves them.
+
 **Bounties workflow:**
 
-1. Funder creates a GitHub issue.
-2. Funder creates and funds a bounty.
+1. Funder creates or finds a GitHub issue.
+2. Funder creates a bounty using the GitHub issue URL and funds it.
 3. Hunter explores bounties and applies to complete one by describing their solution.
 4. Funder receives applications and approves a hunter.
 5. Any other hunters who applied are automatically declined.
@@ -51,16 +67,37 @@ We recommend the task be something that makes sense to outsource, a task that so
    -   Funder returns the work to the hunter for revisions.
 7. Funds are automatically released to the hunter 72 hours after completion of work if no action is taken by the funder.
 
+**Alternate flow: completed work**
+
+Another flow on Bounties is for the funder to request the completed task up front. Hunters submit the completed work when they apply for the bounty, and the funder approves and rewards the best work.
+
+1. Funder creates a bounty and specifies that it’s a **completed work bounty** in the description.
+2. Hunters build a solution and **submit the completed work when they apply** for the bounty.
+3. The Funder selects the solution they prefer and approves the hunter to work on the bounty.
+     * The funder can now release the funds at any point. If the submission looks good, the funder can release funds immediately.
+     * If the submission needs a bit more work, the funder can approve the hunter for work and proceed from there.
+
+**Bounty information section**
+
+At the bottom of the bounty, there is a handy reference section that includes Activity, Applications, and Discussions.
+
+* **Activity** lists the date and description of important milestones in the bounty’s lifecycle, like when it was created and funded, who has applied, etc.
+* **Applications** lists the hunters who have applied for the bounty and their proposed solution.
+* **Discussions** shows comments from the GitHub issue.
+
 ### What are the different states of a bounty?
 
-- **Draft:** Bounty is not published and is only visible to the funder.
-- **Pending funding:** Bounty is created but not funded or published.
+- **Pending payment:** Bounty is created but not funded or published.
 - **Open for applications:** Bounty is published and available for applications.
-- **Started:** Bounty has an approved hunter working on it.
-- **Submitted:** Bounty has completed work submitted and needs review by the funder within 72 hours.
-- **Released:** Funder has approved the work and is releasing the funds.
-- **Done:** Hunter has claimed the funds.
-- **Closed:** Bounty has been withdrawn by the funder.
+- **Work started:** Bounty has an approved hunter working on it.
+- **Work to review:** Task is complete and needs review by the funder within 72 hours.
+- **Completed work:** Work is accepted and funds are released.
+- **Claimed:** Bounty funds have been claimed.
+- **Cancelled:** Bounty has been closed.
+
+### Bounty features
+* **Profile Bio:** List your professional experience, skills, and expertise to help others get to know you.  
+* **My Bookmarks:** Bookmark a bounty to add it to the My Bookmarks section.
 
 ### Terms and Conditions
 
@@ -79,6 +116,7 @@ Funders:
   - Anticipate and be ready to remove blockers.
   - Communicate effectively.
 - Be fair in how much you fund.
+- Select your hunter carefully.
 - Respond to questions quickly.
 
 Hunters:
@@ -90,7 +128,7 @@ Hunters:
 
 ### What are the benefits of Pomelo Bounties?
 
-Bounties provide opportunities for the community to collaborate and fund each other to build on Antelope and grow the ecosystem.
+Bounties provide opportunities for independent professionals to collaborate and build their reputations. 
 
 **For Funders:**
 
@@ -116,11 +154,7 @@ Bounties FAQs
 
 ### What do I need to fund a bounty?
 
-Connect your wallet or deposit funds manually to fund your bounty with USDT tokens.
-
-### What forms of payment are accepted?
-
-Use USDT tokens to fund your bounty.
+Connect your wallet or deposit funds manually to fund your bounty with USDT on EOS Native or EOS EVM.
 
 ### How much should I offer as a reward?
 
@@ -152,4 +186,4 @@ Consider if the bounty needs clearer specifications. The funder can cancel a bou
 
 ### Can more than one person work on a bounty?
 
-No. Pomelo Bounties doesn't support multiple hunters at this time.
+No. Pomelo Bounties doesn't support multiple hunters at this time. However, you can create multiple bounties for the same issue if you want multiple people to do the same task.
