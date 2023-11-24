@@ -101,7 +101,7 @@ At the bottom of the bounty, there is a handy reference section that includes Ac
 
 ### Terms and Conditions
 
-Review the full Pomelo Bounties Terms and Conditions (coming soon) before participating.
+Review the full Pomelo Bounties [Terms and Conditions](https://pomelo.io/terms) before participating.
 
 Tips and Benefits
 ========
