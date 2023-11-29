@@ -84,7 +84,6 @@ At the bottom of the bounty, there is a handy reference section that includes Ac
 * **Activity** lists the date and description of important milestones in the bounty’s lifecycle, like when it was created and funded, who has applied, etc.
 * **Applications** lists the hunters who have applied for the bounty and their proposed solution.
 * **Discussions** shows comments from the GitHub issue.
-* **History** displays the past events of the bounty.
 
 ### What are the different states of a bounty?
 
