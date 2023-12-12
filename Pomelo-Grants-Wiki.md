@@ -353,12 +353,17 @@ Read more about Season 6
 
 Season 7
 --------
-Matching partners include:
--   The EOS Network Foundation: $150,000 
--   Previous season's contribution fees: TBA
+
+Matching partners included:
+-   EOS Labs: $150,000 
+
+Key stats
+-   Total # of approved grants: 107
+-   Total dollars matched: $150,000
 
 Read more about Season 7
 -   [Join Pomelo Season 7! Applications Open Sept. 20](https://medium.com/@PomeloGrants/join-pomelo-season-7-applications-open-sept-20-c9886927c278)
+-   [Pomelo Season 7 Analysis Report](https://medium.com/@PomeloGrants/pomelo-season-7-analysis-report-376d5a30cc92)
 
 Operations
 ==========
