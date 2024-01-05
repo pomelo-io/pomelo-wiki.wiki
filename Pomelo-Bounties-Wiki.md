@@ -144,7 +144,7 @@ Bounties provide opportunities for independent professionals to collaborate and 
 - Make money.
 - Build your reputation and expand your community.
 - Form professional relationships with funders.
-- Help you network with potential employers.
+- Network with potential employers.
 - May lead to additional funding or support.
 
 ###
